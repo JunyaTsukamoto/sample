@@ -71527,6 +71527,524 @@
       "trendScore": 10.65,
       "createdAt": "2026-12-03T00:49:46+09:00",
       "updatedAt": "2026-12-03T00:49:46+09:00"
+    },
+    {
+      "id": "https://qiita.com/picnic/items/18ba57dd7a8d3db46ef4",
+      "title": "Claude Platform 向け Terraform プロバイダーがベータ公開｜IaC 管理 - Qiita",
+      "originalTitle": "Claude Platform 向け Terraform プロバイダーがベータ公開｜IaC 管理",
+      "summary": "@ picnic Claude Platform 向け Terraform プロバイダーがベータ公開｜IaC 管理 Claude Anthropic Terraform AI API 0 Posted at 2026-12-03 はじめに 2026年12月3日、Anthropic は Claude Platform 向けの Terraform プロバイダー をベータ版として公開しました。",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/picnic/items/18ba57dd7a8d3db46ef4",
+      "originalUrl": "https://qiita.com/picnic/items/18ba57dd7a8d3db46ef4",
+      "finalUrl": "https://qiita.com/picnic/items/18ba57dd7a8d3db46ef4",
+      "publishedAt": "2026-12-04T04:42:57+09:00",
+      "collectedAt": "2026-12-04T05:19:23+09:00",
+      "scrapedAt": "2026-12-04T05:19:23+09:00",
+      "lastVerifiedAt": "2026-12-04T05:19:23+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "セキュリティ",
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "591b66c3ea1390f3839587e8fc8ea0ac151b46f752d013298f3a7bad53d29ce3",
+      "trendScore": 10.96,
+      "createdAt": "2026-12-04T05:19:23+09:00",
+      "updatedAt": "2026-12-04T05:19:23+09:00"
+    },
+    {
+      "id": "https://qiita.com/shu15511551/items/cdff4a3aa8625d4e685d",
+      "title": "頼みを読む所が 2 つあった ── GASマネージャーを JS 一本にして、入口を 2 つに絞った話 - Qiita",
+      "originalTitle": "頼みを読む所が 2 つあった ── GASマネージャーを JS 一本にして、入口を 2 つに絞った話",
+      "summary": "@ shu15511551 ( shu ) Joining Advent Calendar 頼みを読む所が 2 つあった ── GASマネージャーを JS 一本にして、入口を 2 つに絞った話 GoogleAppsScript JavaScript Python ClaudeCode AI 0 Posted at 2026-12-03 はじめに GASマネージャーには、言葉の頼みを読んで「どの棚（…",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/shu15511551/items/cdff4a3aa8625d4e685d",
+      "originalUrl": "https://qiita.com/shu15511551/items/cdff4a3aa8625d4e685d",
+      "finalUrl": "https://qiita.com/shu15511551/items/cdff4a3aa8625d4e685d",
+      "publishedAt": "2026-12-04T04:03:47+09:00",
+      "collectedAt": "2026-12-04T05:19:29+09:00",
+      "scrapedAt": "2026-12-04T05:19:29+09:00",
+      "lastVerifiedAt": "2026-12-04T05:19:29+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "1f1ecd8b6b8f0b2b15c8cadfbc09d9308b8639a88e452298722eb315d4738e1d",
+      "trendScore": 10.92,
+      "createdAt": "2026-12-04T05:19:29+09:00",
+      "updatedAt": "2026-12-04T05:19:29+09:00"
+    },
+    {
+      "id": "https://qiita.com/ironruleai/items/dd10dfabe8116c82aaba",
+      "title": "【米国株AI週報 11/30(月)〜12/4(金)】VIX 18.1〜24.1推移でIronRule AIが取った規律行動＆来週戦略 - Qiita",
+      "originalTitle": "【米国株AI週報 11/30(月)〜12/4(金)】VIX 18.1〜24.1推移でIronRule AIが取った規律行動＆来週戦略",
+      "summary": "@ ironruleai 【米国株AI週報 11/30(月)〜12/4(金)】VIX 18.1推移でIronRule AIが取った規律行動＆来週戦略 米国株 AI 資産運用 Python 0 Posted at 2026-12-03 シリコンバレーでソフトウェアエンジニアとして個人開発している規律型米国株モニター IronRule AI の週間マーケット総括・技術レポート（2026-12-03）です。",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/ironruleai/items/dd10dfabe8116c82aaba",
+      "originalUrl": "https://qiita.com/ironruleai/items/dd10dfabe8116c82aaba",
+      "finalUrl": "https://qiita.com/ironruleai/items/dd10dfabe8116c82aaba",
+      "publishedAt": "2026-12-04T03:50:57+09:00",
+      "collectedAt": "2026-12-04T05:19:35+09:00",
+      "scrapedAt": "2026-12-04T05:19:35+09:00",
+      "lastVerifiedAt": "2026-12-04T05:19:35+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "ヘルスケア",
+        "ガイドライン"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "e5a60bb024084b7461569076561b39fefabe179ba96fa1cd19a6f111b5365e93",
+      "trendScore": 10.91,
+      "createdAt": "2026-12-04T05:19:35+09:00",
+      "updatedAt": "2026-12-04T05:19:35+09:00"
+    },
+    {
+      "id": "https://qiita.com/CookieBox26/items/bd33e2e039b37a36c92b",
+      "title": "【文献メモ】SVFormer: 全層で第 1 層の V を共有して KV キャッシュを半減する (ACL 2025) - Qiita",
+      "originalTitle": "【文献メモ】SVFormer: 全層で第 1 層の V を共有して KV キャッシュを半減する (ACL 2025)",
+      "summary": "Day 4 Cookie&#x27;s Advent Calendar 2026 @ CookieBox26 ( Chihiro Mihara ) Joining Advent Calendar 【文献メモ】SVFormer: 全層で第 1 層の V を共有して KV キャッシュを半減する (ACL 2025) Transformer LLM 機械学習 0 Posted at 2026-12-03…",
+      "summarySource": "extractive",
+      "source": "Qiita (機械学習 タグ)",
+      "sourceId": "src-qiita-ml",
+      "url": "https://qiita.com/CookieBox26/items/bd33e2e039b37a36c92b",
+      "originalUrl": "https://qiita.com/CookieBox26/items/bd33e2e039b37a36c92b",
+      "finalUrl": "https://qiita.com/CookieBox26/items/bd33e2e039b37a36c92b",
+      "publishedAt": "2026-12-04T00:20:25+09:00",
+      "collectedAt": "2026-12-04T05:19:36+09:00",
+      "scrapedAt": "2026-12-04T05:19:36+09:00",
+      "lastVerifiedAt": "2026-12-04T05:19:36+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "LLM",
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "6fbda9212b1580a19e26b8cda3590ff184d94512899702f73d9b5490f68a5bda",
+      "trendScore": 10.7,
+      "createdAt": "2026-12-04T05:19:36+09:00",
+      "updatedAt": "2026-12-04T05:19:36+09:00"
+    },
+    {
+      "id": "https://qiita.com/CookieBox26/items/5a75f73fd69cd0282ef6",
+      "title": "【文献メモ】ResFormer: 第 1 層の V を以降の層の V に残差接続する (ACL 2025) - Qiita",
+      "originalTitle": "【文献メモ】ResFormer: 第 1 層の V を以降の層の V に残差接続する (ACL 2025)",
+      "summary": "Day 3 Cookie&#x27;s Advent Calendar 2026 @ CookieBox26 ( Chihiro Mihara ) Joining Advent Calendar 【文献メモ】ResFormer: 第 1 層の V を以降の層の V に残差接続する (ACL 2025) Transformer LLM 機械学習 0 Posted at 2026-12-03 Valu…",
+      "summarySource": "extractive",
+      "source": "Qiita (機械学習 タグ)",
+      "sourceId": "src-qiita-ml",
+      "url": "https://qiita.com/CookieBox26/items/5a75f73fd69cd0282ef6",
+      "originalUrl": "https://qiita.com/CookieBox26/items/5a75f73fd69cd0282ef6",
+      "finalUrl": "https://qiita.com/CookieBox26/items/5a75f73fd69cd0282ef6",
+      "publishedAt": "2026-12-03T23:12:37+09:00",
+      "collectedAt": "2026-12-04T05:19:36+09:00",
+      "scrapedAt": "2026-12-04T05:19:36+09:00",
+      "lastVerifiedAt": "2026-12-04T05:19:36+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "LLM",
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "b0e3ad0c3348d0743dbc4e863bb4224b0dcbec322b5e0cff2dd378882eb6223a",
+      "trendScore": 10.64,
+      "createdAt": "2026-12-04T05:19:36+09:00",
+      "updatedAt": "2026-12-04T05:19:36+09:00"
+    },
+    {
+      "id": "https://qiita.com/mrmrmr/items/7ced5cb22ab81b65913c",
+      "title": "早期終了（Early Stopping）（テック版版） - Qiita",
+      "originalTitle": "早期終了（Early Stopping）（テック版版）",
+      "summary": "@ mrmrmr ( もりもり ) 早期終了（Early Stopping）（テック版版） G検定 DeepLearning 機械学習 0 Posted at 2026-12-03 ひとこと概要 ：検証セットの性能が改善しなくなったときに訓練を停止する正則化手法。",
+      "summarySource": "extractive",
+      "source": "Qiita (機械学習 タグ)",
+      "sourceId": "src-qiita-ml",
+      "url": "https://qiita.com/mrmrmr/items/7ced5cb22ab81b65913c",
+      "originalUrl": "https://qiita.com/mrmrmr/items/7ced5cb22ab81b65913c",
+      "finalUrl": "https://qiita.com/mrmrmr/items/7ced5cb22ab81b65913c",
+      "publishedAt": "2026-12-03T20:58:00+09:00",
+      "collectedAt": "2026-12-04T05:19:36+09:00",
+      "scrapedAt": "2026-12-04T05:19:36+09:00",
+      "lastVerifiedAt": "2026-12-04T05:19:36+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "fbc6870fbcd273d439b583e2bca42ca143ca8a9c137e38e42117d7a13f3d152b",
+      "trendScore": 10.5,
+      "createdAt": "2026-12-04T05:19:36+09:00",
+      "updatedAt": "2026-12-04T05:19:36+09:00"
+    },
+    {
+      "id": "https://www.digital.go.jp/councils/ai-digital-expert/593ce00b-e109-4394-b879-79f42bc8e8c3",
+      "title": "AI・デジタル改革推進専門調査会（第2回）｜デジタル庁",
+      "originalTitle": "AI・デジタル改革推進専門調査会（第2回）を開催しました",
+      "summary": "AI・デジタル改革推進専門調査会（第2回） 開催要領 1.開催日時 令和8年（2026年）12月3日（木）16時00分から17時30分 2.場所 デジタル庁庁議室 議事次第 1.議事 （1）事務局説明 （2）意見交換 3.",
+      "summarySource": "extractive",
+      "source": "デジタル庁 新着情報",
+      "sourceId": "src-digitalgov",
+      "url": "https://www.digital.go.jp/councils/ai-digital-expert/593ce00b-e109-4394-b879-79f42bc8e8c3",
+      "originalUrl": "https://www.digital.go.jp/councils/ai-digital-expert/593ce00b-e109-4394-b879-79f42bc8e8c3",
+      "finalUrl": "https://www.digital.go.jp/councils/ai-digital-expert/593ce00b-e109-4394-b879-79f42bc8e8c3",
+      "publishedAt": "2026-12-03T17:59:28+09:00",
+      "collectedAt": "2026-12-04T05:19:37+09:00",
+      "scrapedAt": "2026-12-04T05:19:37+09:00",
+      "lastVerifiedAt": "2026-12-04T05:19:37+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "規制",
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 1,
+      "contentHash": "29c12fc558a1803624d87c02ca507fabec8ae37c93074a4a0ce3bfd9cf00b8fe",
+      "trendScore": 10.33,
+      "createdAt": "2026-12-04T05:19:37+09:00",
+      "updatedAt": "2026-12-04T05:19:37+09:00"
+    },
+    {
+      "id": "https://www.mlit.go.jp/report/press/kokudoseisaku03_hh_000286.html",
+      "title": "国土交通省｜報道資料｜新たに地域生活圏形成に取り組む主体とその通称を募集します！<br>～「民間の地域経営主体」の発掘・「地域経営主体」の通称募集～",
+      "originalTitle": "�V���ɒn�搶�����`���Ɏ��g�ގ�̂Ƃ��̒ʏ̂��W���܂��I�`�u���Ԃ̒n��o�c��́v�̔��@�E�u�n��o�c��́v�̒ʏ̕�W�`",
+      "summary": "ホーム > 報道・広報 > 報道発表資料 > 新たに地域生活圏形成に取り組む主体とその通称を募集します！～「民間の地域経営主体」の発掘・「地域経営主体」の通称募集～ 新たに地域生活圏形成に取り組む主体とその通称を募集します！",
+      "summarySource": "extractive",
+      "source": "国土交通省 報道発表",
+      "sourceId": "src-mlit",
+      "url": "https://www.mlit.go.jp/report/press/kokudoseisaku03_hh_000286.html",
+      "originalUrl": "http://www.mlit.go.jp/report/press/kokudoseisaku03_hh_000286.html",
+      "finalUrl": "https://www.mlit.go.jp/report/press/kokudoseisaku03_hh_000286.html",
+      "publishedAt": "2026-12-03T05:00:00+09:00",
+      "collectedAt": "2026-12-04T05:19:40+09:00",
+      "scrapedAt": "2026-12-04T05:19:40+09:00",
+      "lastVerifiedAt": "2026-12-04T05:19:40+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 1,
+      "contentHash": "46df9755dbe09ba3640f4f7c22714d9e395858a1df14ba7fea41858d6efd98f2",
+      "trendScore": 9.55,
+      "createdAt": "2026-12-04T05:19:40+09:00",
+      "updatedAt": "2026-12-04T05:19:40+09:00"
+    },
+    {
+      "id": "https://www.mlit.go.jp/report/press/kokudoseisaku09_hh_000198.html",
+      "title": "国土交通省｜報道資料｜令和８年度「地域づくり表彰」 国土交通大臣賞 表彰式を行います<br>～髙橋国土交通大臣政務官から千葉県、長崎県の２団体に国土交通大臣賞を授与～",
+      "originalTitle": "�ߘa�W�N�x�u�n��Â���\\���v ���y��ʑ�b�� �\\�������s���܂��`�������y��ʑ�b�����������t���A���茧�̂Q�c�̂ɍ��y��ʑ�b�܂����^�`",
+      "summary": "ホーム > 報道・広報 > 報道発表資料 > 令和８年度「地域づくり表彰」 国土交通大臣賞 表彰式を行います ～髙橋国土交通大臣政務官から千葉県、長崎県の２団体に国土交通大臣賞を授与～ 令和８年度「地域づくり表彰」 国土交通大臣賞 表彰式を行います ～髙橋国土交通大臣政務官から千葉県、長崎県の２団体に国土交通大臣賞を授与～ 令和8年12月3日 国土交通省は､関係団体との共催･後援で、創意・工夫ある…",
+      "summarySource": "extractive",
+      "source": "国土交通省 報道発表",
+      "sourceId": "src-mlit",
+      "url": "https://www.mlit.go.jp/report/press/kokudoseisaku09_hh_000198.html",
+      "originalUrl": "http://www.mlit.go.jp/report/press/kokudoseisaku09_hh_000198.html",
+      "finalUrl": "https://www.mlit.go.jp/report/press/kokudoseisaku09_hh_000198.html",
+      "publishedAt": "2026-12-03T05:00:00+09:00",
+      "collectedAt": "2026-12-04T05:19:40+09:00",
+      "scrapedAt": "2026-12-04T05:19:40+09:00",
+      "lastVerifiedAt": "2026-12-04T05:19:40+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 1,
+      "contentHash": "93dd1531a1f1ff2a1873eecfa4c4d790148b229070fda52c126ec7be002e9873",
+      "trendScore": 9.55,
+      "createdAt": "2026-12-04T05:19:40+09:00",
+      "updatedAt": "2026-12-04T05:19:40+09:00"
+    },
+    {
+      "id": "https://www.mlit.go.jp/report/press/road01_hh_002178.html",
+      "title": "国土交通省｜報道資料｜直轄駐車場維持管理・運営事業の事業期間延長について",
+      "originalTitle": "�������ԏ�ێ��Ǘ��E�^�c���Ƃ̎��Ɗ��ԉ����ɂ���",
+      "summary": "ホーム > 報道・広報 > 報道発表資料 > 直轄駐車場維持管理・運営事業の事業期間延長について 直轄駐車場維持管理・運営事業の事業期間延長について 令和8年12月3日 PFI方式によって実施している直轄駐車場維持管理・運営事業について、Ⅱ期事業の 実施方針等の見直しが必要となったことから、事業協定に基づき国・事業者との協議の 結果、令和９年３月までの事業期間を令和１１年３月まで延長します。",
+      "summarySource": "extractive",
+      "source": "国土交通省 報道発表",
+      "sourceId": "src-mlit",
+      "url": "https://www.mlit.go.jp/report/press/road01_hh_002178.html",
+      "originalUrl": "http://www.mlit.go.jp/report/press/road01_hh_002178.html",
+      "finalUrl": "https://www.mlit.go.jp/report/press/road01_hh_002178.html",
+      "publishedAt": "2026-12-03T05:00:00+09:00",
+      "collectedAt": "2026-12-04T05:19:40+09:00",
+      "scrapedAt": "2026-12-04T05:19:40+09:00",
+      "lastVerifiedAt": "2026-12-04T05:19:40+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "ガイドライン",
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 1,
+      "contentHash": "3fa15caef347491c4b71a463a711894437ccf083b7e1670d387619fdcd505f86",
+      "trendScore": 9.55,
+      "createdAt": "2026-12-04T05:19:40+09:00",
+      "updatedAt": "2026-12-04T05:19:40+09:00"
+    },
+    {
+      "id": "https://prtimes.jp/main/html/rd/p/000000068.000044869.html",
+      "title": "【男女260人調査】趣味で出会いはある？50%が異性と出会えた経験あり、きっかけになりやすいと思う趣味は「グルメ・お酒」42%",
+      "originalTitle": "【男女260人調査】趣味で出会いはある？50%が異性と出会えた経験あり、きっかけになりやすいと思う趣味は「グルメ・お酒」42%",
+      "summary": "【男女260人調査】趣味で出会いはある？50%が異性と出会えた経験あり、きっかけになりやすいと思う趣味は「グルメ・お酒」42% 〜国内最大級のマッチングサービス「ワクワクメール」が調査 趣味での出会いについてのアンケート結果〜 株式会社ワクワクコミュニケーションズ 2026年12月3日 17時10分 いいね！",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000068.000044869.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000068.000044869.html",
+      "finalUrl": "https://prtimes.jp/main/html/rd/p/000000068.000044869.html",
+      "publishedAt": "2026-12-04T05:10:02+09:00",
+      "collectedAt": "2026-12-04T05:19:40+09:00",
+      "scrapedAt": "2026-12-04T05:19:40+09:00",
+      "lastVerifiedAt": "2026-12-04T05:19:40+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "セキュリティ",
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "1c54f75b0c23f49935eaf677a83e595c8c2a76563c7081a28c15e63a0899a00e",
+      "trendScore": 10.99,
+      "createdAt": "2026-12-04T05:19:40+09:00",
+      "updatedAt": "2026-12-04T05:19:40+09:00"
+    },
+    {
+      "id": "https://prtimes.jp/main/html/rd/p/000000169.000118152.html",
+      "title": "Japan Weeks 2026におけるイベント開催のご報告",
+      "originalTitle": "Japan Weeks 2026におけるイベント開催のご報告",
+      "summary": "Japan Weeks 2026におけるイベント開催のご報告 「EMPフォーラム」および第6回「情報交流会」を開催 大和アセットマネジメント株式会社 2026年12月3日 17時08分 いいね！数を読み込み中です 大和アセットマネジメント株式会社（代表取締役社長：佐野径、以下「当社」）は、2026年10月29日、東京ステーションホテルにおいて、「Japan Weeks 2026」の一環として、一般…",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000169.000118152.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000169.000118152.html",
+      "finalUrl": "https://prtimes.jp/main/html/rd/p/000000169.000118152.html",
+      "publishedAt": "2026-12-04T05:10:02+09:00",
+      "collectedAt": "2026-12-04T05:19:40+09:00",
+      "scrapedAt": "2026-12-04T05:19:40+09:00",
+      "lastVerifiedAt": "2026-12-04T05:19:40+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "研究開発",
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "9374378b9271558d14dbae7c61f0a68348f1177a3756dbc3e12e8181d9cbf49b",
+      "trendScore": 10.99,
+      "createdAt": "2026-12-04T05:19:40+09:00",
+      "updatedAt": "2026-12-04T05:19:40+09:00"
+    },
+    {
+      "id": "https://prtimes.jp/main/html/rd/p/000000098.000187561.html",
+      "title": "【金沢】12/8 採用×AI 実践セミナー｜Airワーク・Indeed活用術",
+      "originalTitle": "【金沢】12/8 採用×AI 実践セミナー｜Airワーク・Indeed活用術",
+      "summary": "【金沢】12/8 採用×AI 実践セミナー｜Airワーク・Indeed活用術 12月8日、金沢で中小企業向け「採用×AI 実践セミナー」を開催——求\u0000\u0000人改善とAI導入を90分で扱う無料セミナー、申込は12月7日まで 株式会社Shake 2026年12月3日 17時06分 いいね！",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000098.000187561.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000098.000187561.html",
+      "finalUrl": "https://prtimes.jp/main/html/rd/p/000000098.000187561.html",
+      "publishedAt": "2026-12-04T05:10:02+09:00",
+      "collectedAt": "2026-12-04T05:19:40+09:00",
+      "scrapedAt": "2026-12-04T05:19:40+09:00",
+      "lastVerifiedAt": "2026-12-04T05:19:40+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "2314a5834b6cb9142c5d581efa17bb1fcd55501613d519f11ecb2bca25d2ed7a",
+      "trendScore": 10.99,
+      "createdAt": "2026-12-04T05:19:40+09:00",
+      "updatedAt": "2026-12-04T05:19:40+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1003441",
+      "title": "芝浦工業大学が「第12回女性技術者育成功労賞」組織優秀賞を受賞 新入生の女子比率30％超えは国内工業大学として初",
+      "originalTitle": "芝浦工業大学が「第12回女性技術者育成功労賞」組織優秀賞を受賞　新入生の女子比率30％超えは国内工業大学として初",
+      "summary": "TOP > トピックス > 芝浦工業大学が「第12回女性技術者育成功労賞」組織優秀賞を受賞 新入生の女子比率30％超えは国内工業大学として初 2026年12月3日 芝浦工業大学が「第12回女性技術者育成功労賞」組織優秀賞を受賞 新入生の女子比率30％超えは国内工業大学として初 大学ジャーナルオンライン編集部 理系女子 表彰 芝浦工業大学 2026年11月19日、一般社団法人技術同友会が主催する「第…",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1003441",
+      "originalUrl": "https://univ-journal.jp/1003441/",
+      "finalUrl": "https://univ-journal.jp/1003441",
+      "publishedAt": "2026-12-03T11:00:00+09:00",
+      "collectedAt": "2026-12-04T05:19:50+09:00",
+      "scrapedAt": "2026-12-04T05:19:50+09:00",
+      "lastVerifiedAt": "2026-12-04T05:19:50+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "42a63d2fffdc187d321f5f84aae03bf8230059b4e0937b26dab1e1306ed4e27a",
+      "trendScore": 9.91,
+      "createdAt": "2026-12-04T05:19:50+09:00",
+      "updatedAt": "2026-12-04T05:19:50+09:00"
+    },
+    {
+      "id": "https://toyokeizai.net/articles/-/966395",
+      "title": "《Suica新キャラ･毒うさぎ》カード券面に載らない不遇…キャラ交代に透けるJR東日本の\"脱･物理カード\"にかける本気",
+      "originalTitle": "《Suica新キャラ･毒うさぎ》カード券面に載らない不遇…キャラ交代に透けるJR東日本の\"脱･物理カード\"にかける本気 | ライフ | 東洋経済オンライン",
+      "summary": "《Suica新キャラ･毒うさぎ》カード券面に載らない不遇…キャラ交代に透けるJR東日本の\"脱･物理カード\"にかける本気 10分で読める 公開日時：2026/12/04 05:00 石井 徹 モバイル・ITライター フォロー SNSで｢毒うさぎ｣と呼ばれ､早くも人気者になったSuicaの新キャラクター。",
+      "summarySource": "extractive",
+      "source": "東洋経済オンライン",
+      "sourceId": "src-toyokeizai",
+      "url": "https://toyokeizai.net/articles/-/966395",
+      "originalUrl": "https://toyokeizai.net/articles/-/966395?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "finalUrl": "https://toyokeizai.net/articles/-/966395",
+      "publishedAt": "2026-12-04T05:00:00+09:00",
+      "collectedAt": "2026-12-04T05:19:52+09:00",
+      "scrapedAt": "2026-12-04T05:19:52+09:00",
+      "lastVerifiedAt": "2026-12-04T05:19:52+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "4fcd9be254ed098bdb66a39d45ff2f3b5c64abf8a66bfa19b939cf15c2c47f29",
+      "trendScore": 10.98,
+      "createdAt": "2026-12-04T05:19:52+09:00",
+      "updatedAt": "2026-12-04T05:19:52+09:00"
     }
   ],
   "sources": [
@@ -71539,8 +72057,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-03T00:49:17+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:18+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:22+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:23+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71552,8 +72070,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-03T00:49:30+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:30+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:35+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:35+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71565,8 +72083,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.85,
-      "lastFetchedAt": "2026-12-03T00:49:31+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:31+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:36+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:36+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71591,8 +72109,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.6,
-      "lastFetchedAt": "2026-12-03T00:49:31+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:31+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:36+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:37+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71604,8 +72122,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-03T00:49:31+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:31+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:37+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:37+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71617,8 +72135,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-03T00:49:31+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:32+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:37+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:37+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71630,8 +72148,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-03T00:49:32+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:33+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:37+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:38+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71643,8 +72161,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-03T00:49:33+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:34+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:39+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:40+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71747,8 +72265,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.6,
-      "lastFetchedAt": "2026-12-03T00:49:35+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:35+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:40+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:40+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71786,8 +72304,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.85,
-      "lastFetchedAt": "2026-12-03T00:49:36+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:36+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:40+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:41+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71799,8 +72317,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-03T00:49:36+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:36+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:41+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:41+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71812,8 +72330,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-03T00:49:36+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:37+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:41+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:43+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71825,8 +72343,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-03T00:49:37+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:37+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:43+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:44+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71838,8 +72356,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-03T00:49:37+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:37+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:44+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:44+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71851,8 +72369,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-03T00:49:37+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:38+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:44+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:45+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71877,8 +72395,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-03T00:49:38+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:38+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:45+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:45+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71942,8 +72460,8 @@
       "category": "学術",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-03T00:49:39+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:41+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:47+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:49+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -71955,8 +72473,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-03T00:49:44+09:00",
-      "lastSuccessAt": "2026-12-03T00:49:45+09:00",
+      "lastFetchedAt": "2026-12-04T05:19:50+09:00",
+      "lastSuccessAt": "2026-12-04T05:19:51+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72169,6 +72687,25 @@
     }
   ],
   "logs": [
+    {
+      "jobId": "collection-20261204-0519",
+      "scheduledAt": "2026-12-04T05:19:22+09:00",
+      "startedAt": "2026-12-04T05:19:22+09:00",
+      "finishedAt": "2026-12-04T05:19:52+09:00",
+      "status": "success",
+      "sourcesAttempted": 29,
+      "sourcesSucceeded": 18,
+      "sourcesFailed": 0,
+      "candidatesFound": 58,
+      "duplicatesRemoved": 4,
+      "invalidUrlsRemoved": 1,
+      "articlesPublished": 15,
+      "errors": [
+        {
+          "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
+        }
+      ]
+    },
     {
       "jobId": "collection-20261203-0049",
       "scheduledAt": "2026-12-03T00:49:17+09:00",
@@ -74141,31 +74678,12 @@
           "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
         }
       ]
-    },
-    {
-      "jobId": "collection-20260825-0514",
-      "scheduledAt": "2026-08-25T05:14:27+09:00",
-      "startedAt": "2026-08-25T05:14:27+09:00",
-      "finishedAt": "2026-08-25T05:14:59+09:00",
-      "status": "success",
-      "sourcesAttempted": 30,
-      "sourcesSucceeded": 18,
-      "sourcesFailed": 0,
-      "candidatesFound": 74,
-      "duplicatesRemoved": 1,
-      "invalidUrlsRemoved": 2,
-      "articlesPublished": 15,
-      "errors": [
-        {
-          "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
-        }
-      ]
     }
   ],
   "meta": {
-    "lastCollectionAt": "2026-12-03T00:49:46+09:00",
-    "lastSuccessAt": "2026-12-03T00:49:46+09:00",
-    "nextScheduledAt": "2026-12-03T05:00:00+09:00",
+    "lastCollectionAt": "2026-12-04T05:19:52+09:00",
+    "lastSuccessAt": "2026-12-04T05:19:52+09:00",
+    "nextScheduledAt": "2026-12-05T05:00:00+09:00",
     "lastJobStatus": "success"
   },
   "preferences": {
