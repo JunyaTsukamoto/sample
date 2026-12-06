@@ -71521,12 +71521,12 @@
         "学術"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 0.8,
       "contentHash": "619ce0b14c07a98a3bb33035aed0dd5117efe7516de38b20e7b7a510cf5cabad",
       "trendScore": 10.65,
       "createdAt": "2026-12-03T00:49:46+09:00",
-      "updatedAt": "2026-12-05T13:39:26+09:00"
+      "updatedAt": "2026-12-06T01:18:42.201Z"
     },
     {
       "id": "https://qiita.com/picnic/items/18ba57dd7a8d3db46ef4",
@@ -72562,6 +72562,521 @@
       "trendScore": 10.99,
       "createdAt": "2026-12-05T11:07:45+09:00",
       "updatedAt": "2026-12-05T11:07:45+09:00"
+    },
+    {
+      "id": "https://qiita.com/duck_ahiru_Z/items/69e55090d22d3659eb1b",
+      "title": "AIで大量に開発できる時代だからこそ、私は「作りすぎない開発」を選ぶ - Qiita",
+      "originalTitle": "AIで大量に開発できる時代だからこそ、私は「作りすぎない開発」を選ぶ",
+      "summary": "Day 6 その技術的負債、どう向き合っていますか？by MESCIUS Advent Calendar 2026 @ duck_ahiru_Z Joining Advent Calendar AIで大量に開発できる時代だからこそ、私は「作りすぎない開発」を選ぶ 生成AI AI Security 技術的負債 個人開発 0 Posted at 2026-12-06 はじめに AIのおかげで、アプリや…",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/duck_ahiru_Z/items/69e55090d22d3659eb1b",
+      "originalUrl": "https://qiita.com/duck_ahiru_Z/items/69e55090d22d3659eb1b",
+      "finalUrl": "https://qiita.com/duck_ahiru_Z/items/69e55090d22d3659eb1b",
+      "publishedAt": "2026-12-06T10:16:03+09:00",
+      "collectedAt": "2026-12-06T10:18:07+09:00",
+      "scrapedAt": "2026-12-06T10:18:07+09:00",
+      "lastVerifiedAt": "2026-12-06T10:18:07+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "生成AI",
+        "セキュリティ"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "5019b0c39823c5a9648e85deb530030b800403765d5732e50d6e16c4cf2c78f4",
+      "trendScore": 11,
+      "createdAt": "2026-12-06T10:18:07+09:00",
+      "updatedAt": "2026-12-06T10:18:07+09:00"
+    },
+    {
+      "id": "https://qiita.com/etale_cohomology/items/ef1ea6038d7f582bf4f6",
+      "title": "ERM × FP&A の断絶を、市販ツールの連結で埋める ── SAP・Anaplan・ServiceNow GRC を AI Agent が呼び出す配線図 - Qiita",
+      "originalTitle": "ERM × FP&A の断絶を、市販ツールの連結で埋める ── SAP・Anaplan・ServiceNow GRC を AI Agent が呼び出す配線図",
+      "summary": "@ etale_cohomology ( Etale Cohomology ) ERM × FP&A の断絶を、市販ツールの連結で埋める ── SAP・Anaplan・ServiceNow GRC を AI Agent が呼び出す配線図 AI SAP ServiceNow AIエージェント アーキテクチャ 0 Last updated at 2026-12-06 Posted at 2026-12…",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/etale_cohomology/items/ef1ea6038d7f582bf4f6",
+      "originalUrl": "https://qiita.com/etale_cohomology/items/ef1ea6038d7f582bf4f6",
+      "finalUrl": "https://qiita.com/etale_cohomology/items/ef1ea6038d7f582bf4f6",
+      "publishedAt": "2026-12-06T10:15:31+09:00",
+      "collectedAt": "2026-12-06T10:18:13+09:00",
+      "scrapedAt": "2026-12-06T10:18:13+09:00",
+      "lastVerifiedAt": "2026-12-06T10:18:13+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "LLM",
+        "規制"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "8729a2ad756f33779de91f26e3750603781821aadf937bd1dbb25b62183b7ff2",
+      "trendScore": 11,
+      "createdAt": "2026-12-06T10:18:13+09:00",
+      "updatedAt": "2026-12-06T10:18:13+09:00"
+    },
+    {
+      "id": "https://qiita.com/atom00/items/94bf62126d77d0f137c8",
+      "title": "危険な操作を止めるhooksを16件実測した - Qiita",
+      "originalTitle": "危険な操作を止めるhooksを16件実測した",
+      "summary": "@ atom00 危険な操作を止めるhooksを16件実測した ClaudeCode Claude AI hooks 個人開発 0 Last updated at 2026-12-06 Posted at 2026-12-06 Claude Code に作業を任せるとき、怖いのは「止めてほしい操作が、そのまま実行されてしまう」ことです。",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/atom00/items/94bf62126d77d0f137c8",
+      "originalUrl": "https://qiita.com/atom00/items/94bf62126d77d0f137c8",
+      "finalUrl": "https://qiita.com/atom00/items/94bf62126d77d0f137c8",
+      "publishedAt": "2026-12-06T09:57:05+09:00",
+      "collectedAt": "2026-12-06T10:18:19+09:00",
+      "scrapedAt": "2026-12-06T10:18:19+09:00",
+      "lastVerifiedAt": "2026-12-06T10:18:19+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "471e36db351f27776cbf1be9ccd91ceed503e9dfca3324df4d0638d4bb5fc4b1",
+      "trendScore": 10.98,
+      "createdAt": "2026-12-06T10:18:19+09:00",
+      "updatedAt": "2026-12-06T10:18:19+09:00"
+    },
+    {
+      "id": "https://qiita.com/koukin82/items/4759667894af39dd1ce4",
+      "title": "AIエンジニア、故郷の有田みかんをテックで面白くしたい - Qiita",
+      "originalTitle": "AIエンジニア、故郷の有田みかんをテックで面白くしたい",
+      "summary": "@ koukin82 ( こうきん ) Joining Advent Calendar AIエンジニア、故郷の有田みかんをテックで面白くしたい AI 糖度計 機械学習 分光センサー 1 Posted at 2026-12-05 AIエンジニア、故郷の有田みかんをテックで面白くしたい。",
+      "summarySource": "extractive",
+      "source": "Qiita (機械学習 タグ)",
+      "sourceId": "src-qiita-ml",
+      "url": "https://qiita.com/koukin82/items/4759667894af39dd1ce4",
+      "originalUrl": "https://qiita.com/koukin82/items/4759667894af39dd1ce4",
+      "finalUrl": "https://qiita.com/koukin82/items/4759667894af39dd1ce4",
+      "publishedAt": "2026-12-06T08:50:41+09:00",
+      "collectedAt": "2026-12-06T10:18:20+09:00",
+      "scrapedAt": "2026-12-06T10:18:20+09:00",
+      "lastVerifiedAt": "2026-12-06T10:18:20+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "ChatGPT",
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "9ef331f97b664ab395fe493ddd77f2b9af8c164fe00e4945f13c15a66c5a67a2",
+      "trendScore": 10.91,
+      "createdAt": "2026-12-06T10:18:20+09:00",
+      "updatedAt": "2026-12-06T10:18:20+09:00"
+    },
+    {
+      "id": "https://www.mlit.go.jp/report/press/sogo05_hh_000428.html",
+      "title": "国土交通省｜報道資料｜豪州における物流事業への日本企業の参入を支援します<br>～豪州シドニー都市圏の物流施設不足解消に貢献～",
+      "originalTitle": "���B�ɂ����镨�����Ƃւ̓��{��Ƃ̎Q�����x�����܂��`���B�V�h�j�[�s�s���̕����{�ݕs�������ɍv���`",
+      "summary": "ホーム > 報道・広報 > 報道発表資料 > 豪州における物流事業への日本企業の参入を支援します ～豪州シドニー都市圏の物流施設不足解消に貢献～ 豪州における物流事業への日本企業の参入を支援します ～豪州シドニー都市圏の物流施設不足解消に貢献～ 令和8年12月4日 オーストラリア（豪州）のシドニー西部Huntingwood地区における物流事業への株式会社海外交通・都市開発事業支援機構(JOIN)の支援の認可を行いました。",
+      "summarySource": "extractive",
+      "source": "国土交通省 報道発表",
+      "sourceId": "src-mlit",
+      "url": "https://www.mlit.go.jp/report/press/sogo05_hh_000428.html",
+      "originalUrl": "http://www.mlit.go.jp/report/press/sogo05_hh_000428.html",
+      "finalUrl": "https://www.mlit.go.jp/report/press/sogo05_hh_000428.html",
+      "publishedAt": "2026-12-04T05:00:00+09:00",
+      "collectedAt": "2026-12-06T10:18:26+09:00",
+      "scrapedAt": "2026-12-06T10:18:26+09:00",
+      "lastVerifiedAt": "2026-12-06T10:18:26+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 1,
+      "contentHash": "8d85eb3c9bc06e8f9b86ad0d685a07069046b8583efd5a884c8d984fcb606308",
+      "trendScore": 7.83,
+      "createdAt": "2026-12-06T10:18:26+09:00",
+      "updatedAt": "2026-12-06T10:18:26+09:00"
+    },
+    {
+      "id": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo16_hh_000001_00130.html",
+      "title": "国土交通省｜報道資料｜地域価値共創 産官学プラットフォームの開設について<br>～「地域とくらしのパートナー」施策パッケージ、３つ目の施策がいよいよスタート！～",
+      "originalTitle": "�n�承�l���n �Y���w�v���b�g�t�H�[���̊J�݂ɂ��ā`�u�n��Ƃ��炵�̃p�[�g�i�[�v�{��p�b�P�[�W�A�R�ڂ̎{�􂪂��悢��X�^�[�g�I�`",
+      "summary": "ホーム > 報道・広報 > 報道発表資料 > 地域価値共創 産官学プラットフォームの開設について ～「地域とくらしのパートナー」施策パッケージ、３つ目の施策がいよいよスタート！～ 地域価値共創 産官学プラットフォームの開設について ～「地域とくらしのパートナー」施策パッケージ、３つ目の施策がいよいよスタート！",
+      "summarySource": "extractive",
+      "source": "国土交通省 報道発表",
+      "sourceId": "src-mlit",
+      "url": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo16_hh_000001_00130.html",
+      "originalUrl": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo16_hh_000001_00130.html",
+      "finalUrl": "https://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo16_hh_000001_00130.html",
+      "publishedAt": "2026-12-04T05:00:00+09:00",
+      "collectedAt": "2026-12-06T10:18:26+09:00",
+      "scrapedAt": "2026-12-06T10:18:26+09:00",
+      "lastVerifiedAt": "2026-12-06T10:18:26+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 1,
+      "contentHash": "0c26909d714e1c2c3b7ad351c5141e0dc17308c77a6e10004dfeadd176de0083",
+      "trendScore": 7.83,
+      "createdAt": "2026-12-06T10:18:26+09:00",
+      "updatedAt": "2026-12-06T10:18:26+09:00"
+    },
+    {
+      "id": "https://prtimes.jp/main/html/rd/p/000001390.000074768.html",
+      "title": "算命学｜生年月日から、あなたの命式を算出【星健太郎の占い】基礎から応用まで全網羅の算命学であなたの運命を徹底解読。東洋最高峰の命理学・算命学鑑定を体感できる公式占いサイトを提供開始",
+      "originalTitle": "算命学｜生年月日から、あなたの命式を算出【星健太郎の占い】基礎から応用まで全網羅の算命学であなたの運命を徹底解読。東洋最高峰の命理学・算命学鑑定を体感できる公式占いサイトを提供開始",
+      "summary": "算命学｜生年月日から、あなたの命式を算出【星健太郎の占い】基礎から応用まで全網羅の算命学であなたの運命を徹底解読。東洋最高峰の命理学・算命学鑑定を体感できる公式占いサイトを提供開始 株式会社レンサ 2026年12月4日 16時00分 いいね！",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000001390.000074768.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000001390.000074768.html",
+      "finalUrl": "https://prtimes.jp/main/html/rd/p/000001390.000074768.html",
+      "publishedAt": "2026-12-06T10:10:02+09:00",
+      "collectedAt": "2026-12-06T10:18:27+09:00",
+      "scrapedAt": "2026-12-06T10:18:27+09:00",
+      "lastVerifiedAt": "2026-12-06T10:18:27+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "ae4420e640fb4748caaff350d74566abe1c031be1107fa9c991c072211450f94",
+      "trendScore": 10.99,
+      "createdAt": "2026-12-06T10:18:27+09:00",
+      "updatedAt": "2026-12-06T10:18:27+09:00"
+    },
+    {
+      "id": "https://prtimes.jp/main/html/rd/p/000000426.000010125.html",
+      "title": "世界最大規模の1on1ソロダンスバトルイベントの予選大会『マイナビDANCEALIVE 2027 CHARISMAX Ⅴ』開催決定！",
+      "originalTitle": "世界最大規模の1on1ソロダンスバトルイベントの予選大会『マイナビDANCEALIVE 2027 CHARISMAX Ｖ』開催決定！",
+      "summary": "世界最大規模の1on1ソロダンスバトルイベントの予選大会『マイナビDANCEALIVE 2027 CHARISMAX Ⅴ』開催決定！＠スカラエスパシ\u0000\u0000オ (福岡県福岡市中央区渡辺通4丁目8-28 F.",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000426.000010125.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000426.000010125.html",
+      "finalUrl": "https://prtimes.jp/main/html/rd/p/000000426.000010125.html",
+      "publishedAt": "2026-12-06T10:10:02+09:00",
+      "collectedAt": "2026-12-06T10:18:27+09:00",
+      "scrapedAt": "2026-12-06T10:18:27+09:00",
+      "lastVerifiedAt": "2026-12-06T10:18:27+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "c8f5477edeb2c18dc543e52693871d8fb6bd4498669a3b3162dbbaef02d5a818",
+      "trendScore": 10.99,
+      "createdAt": "2026-12-06T10:18:27+09:00",
+      "updatedAt": "2026-12-06T10:18:27+09:00"
+    },
+    {
+      "id": "https://prtimes.jp/main/html/rd/p/000000208.000024770.html",
+      "title": "先輩ママたちの口コミで選ばれました！「ママ&キッズ ナチュラルマーククリーム」が「ママリ口コミ大賞2027」の妊娠線ケア部門にて大賞を受賞！",
+      "originalTitle": "先輩ママたちの口コミで選ばれました！「ママ&キッズ ナチュラルマーククリーム」が「ママリ口コミ大賞2027」の妊娠線ケア部門にて大賞を受賞！",
+      "summary": "先輩ママたちの口コミで選ばれました！「ママ&キッズ ナチュラルマーククリーム」が「ママリ口コミ大賞2027」の妊娠線ケア部門にて大賞を受賞！ママ向けアプリ「ママリ」のママたちから、「ママ＆キッズ」の妊娠ボディケアクリームが大賞に選ばれています。",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000208.000024770.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000208.000024770.html",
+      "finalUrl": "https://prtimes.jp/main/html/rd/p/000000208.000024770.html",
+      "publishedAt": "2026-12-06T10:10:02+09:00",
+      "collectedAt": "2026-12-06T10:18:27+09:00",
+      "scrapedAt": "2026-12-06T10:18:27+09:00",
+      "lastVerifiedAt": "2026-12-06T10:18:27+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "研究開発",
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "476c832d2a01435272ad69651896092eb676d518a12b5dd9d160a95d1ad790d4",
+      "trendScore": 10.99,
+      "createdAt": "2026-12-06T10:18:27+09:00",
+      "updatedAt": "2026-12-06T10:18:27+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1003650",
+      "title": "自転車ヘルメット着用の努力義務は死傷者を減少させたのか 京都府立医科大学が検証",
+      "originalTitle": "自転車ヘルメット着用の努力義務は死傷者を減少させたのか　京都府立医科大学が検証",
+      "summary": "TOP > 研究成果 > 自転車ヘルメット着用の努力義務は死傷者を減少させたのか 京都府立医科大学が検証 2026年12月5日 自転車ヘルメット着用の努力義務は死傷者を減少させたのか 京都府立医科大学が検証 大学ジャーナルオンライン編集部 交通事故 京都府立医科大学 京都府立医科大学の調査で、2023年4月に施行された自転車ヘルメット着用の努力義務化後、自転車乗用中の大人の死傷率・死亡率・致死率に明らかな変化は見られないことがわかった。",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1003650",
+      "originalUrl": "https://univ-journal.jp/1003650/",
+      "finalUrl": "https://univ-journal.jp/1003650",
+      "publishedAt": "2026-12-05T17:00:31+09:00",
+      "collectedAt": "2026-12-06T10:18:35+09:00",
+      "scrapedAt": "2026-12-06T10:18:35+09:00",
+      "lastVerifiedAt": "2026-12-06T10:18:35+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "e5bf28b1ac0b27ce94207f7711804c6829af66fbf4efb6ee836c630dc0eaf14b",
+      "trendScore": 9.97,
+      "createdAt": "2026-12-06T10:18:35+09:00",
+      "updatedAt": "2026-12-06T10:18:35+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1003675",
+      "title": "東京23区大学定員規制「撤廃」に係る緊急要望を提出 東京都と特別区長会",
+      "originalTitle": "東京23区大学定員規制「撤廃」に係る緊急要望を提出　東京都と特別区長会",
+      "summary": "TOP > トピックス > 東京23区大学定員規制「撤廃」に係る緊急要望を提出 東京都と特別区長会 2026年12月5日 東京23区大学定員規制「撤廃」に係る緊急要望を提出 東京都と特別区長会 大学ジャーナルオンライン編集部 23区規制 東京都及び特別区長会は国に対し、東京23区であることのみを理由に大学の定員増を認めない「東京23区の大学定員規制」の早期かつ確実な撤廃を求める緊急要望を行った。",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1003675",
+      "originalUrl": "https://univ-journal.jp/1003675/",
+      "finalUrl": "https://univ-journal.jp/1003675",
+      "publishedAt": "2026-12-05T11:00:38+09:00",
+      "collectedAt": "2026-12-06T10:18:36+09:00",
+      "scrapedAt": "2026-12-06T10:18:36+09:00",
+      "lastVerifiedAt": "2026-12-06T10:18:36+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "規制",
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "180867c16740b3cb06e3fd6179d4b0111eedfdeb7f9478d53d6da58b6fc7dc75",
+      "trendScore": 9.61,
+      "createdAt": "2026-12-06T10:18:36+09:00",
+      "updatedAt": "2026-12-06T10:18:36+09:00"
+    },
+    {
+      "id": "https://toyokeizai.net/articles/-/966412",
+      "title": "秀吉が｢我が子の誕生｣で一族にも警戒心\"秀長ですら距離が生じた\"背景と､《秀長の晩年》にまつわる｢恐ろしい噂｣",
+      "originalTitle": "秀吉が｢我が子の誕生｣で一族にも警戒心\"秀長ですら距離が生じた\"背景と､《秀長の晩年》にまつわる｢恐ろしい噂｣ | キャリア・教育 | 東洋経済オンライン",
+      "summary": "秀吉が｢我が子の誕生｣で一族にも警戒心\"秀長ですら距離が生じた\"背景と､《秀長の晩年》にまつわる｢恐ろしい噂｣ 6分で読める 公開日時：2026/12/06 10:00 真山 知幸 伝記作家、偉人研究家、芸術修士（MFA） フォロー 連載｢秀吉を天下人にした男､豊臣秀長の実像｣の第51回は､秀長の病状と噂された祟りについて真山知幸氏が解説します。",
+      "summarySource": "extractive",
+      "source": "東洋経済オンライン",
+      "sourceId": "src-toyokeizai",
+      "url": "https://toyokeizai.net/articles/-/966412",
+      "originalUrl": "https://toyokeizai.net/articles/-/966412?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "finalUrl": "https://toyokeizai.net/articles/-/966412",
+      "publishedAt": "2026-12-06T10:00:00+09:00",
+      "collectedAt": "2026-12-06T10:18:39+09:00",
+      "scrapedAt": "2026-12-06T10:18:39+09:00",
+      "lastVerifiedAt": "2026-12-06T10:18:39+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "4001e7cda28e2a77687dadd7bd6e67e39e2d69f874e678f700969d6677dd2f8d",
+      "trendScore": 10.98,
+      "createdAt": "2026-12-06T10:18:39+09:00",
+      "updatedAt": "2026-12-06T10:18:39+09:00"
+    },
+    {
+      "id": "https://toyokeizai.net/articles/-/966399",
+      "title": "【ぼくのネコはなぜ死んだの？】獣医病理医が見た､動物たちの壮絶な\"生と死のリアル\"がスゴかった｢日常に潜む危険も｣",
+      "originalTitle": "【ぼくのネコはなぜ死んだの？】獣医病理医が見た､動物たちの壮絶な\"生と死のリアル\"がスゴかった｢日常に潜む危険も｣ | ライフ | 東洋経済オンライン",
+      "summary": "【ぼくのネコはなぜ死んだの？】獣医病理医が見た､動物たちの壮絶な\"生と死のリアル\"がスゴかった｢日常に潜む危険も｣ 10分で読める 公開日時：2026/12/06 08:30 印南 敦史 作家、書評家 フォロー ペットの死に直面した飼い主として､｢なぜ死んだのか｣という問いは重く心に残ります。",
+      "summarySource": "extractive",
+      "source": "東洋経済オンライン",
+      "sourceId": "src-toyokeizai",
+      "url": "https://toyokeizai.net/articles/-/966399",
+      "originalUrl": "https://toyokeizai.net/articles/-/966399?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "finalUrl": "https://toyokeizai.net/articles/-/966399",
+      "publishedAt": "2026-12-06T08:30:00+09:00",
+      "collectedAt": "2026-12-06T10:18:39+09:00",
+      "scrapedAt": "2026-12-06T10:18:39+09:00",
+      "lastVerifiedAt": "2026-12-06T10:18:39+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "2f3d09e4efe45f171c5931bd7211c53af6783030f9ab849cafba4006dcf4077d",
+      "trendScore": 10.89,
+      "createdAt": "2026-12-06T10:18:39+09:00",
+      "updatedAt": "2026-12-06T10:18:39+09:00"
+    },
+    {
+      "id": "https://toyokeizai.net/articles/-/966608?display=b",
+      "title": "少数精鋭の組織だからこそ､社員には｢事務は作業であって仕事ではない。仕事とは考え抜くこと｣と伝えている",
+      "originalTitle": "少数精鋭の組織だからこそ､社員には｢事務は作業であって仕事ではない。仕事とは考え抜くこと｣と伝えている | 政治・経済・投資 | 東洋経済オンライン",
+      "summary": "政治・経済・投資 #21世紀の証言 西浦三郎 少数精鋭の組織だからこそ､社員には｢事務は作業であって仕事ではない。仕事とは考え抜くこと｣と伝えている 3分で読める 公開日時：2026/12/06 08:00 有料会員限定 ヒューリック会長の西浦三郎氏（撮影：尾形文繁） 大塚 隆史 東洋経済 記者 フォロー 1 /1 PAGES オフィスビルで「駅近、中規模、都心一等地」のニッチ戦略を採り業容を拡大…",
+      "summarySource": "extractive",
+      "source": "東洋経済オンライン",
+      "sourceId": "src-toyokeizai",
+      "url": "https://toyokeizai.net/articles/-/966608?display=b",
+      "originalUrl": "https://toyokeizai.net/articles/-/966608?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "finalUrl": "https://toyokeizai.net/articles/-/966608?display=b",
+      "publishedAt": "2026-12-06T08:00:00+09:00",
+      "collectedAt": "2026-12-06T10:18:40+09:00",
+      "scrapedAt": "2026-12-06T10:18:40+09:00",
+      "lastVerifiedAt": "2026-12-06T10:18:40+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "社会×データ",
+      "categories": [
+        "社会×データ"
+      ],
+      "tags": [
+        "社会×データ"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "45b430751fa57f230e81e395d64af77415276e0bce31c09e4f53132162c1bbf6",
+      "trendScore": 10.86,
+      "createdAt": "2026-12-06T10:18:40+09:00",
+      "updatedAt": "2026-12-06T10:18:40+09:00"
+    },
+    {
+      "id": "https://diamond.jp/articles/-/405077",
+      "title": "「自分から連絡しないと、誰からも連絡が来ない」という人に知ってほしいこと［見逃し配信・12月第1週］",
+      "originalTitle": "「自分から連絡しないと、誰からも連絡が来ない」という人に知ってほしいこと［見逃し配信・12月第1週］ - 書籍編集局から",
+      "summary": "先週（金～木）の「書籍オンライン」で、特に読者の反響が大きかった「人気記事BEST5」をご紹介します。【週間人気記事1位】 「自分から連絡しないと、誰からも連絡が来ない」という人に知ってほしいこと Photo: Adobe Stock 週間ランキング1位は>>> こちらの記事 です。",
+      "summarySource": "extractive",
+      "source": "ダイヤモンド・オンライン",
+      "sourceId": "src-diamond",
+      "url": "https://diamond.jp/articles/-/405077",
+      "originalUrl": "https://diamond.jp/articles/-/405077",
+      "finalUrl": "https://diamond.jp/articles/-/405077",
+      "publishedAt": "2026-12-06T10:00:00+09:00",
+      "collectedAt": "2026-12-06T10:18:42+09:00",
+      "scrapedAt": "2026-12-06T10:18:42+09:00",
+      "lastVerifiedAt": "2026-12-06T10:18:42+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "a8b62f593e496f1b75bea0dd972d864220f5ee2bac6997485f4fc5a5dd11b1fc",
+      "trendScore": 10.98,
+      "createdAt": "2026-12-06T10:18:42+09:00",
+      "updatedAt": "2026-12-06T10:18:42+09:00"
     }
   ],
   "sources": [
@@ -72574,8 +73089,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-05T11:07:12+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:14+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:06+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:07+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72587,8 +73102,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-05T11:07:29+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:29+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:19+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:20+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72600,8 +73115,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.85,
-      "lastFetchedAt": "2026-12-05T11:07:30+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:30+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:20+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:21+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72626,8 +73141,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.6,
-      "lastFetchedAt": "2026-12-05T11:07:30+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:30+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:21+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:21+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72639,8 +73154,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-05T11:07:30+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:30+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:21+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:21+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72652,8 +73167,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-05T11:07:30+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:30+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:21+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:22+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72665,8 +73180,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-05T11:07:30+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:31+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:22+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:22+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72678,8 +73193,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-05T11:07:32+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:32+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:23+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:24+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72782,8 +73297,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.6,
-      "lastFetchedAt": "2026-12-05T11:07:33+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:33+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:26+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:26+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72821,8 +73336,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.85,
-      "lastFetchedAt": "2026-12-05T11:07:34+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:34+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:27+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:28+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72834,8 +73349,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-05T11:07:34+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:35+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:28+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:28+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72847,8 +73362,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-05T11:07:35+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:36+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:28+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:29+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72860,8 +73375,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-05T11:07:36+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:36+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:29+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:30+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72873,8 +73388,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-05T11:07:36+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:36+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:30+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:30+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72886,8 +73401,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-05T11:07:36+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:37+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:30+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:31+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72912,8 +73427,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-05T11:07:37+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:37+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:31+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:31+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72977,8 +73492,8 @@
       "category": "学術",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-05T11:07:39+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:40+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:33+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:34+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -72990,8 +73505,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-05T11:07:42+09:00",
-      "lastSuccessAt": "2026-12-05T11:07:43+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:37+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:38+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -73003,8 +73518,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-11-30T10:40:07+09:00",
-      "lastSuccessAt": "2026-11-30T10:40:08+09:00",
+      "lastFetchedAt": "2026-12-06T10:18:40+09:00",
+      "lastSuccessAt": "2026-12-06T10:18:41+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -73204,6 +73719,25 @@
     }
   ],
   "logs": [
+    {
+      "jobId": "collection-20261206-1018",
+      "scheduledAt": "2026-12-06T10:18:06+09:00",
+      "startedAt": "2026-12-06T10:18:06+09:00",
+      "finishedAt": "2026-12-06T10:18:42+09:00",
+      "status": "success",
+      "sourcesAttempted": 29,
+      "sourcesSucceeded": 19,
+      "sourcesFailed": 0,
+      "candidatesFound": 62,
+      "duplicatesRemoved": 9,
+      "invalidUrlsRemoved": 2,
+      "articlesPublished": 15,
+      "errors": [
+        {
+          "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
+        }
+      ]
+    },
     {
       "jobId": "collection-20261205-1107",
       "scheduledAt": "2026-12-05T11:07:12+09:00",
@@ -75176,31 +75710,12 @@
           "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
         }
       ]
-    },
-    {
-      "jobId": "collection-20260827-0732",
-      "scheduledAt": "2026-08-27T07:32:02+09:00",
-      "startedAt": "2026-08-27T07:32:02+09:00",
-      "finishedAt": "2026-08-27T07:32:33+09:00",
-      "status": "success",
-      "sourcesAttempted": 30,
-      "sourcesSucceeded": 18,
-      "sourcesFailed": 0,
-      "candidatesFound": 54,
-      "duplicatesRemoved": 3,
-      "invalidUrlsRemoved": 1,
-      "articlesPublished": 15,
-      "errors": [
-        {
-          "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
-        }
-      ]
     }
   ],
   "meta": {
-    "lastCollectionAt": "2026-12-05T11:07:45+09:00",
-    "lastSuccessAt": "2026-12-05T11:07:45+09:00",
-    "nextScheduledAt": "2026-12-06T05:00:00+09:00",
+    "lastCollectionAt": "2026-12-06T10:18:42+09:00",
+    "lastSuccessAt": "2026-12-06T10:18:42+09:00",
+    "nextScheduledAt": "2026-12-07T05:00:00+09:00",
     "lastJobStatus": "success"
   },
   "preferences": {
