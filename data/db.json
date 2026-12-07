@@ -72577,11 +72577,11 @@
       "publishedAt": "2026-12-06T10:16:03+09:00",
       "collectedAt": "2026-12-06T10:18:07+09:00",
       "scrapedAt": "2026-12-06T10:18:07+09:00",
-      "lastVerifiedAt": "2026-12-06T10:18:07+09:00",
+      "lastVerifiedAt": "2026-12-07T13:28:31+09:00",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "linkStatus": "valid",
-      "validationError": null,
+      "linkStatus": "broken",
+      "validationError": "トップページに到達",
       "category": "AI",
       "categories": [
         "AI"
@@ -72591,12 +72591,12 @@
         "セキュリティ"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 0.7,
       "contentHash": "5019b0c39823c5a9648e85deb530030b800403765d5732e50d6e16c4cf2c78f4",
       "trendScore": 11,
       "createdAt": "2026-12-06T10:18:07+09:00",
-      "updatedAt": "2026-12-06T10:18:07+09:00"
+      "updatedAt": "2026-12-07T13:28:31+09:00"
     },
     {
       "id": "https://qiita.com/etale_cohomology/items/ef1ea6038d7f582bf4f6",
@@ -72612,11 +72612,11 @@
       "publishedAt": "2026-12-06T10:15:31+09:00",
       "collectedAt": "2026-12-06T10:18:13+09:00",
       "scrapedAt": "2026-12-06T10:18:13+09:00",
-      "lastVerifiedAt": "2026-12-06T10:18:13+09:00",
+      "lastVerifiedAt": "2026-12-07T13:28:31+09:00",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "linkStatus": "valid",
-      "validationError": null,
+      "linkStatus": "broken",
+      "validationError": "トップページに到達",
       "category": "AI",
       "categories": [
         "AI"
@@ -72626,12 +72626,12 @@
         "規制"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 0.7,
       "contentHash": "8729a2ad756f33779de91f26e3750603781821aadf937bd1dbb25b62183b7ff2",
       "trendScore": 11,
       "createdAt": "2026-12-06T10:18:13+09:00",
-      "updatedAt": "2026-12-06T10:18:13+09:00"
+      "updatedAt": "2026-12-07T13:28:31+09:00"
     },
     {
       "id": "https://qiita.com/atom00/items/94bf62126d77d0f137c8",
@@ -72647,11 +72647,11 @@
       "publishedAt": "2026-12-06T09:57:05+09:00",
       "collectedAt": "2026-12-06T10:18:19+09:00",
       "scrapedAt": "2026-12-06T10:18:19+09:00",
-      "lastVerifiedAt": "2026-12-06T10:18:19+09:00",
+      "lastVerifiedAt": "2026-12-07T13:28:32+09:00",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "linkStatus": "valid",
-      "validationError": null,
+      "linkStatus": "broken",
+      "validationError": "トップページに到達",
       "category": "AI",
       "categories": [
         "AI"
@@ -72660,12 +72660,12 @@
         "AI"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 0.7,
       "contentHash": "471e36db351f27776cbf1be9ccd91ceed503e9dfca3324df4d0638d4bb5fc4b1",
       "trendScore": 10.98,
       "createdAt": "2026-12-06T10:18:19+09:00",
-      "updatedAt": "2026-12-06T10:18:19+09:00"
+      "updatedAt": "2026-12-07T13:28:32+09:00"
     },
     {
       "id": "https://qiita.com/koukin82/items/4759667894af39dd1ce4",
@@ -72681,11 +72681,11 @@
       "publishedAt": "2026-12-06T08:50:41+09:00",
       "collectedAt": "2026-12-06T10:18:20+09:00",
       "scrapedAt": "2026-12-06T10:18:20+09:00",
-      "lastVerifiedAt": "2026-12-06T10:18:20+09:00",
+      "lastVerifiedAt": "2026-12-07T13:28:32+09:00",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "linkStatus": "valid",
-      "validationError": null,
+      "linkStatus": "broken",
+      "validationError": "トップページに到達",
       "category": "AI",
       "categories": [
         "AI"
@@ -72695,12 +72695,12 @@
         "AI"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 0.7,
       "contentHash": "9ef331f97b664ab395fe493ddd77f2b9af8c164fe00e4945f13c15a66c5a67a2",
       "trendScore": 10.91,
       "createdAt": "2026-12-06T10:18:20+09:00",
-      "updatedAt": "2026-12-06T10:18:20+09:00"
+      "updatedAt": "2026-12-07T13:28:32+09:00"
     },
     {
       "id": "https://www.mlit.go.jp/report/press/sogo05_hh_000428.html",
@@ -72784,11 +72784,11 @@
       "publishedAt": "2026-12-06T10:10:02+09:00",
       "collectedAt": "2026-12-06T10:18:27+09:00",
       "scrapedAt": "2026-12-06T10:18:27+09:00",
-      "lastVerifiedAt": "2026-12-06T10:18:27+09:00",
+      "lastVerifiedAt": "2026-12-07T13:28:32+09:00",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "linkStatus": "valid",
-      "validationError": null,
+      "linkStatus": "broken",
+      "validationError": "トップページに到達",
       "category": "新事業",
       "categories": [
         "新事業"
@@ -72797,12 +72797,12 @@
         "新事業"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 0.6,
       "contentHash": "ae4420e640fb4748caaff350d74566abe1c031be1107fa9c991c072211450f94",
       "trendScore": 10.99,
       "createdAt": "2026-12-06T10:18:27+09:00",
-      "updatedAt": "2026-12-06T10:18:27+09:00"
+      "updatedAt": "2026-12-07T13:28:32+09:00"
     },
     {
       "id": "https://prtimes.jp/main/html/rd/p/000000426.000010125.html",
@@ -72818,11 +72818,11 @@
       "publishedAt": "2026-12-06T10:10:02+09:00",
       "collectedAt": "2026-12-06T10:18:27+09:00",
       "scrapedAt": "2026-12-06T10:18:27+09:00",
-      "lastVerifiedAt": "2026-12-06T10:18:27+09:00",
+      "lastVerifiedAt": "2026-12-07T13:28:32+09:00",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "linkStatus": "valid",
-      "validationError": null,
+      "linkStatus": "broken",
+      "validationError": "トップページに到達",
       "category": "新事業",
       "categories": [
         "新事業"
@@ -72831,12 +72831,12 @@
         "新事業"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 0.6,
       "contentHash": "c8f5477edeb2c18dc543e52693871d8fb6bd4498669a3b3162dbbaef02d5a818",
       "trendScore": 10.99,
       "createdAt": "2026-12-06T10:18:27+09:00",
-      "updatedAt": "2026-12-06T10:18:27+09:00"
+      "updatedAt": "2026-12-07T13:28:32+09:00"
     },
     {
       "id": "https://prtimes.jp/main/html/rd/p/000000208.000024770.html",
@@ -72852,11 +72852,11 @@
       "publishedAt": "2026-12-06T10:10:02+09:00",
       "collectedAt": "2026-12-06T10:18:27+09:00",
       "scrapedAt": "2026-12-06T10:18:27+09:00",
-      "lastVerifiedAt": "2026-12-06T10:18:27+09:00",
+      "lastVerifiedAt": "2026-12-07T13:28:32+09:00",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "linkStatus": "valid",
-      "validationError": null,
+      "linkStatus": "broken",
+      "validationError": "トップページに到達",
       "category": "制度",
       "categories": [
         "制度"
@@ -72866,12 +72866,12 @@
         "制度"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 0.6,
       "contentHash": "476c832d2a01435272ad69651896092eb676d518a12b5dd9d160a95d1ad790d4",
       "trendScore": 10.99,
       "createdAt": "2026-12-06T10:18:27+09:00",
-      "updatedAt": "2026-12-06T10:18:27+09:00"
+      "updatedAt": "2026-12-07T13:28:32+09:00"
     },
     {
       "id": "https://univ-journal.jp/1003650",
@@ -72887,11 +72887,11 @@
       "publishedAt": "2026-12-05T17:00:31+09:00",
       "collectedAt": "2026-12-06T10:18:35+09:00",
       "scrapedAt": "2026-12-06T10:18:35+09:00",
-      "lastVerifiedAt": "2026-12-06T10:18:35+09:00",
-      "httpStatus": 200,
+      "lastVerifiedAt": "2026-12-07T13:28:32+09:00",
+      "httpStatus": 403,
       "contentType": "text/html; charset=UTF-8",
-      "linkStatus": "valid",
-      "validationError": null,
+      "linkStatus": "broken",
+      "validationError": "想定外のHTTP 403",
       "category": "学術",
       "categories": [
         "学術"
@@ -72900,12 +72900,12 @@
         "学術"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 0.75,
       "contentHash": "e5bf28b1ac0b27ce94207f7711804c6829af66fbf4efb6ee836c630dc0eaf14b",
       "trendScore": 9.97,
       "createdAt": "2026-12-06T10:18:35+09:00",
-      "updatedAt": "2026-12-06T10:18:35+09:00"
+      "updatedAt": "2026-12-07T13:28:32+09:00"
     },
     {
       "id": "https://univ-journal.jp/1003675",
@@ -72921,11 +72921,11 @@
       "publishedAt": "2026-12-05T11:00:38+09:00",
       "collectedAt": "2026-12-06T10:18:36+09:00",
       "scrapedAt": "2026-12-06T10:18:36+09:00",
-      "lastVerifiedAt": "2026-12-06T10:18:36+09:00",
+      "lastVerifiedAt": "2026-12-07T13:28:34+09:00",
       "httpStatus": 200,
       "contentType": "text/html; charset=UTF-8",
-      "linkStatus": "valid",
-      "validationError": null,
+      "linkStatus": "broken",
+      "validationError": "トップページに到達",
       "category": "制度",
       "categories": [
         "制度"
@@ -72935,12 +72935,12 @@
         "制度"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 0.75,
       "contentHash": "180867c16740b3cb06e3fd6179d4b0111eedfdeb7f9478d53d6da58b6fc7dc75",
       "trendScore": 9.61,
       "createdAt": "2026-12-06T10:18:36+09:00",
-      "updatedAt": "2026-12-06T10:18:36+09:00"
+      "updatedAt": "2026-12-07T13:28:34+09:00"
     },
     {
       "id": "https://toyokeizai.net/articles/-/966412",
@@ -72956,11 +72956,11 @@
       "publishedAt": "2026-12-06T10:00:00+09:00",
       "collectedAt": "2026-12-06T10:18:39+09:00",
       "scrapedAt": "2026-12-06T10:18:39+09:00",
-      "lastVerifiedAt": "2026-12-06T10:18:39+09:00",
+      "lastVerifiedAt": "2026-12-07T13:28:35+09:00",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "linkStatus": "valid",
-      "validationError": null,
+      "linkStatus": "broken",
+      "validationError": "トップページに到達",
       "category": "学術",
       "categories": [
         "学術"
@@ -72969,12 +72969,12 @@
         "学術"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 0.8,
       "contentHash": "4001e7cda28e2a77687dadd7bd6e67e39e2d69f874e678f700969d6677dd2f8d",
       "trendScore": 10.98,
       "createdAt": "2026-12-06T10:18:39+09:00",
-      "updatedAt": "2026-12-06T10:18:39+09:00"
+      "updatedAt": "2026-12-07T13:28:35+09:00"
     },
     {
       "id": "https://toyokeizai.net/articles/-/966399",
@@ -72990,11 +72990,11 @@
       "publishedAt": "2026-12-06T08:30:00+09:00",
       "collectedAt": "2026-12-06T10:18:39+09:00",
       "scrapedAt": "2026-12-06T10:18:39+09:00",
-      "lastVerifiedAt": "2026-12-06T10:18:39+09:00",
+      "lastVerifiedAt": "2026-12-07T13:28:36+09:00",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "linkStatus": "valid",
-      "validationError": null,
+      "linkStatus": "broken",
+      "validationError": "トップページに到達",
       "category": "新事業",
       "categories": [
         "新事業"
@@ -73003,12 +73003,12 @@
         "新事業"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 0.8,
       "contentHash": "2f3d09e4efe45f171c5931bd7211c53af6783030f9ab849cafba4006dcf4077d",
       "trendScore": 10.89,
       "createdAt": "2026-12-06T10:18:39+09:00",
-      "updatedAt": "2026-12-06T10:18:39+09:00"
+      "updatedAt": "2026-12-07T13:28:36+09:00"
     },
     {
       "id": "https://toyokeizai.net/articles/-/966608?display=b",
@@ -73024,10 +73024,10 @@
       "publishedAt": "2026-12-06T08:00:00+09:00",
       "collectedAt": "2026-12-06T10:18:40+09:00",
       "scrapedAt": "2026-12-06T10:18:40+09:00",
-      "lastVerifiedAt": "2026-12-06T10:18:40+09:00",
+      "lastVerifiedAt": "2026-12-07T13:28:37+09:00",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "linkStatus": "redirected",
+      "linkStatus": "valid",
       "validationError": null,
       "category": "社会×データ",
       "categories": [
@@ -73042,7 +73042,7 @@
       "contentHash": "45b430751fa57f230e81e395d64af77415276e0bce31c09e4f53132162c1bbf6",
       "trendScore": 10.86,
       "createdAt": "2026-12-06T10:18:40+09:00",
-      "updatedAt": "2026-12-06T10:18:40+09:00"
+      "updatedAt": "2026-12-07T13:28:37+09:00"
     },
     {
       "id": "https://diamond.jp/articles/-/405077",
@@ -73058,11 +73058,11 @@
       "publishedAt": "2026-12-06T10:00:00+09:00",
       "collectedAt": "2026-12-06T10:18:42+09:00",
       "scrapedAt": "2026-12-06T10:18:42+09:00",
-      "lastVerifiedAt": "2026-12-06T10:18:42+09:00",
+      "lastVerifiedAt": "2026-12-07T13:28:38+09:00",
       "httpStatus": 200,
       "contentType": "text/html; charset=utf-8",
-      "linkStatus": "valid",
-      "validationError": null,
+      "linkStatus": "broken",
+      "validationError": "トップページに到達",
       "category": "学術",
       "categories": [
         "学術"
@@ -73071,12 +73071,12 @@
         "学術"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 0.8,
       "contentHash": "a8b62f593e496f1b75bea0dd972d864220f5ee2bac6997485f4fc5a5dd11b1fc",
       "trendScore": 10.98,
       "createdAt": "2026-12-06T10:18:42+09:00",
-      "updatedAt": "2026-12-06T10:18:42+09:00"
+      "updatedAt": "2026-12-07T13:28:38+09:00"
     },
     {
       "id": "https://qiita.com/Mt-yutto/items/fb795641f75a813048b1",
