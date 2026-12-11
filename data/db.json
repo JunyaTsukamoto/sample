@@ -73967,12 +73967,12 @@
         "学術"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 0.8,
       "contentHash": "63861ce71f6797095e2af8a80821d153d53030d940f096af6e806ee61e3e2771",
       "trendScore": 10.76,
       "createdAt": "2026-12-08T15:35:03+09:00",
-      "updatedAt": "2026-12-10T20:29:09+09:00"
+      "updatedAt": "2026-12-11T09:54:04.765Z"
     },
     {
       "id": "https://diamond.jp/articles/-/405328",
@@ -75044,6 +75044,520 @@
       "trendScore": 10.64,
       "createdAt": "2026-12-10T17:37:29+09:00",
       "updatedAt": "2026-12-10T17:37:29+09:00"
+    },
+    {
+      "id": "https://qiita.com/sponge841841/items/f45b34e8a45ec4b50074",
+      "title": "GitLabの隠しAIコンテキストとは？プロンプト注入との違い - Qiita",
+      "originalTitle": "GitLabの隠しAIコンテキストとは？プロンプト注入との違い",
+      "summary": "@ sponge841841 ( ちっち ) Joining Advent Calendar GitLabの隠しAIコンテキストとは？プロンプト注入との違い AI Security GitLab 0 Posted at 2026-12-11 個人開発しているもの 日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形にしています。",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/sponge841841/items/f45b34e8a45ec4b50074",
+      "originalUrl": "https://qiita.com/sponge841841/items/f45b34e8a45ec4b50074",
+      "finalUrl": "https://qiita.com/sponge841841/items/f45b34e8a45ec4b50074",
+      "publishedAt": "2026-12-11T18:17:20+09:00",
+      "collectedAt": "2026-12-11T18:53:31+09:00",
+      "scrapedAt": "2026-12-11T18:53:31+09:00",
+      "lastVerifiedAt": "2026-12-11T18:53:31+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "セキュリティ",
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "a2566777b6efe426d06ec12afadc2db03b12539b76c7b9a9fb985132f96e35b3",
+      "trendScore": 10.96,
+      "createdAt": "2026-12-11T18:53:31+09:00",
+      "updatedAt": "2026-12-11T18:53:31+09:00"
+    },
+    {
+      "id": "https://qiita.com/sc-nakamura/items/0534fa6da8b7b8292cd7",
+      "title": "Claude公式ブログに従えば最強の開発環境ができる説 - Qiita",
+      "originalTitle": "Claude公式ブログに従えば最強の開発環境ができる説",
+      "summary": "@ sc-nakamura in 株式会社Shizen Connect Claude公式ブログに従えば最強の開発環境ができる説 ClaudeCode Anthropic AI 0 Last updated at 2026-12-11 Posted at 2026-12-11 3行で分かるまとめ Claude公式ブログ claude.",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/sc-nakamura/items/0534fa6da8b7b8292cd7",
+      "originalUrl": "https://qiita.com/sc-nakamura/items/0534fa6da8b7b8292cd7",
+      "finalUrl": "https://qiita.com/sc-nakamura/items/0534fa6da8b7b8292cd7",
+      "publishedAt": "2026-12-11T18:16:10+09:00",
+      "collectedAt": "2026-12-11T18:53:37+09:00",
+      "scrapedAt": "2026-12-11T18:53:37+09:00",
+      "lastVerifiedAt": "2026-12-11T18:53:37+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "セキュリティ",
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "00119fad4fe4dd689245b90240979f8d586ff0f8a416432c24dacc1b7d820131",
+      "trendScore": 10.96,
+      "createdAt": "2026-12-11T18:53:37+09:00",
+      "updatedAt": "2026-12-11T18:53:37+09:00"
+    },
+    {
+      "id": "https://qiita.com/fuetas/items/da6cea05f3826f21f40d",
+      "title": "ブログをAIに評価させたら「3年後の先取り」と言われた - Qiita",
+      "originalTitle": "ブログをAIに評価させたら「3年後の先取り」と言われた",
+      "summary": "@ fuetas ( えり と そら（Muse） ) ブログをAIに評価させたら「3年後の先取り」と言われた AI ブログ Muse 0 Posted at 2026-12-11 ブログの記事をGoogleのAI検索に読ませて評価してもらったら、「3年後の当たり前の働き方・作り方を先取りして、手動で試している状態」と言われました。",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/fuetas/items/da6cea05f3826f21f40d",
+      "originalUrl": "https://qiita.com/fuetas/items/da6cea05f3826f21f40d",
+      "finalUrl": "https://qiita.com/fuetas/items/da6cea05f3826f21f40d",
+      "publishedAt": "2026-12-11T18:09:43+09:00",
+      "collectedAt": "2026-12-11T18:53:37+09:00",
+      "scrapedAt": "2026-12-11T18:53:37+09:00",
+      "lastVerifiedAt": "2026-12-11T18:53:37+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "d9024936419a97503136029d9a2db0c967c6f833da10bffce2c660c2581f7742",
+      "trendScore": 10.96,
+      "createdAt": "2026-12-11T18:53:37+09:00",
+      "updatedAt": "2026-12-11T18:53:37+09:00"
+    },
+    {
+      "id": "https://qiita.com/mrmrmr/items/a6d25c89c9d6926d3f6f",
+      "title": "【小学5年生でもわかる】ファインチューニングってなに？ - Qiita",
+      "originalTitle": "【小学5年生でもわかる】ファインチューニングってなに？",
+      "summary": "@ mrmrmr ( もりもり ) 【小学5年生でもわかる】ファインチューニングってなに？G検定 DeepLearning 機械学習 0 Posted at 2026-12-11 ひとこと概要 ：転移学習の一種。",
+      "summarySource": "extractive",
+      "source": "Qiita (機械学習 タグ)",
+      "sourceId": "src-qiita-ml",
+      "url": "https://qiita.com/mrmrmr/items/a6d25c89c9d6926d3f6f",
+      "originalUrl": "https://qiita.com/mrmrmr/items/a6d25c89c9d6926d3f6f",
+      "finalUrl": "https://qiita.com/mrmrmr/items/a6d25c89c9d6926d3f6f",
+      "publishedAt": "2026-12-11T15:00:30+09:00",
+      "collectedAt": "2026-12-11T18:53:38+09:00",
+      "scrapedAt": "2026-12-11T18:53:38+09:00",
+      "lastVerifiedAt": "2026-12-11T18:53:38+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "f543df9d756aa07088487bc2291139826bc0f44ff9845e96cdcad1b0ded5cb60",
+      "trendScore": 10.77,
+      "createdAt": "2026-12-11T18:53:38+09:00",
+      "updatedAt": "2026-12-11T18:53:38+09:00"
+    },
+    {
+      "id": "https://www.digital.go.jp/press/1f63230f-4c8a-45ee-a653-25c15491ff57",
+      "title": "令和8年度病院情報システム等の刷新に向けた協議会（分科会C）の構成員が決定しました｜デジタル庁",
+      "originalTitle": "令和8年度病院情報システム等の刷新に向けた協議会（分科会C）の構成員一覧を掲載しました",
+      "summary": "令和8年度病院情報システム等の刷新に向けた協議会（分科会C）の構成員が決定しました 病院情報システム等の刷新に向けて、協議会（分科会C）の構成員が10月上旬に決定、10月22日（木）にキックオフを実施し、今年度（令和年8度（2026年度））の活動を開始いたしました。",
+      "summarySource": "extractive",
+      "source": "デジタル庁 新着情報",
+      "sourceId": "src-digitalgov",
+      "url": "https://www.digital.go.jp/press/1f63230f-4c8a-45ee-a653-25c15491ff57",
+      "originalUrl": "https://www.digital.go.jp/press/1f63230f-4c8a-45ee-a653-25c15491ff57",
+      "finalUrl": "https://www.digital.go.jp/press/1f63230f-4c8a-45ee-a653-25c15491ff57",
+      "publishedAt": "2026-12-11T15:00:00+09:00",
+      "collectedAt": "2026-12-11T18:53:40+09:00",
+      "scrapedAt": "2026-12-11T18:53:40+09:00",
+      "lastVerifiedAt": "2026-12-11T18:53:40+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "生成AI",
+        "DX",
+        "ヘルスケア"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 1,
+      "contentHash": "bf9e1dd3e4f158cfdd72f70dd03a811d37f8a80274606291e54542b990e57915",
+      "trendScore": 10.77,
+      "createdAt": "2026-12-11T18:53:40+09:00",
+      "updatedAt": "2026-12-11T18:53:40+09:00"
+    },
+    {
+      "id": "https://www.mlit.go.jp/report/press/sogo09_hh_000451.html",
+      "title": "国土交通省｜報道資料｜第５回「国土交通省ジェンダー主流化推進本部」を開催します！<br>～「国土交通省ジェンダー主流化行動宣言」の推進状況について～",
+      "originalTitle": "��T��u���y��ʏȃW�F���_�[�嗬�����i�{���v���J�Â��܂��I�`�u���y��ʏȃW�F���_�[�嗬���s���錾�v�̐��i�󋵂ɂ��ā`",
+      "summary": "ホーム > 報道・広報 > 報道発表資料 > 第５回「国土交通省ジェンダー主流化推進本部」を開催します！～「国土交通省ジェンダー主流化行動宣言」の推進状況について～ 第５回「国土交通省ジェンダー主流化推進本部」を開催します！",
+      "summarySource": "extractive",
+      "source": "国土交通省 報道発表",
+      "sourceId": "src-mlit",
+      "url": "https://www.mlit.go.jp/report/press/sogo09_hh_000451.html",
+      "originalUrl": "http://www.mlit.go.jp/report/press/sogo09_hh_000451.html",
+      "finalUrl": "https://www.mlit.go.jp/report/press/sogo09_hh_000451.html",
+      "publishedAt": "2026-12-11T05:00:00+09:00",
+      "collectedAt": "2026-12-11T18:53:46+09:00",
+      "scrapedAt": "2026-12-11T18:53:46+09:00",
+      "lastVerifiedAt": "2026-12-11T18:53:46+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 1,
+      "contentHash": "a0b70b46369daf6badaca0834b9e1760bb439bf9b41ed31d2b658d618dead320",
+      "trendScore": 10.17,
+      "createdAt": "2026-12-11T18:53:46+09:00",
+      "updatedAt": "2026-12-11T18:53:46+09:00"
+    },
+    {
+      "id": "https://www.mlit.go.jp/report/press/sogo24_hh_000001_00016.html",
+      "title": "国土交通省｜報道資料｜「社会資本の老朽化対策会議」の開催について<br>～第３次国土交通省インフラ長寿命化計画（行動計画）を策定します～",
+      "originalTitle": "�u�Љ�{�̘V�����΍��c�v�̊J�Âɂ��ā`��R�����y��ʏȃC���t�����������v��i�s���v��j�����肵�܂��`",
+      "summary": "ホーム > 報道・広報 > 報道発表資料 > 「社会資本の老朽化対策会議」の開催について ～第３次国土交通省インフラ長寿命化計画（行動計画）を策定します～ 「社会資本の老朽化対策会議」の開催について ～第３次国土交通省インフラ長寿命化計画（行動計画）を策定します～ 令和8年12月11日 我が国では、高度経済成長期以降に集中的に整備されたインフラの老朽化が加速度的に進む一方、インフラの多くを管理する…",
+      "summarySource": "extractive",
+      "source": "国土交通省 報道発表",
+      "sourceId": "src-mlit",
+      "url": "https://www.mlit.go.jp/report/press/sogo24_hh_000001_00016.html",
+      "originalUrl": "http://www.mlit.go.jp/report/press/sogo24_hh_000001_00016.html",
+      "finalUrl": "https://www.mlit.go.jp/report/press/sogo24_hh_000001_00016.html",
+      "publishedAt": "2026-12-11T05:00:00+09:00",
+      "collectedAt": "2026-12-11T18:53:46+09:00",
+      "scrapedAt": "2026-12-11T18:53:46+09:00",
+      "lastVerifiedAt": "2026-12-11T18:53:46+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 1,
+      "contentHash": "bbe13ee93e889e1e4c4cf85b4bf39cd94adce6df49c7181ebbf65c4652b2a547",
+      "trendScore": 10.17,
+      "createdAt": "2026-12-11T18:53:46+09:00",
+      "updatedAt": "2026-12-11T18:53:46+09:00"
+    },
+    {
+      "id": "https://www.mlit.go.jp/report/press/kokudoseisaku09_hh_000199.html",
+      "title": "国土交通省｜報道資料｜",
+      "originalTitle": "\"�h�ЁE���Б΍���������\"48���~�z���`���J�ЊQ���ւً̋}�΍�ɕK�v�ȗ\\�Z���x�����܂��`",
+      "summary": "ホーム > 報道・広報 > 報道発表資料 > \"防災・減災対策等強化へ\"48億円配分 ～豪雨災害等への緊急対策に必要な予算を支援します～ \"防災・減災対策等強化へ\"48億円配分 ～豪雨災害等への緊急対策に必要な予算を支援します～ 令和8年12月11日 国土交通省は、「防災・減災対策等強化事業推進費」の令和８年度 第３回配分として、国及び地方公共団体が実施する38件の公共事業（河川・道路・林野・砂防…",
+      "summarySource": "extractive",
+      "source": "国土交通省 報道発表",
+      "sourceId": "src-mlit",
+      "url": "https://www.mlit.go.jp/report/press/kokudoseisaku09_hh_000199.html",
+      "originalUrl": "http://www.mlit.go.jp/report/press/kokudoseisaku09_hh_000199.html",
+      "finalUrl": "https://www.mlit.go.jp/report/press/kokudoseisaku09_hh_000199.html",
+      "publishedAt": "2026-12-11T05:00:00+09:00",
+      "collectedAt": "2026-12-11T18:53:47+09:00",
+      "scrapedAt": "2026-12-11T18:53:47+09:00",
+      "lastVerifiedAt": "2026-12-11T18:53:47+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 1,
+      "contentHash": "58a02e9dd48e00377caec9b913e15ed9a8c8f11d602b8e1644e1967a70052596",
+      "trendScore": 10.17,
+      "createdAt": "2026-12-11T18:53:47+09:00",
+      "updatedAt": "2026-12-11T18:53:47+09:00"
+    },
+    {
+      "id": "https://prtimes.jp/main/html/rd/p/000003357.000038094.html",
+      "title": "ノジマＴリーグ 2026-2027 公式戦 12月11日開催 京都カグヤライズvs日本生命レッドエルフ 対戦オーダー発表",
+      "originalTitle": "ノジマＴリーグ 2026-2027 公式戦 12月11日開催 京都カグヤライズvs日本生命レッドエルフ 対戦オーダー発表",
+      "summary": "ノジマＴリーグ 2026-2027 公式戦 12月11日開催 京都カグヤライズvs日本生命レッドエル\u0000\u0000フ 対戦オーダー発表 一般社団法人Ｔリーグ 2026年12月11日 18時40分 いいね！数を読み込み中です ノジマＴリーグ 2026-2027 公式戦 12月11日開催 京都カグヤライズ vs 日本生命レッドエルフ 対戦オーダーを発表いたします。",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000003357.000038094.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000003357.000038094.html",
+      "finalUrl": "https://prtimes.jp/main/html/rd/p/000003357.000038094.html",
+      "publishedAt": "2026-12-11T18:40:10+09:00",
+      "collectedAt": "2026-12-11T18:53:47+09:00",
+      "scrapedAt": "2026-12-11T18:53:47+09:00",
+      "lastVerifiedAt": "2026-12-11T18:53:47+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "307ca99b6f5180ba9a4ae3a71de078940df1a5a4a41113641549efa294c74289",
+      "trendScore": 10.99,
+      "createdAt": "2026-12-11T18:53:47+09:00",
+      "updatedAt": "2026-12-11T18:53:47+09:00"
+    },
+    {
+      "id": "https://prtimes.jp/main/html/rd/p/000000257.000014935.html",
+      "title": "『飯田浩司のOK! Cozy up!』スピンオフコンテンツ ポッドキャスト番組『飯田浩司 Leader&#x27;s Vision』に 日本FP協会 白根壽晴理事長が出演！",
+      "originalTitle": "『飯田浩司のOK! Cozy up!』スピンオフコンテンツ ポッドキャスト番組『飯田浩司 Leader's Vision』に 日本FP協会 白根壽晴理事長が出演！",
+      "summary": "』スピンオフコンテンツ ポッドキャスト番組『飯田浩司 Leader&#x27;s Vision』に 日本FP協会 白根壽晴理事長が出演！株式会社ニッポン放送 2026年12月11日 05時00分 いいね！",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000257.000014935.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000257.000014935.html",
+      "finalUrl": "https://prtimes.jp/main/html/rd/p/000000257.000014935.html",
+      "publishedAt": "2026-12-11T18:40:03+09:00",
+      "collectedAt": "2026-12-11T18:53:47+09:00",
+      "scrapedAt": "2026-12-11T18:53:47+09:00",
+      "lastVerifiedAt": "2026-12-11T18:53:47+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "3c0f90be47ffec2caa77abea7076aae192849bf4c9fc9ce72f4cc599a19361e8",
+      "trendScore": 10.99,
+      "createdAt": "2026-12-11T18:53:47+09:00",
+      "updatedAt": "2026-12-11T18:53:47+09:00"
+    },
+    {
+      "id": "https://prtimes.jp/main/html/rd/p/000000498.000105962.html",
+      "title": "ERPC、Solana RPC でサブミリ秒達成 — 応答時間の中央値は 0.38〜0.50ms、キャッシュの効かない残高照会も同じ速さで応答",
+      "originalTitle": "ERPC、Solana RPC でサブミリ秒達成 - 応答時間の中央値は 0.38～0.50ms、キャッシュの効かない残高照会も同じ速さで応答",
+      "summary": "ERPC、Solana RPC でサブミリ秒達成 — 応答時間の中央値は 0.50ms、キャッシュの効かない残高照会も同じ速さで応答 フランクフルトで計測した値です。URL と RPC キーはそのままで、月額 €0 の Free プランでご自身のサーバーから確かめられます。",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000498.000105962.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000498.000105962.html",
+      "finalUrl": "https://prtimes.jp/main/html/rd/p/000000498.000105962.html",
+      "publishedAt": "2026-12-11T18:40:03+09:00",
+      "collectedAt": "2026-12-11T18:53:47+09:00",
+      "scrapedAt": "2026-12-11T18:53:47+09:00",
+      "lastVerifiedAt": "2026-12-11T18:53:47+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "社会×データ",
+      "categories": [
+        "社会×データ"
+      ],
+      "tags": [
+        "社会×データ"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "e6b7f3191fdf84e24208881b19ce86eb71aff2adeab20c4a28135a88e3f862cb",
+      "trendScore": 10.99,
+      "createdAt": "2026-12-11T18:53:47+09:00",
+      "updatedAt": "2026-12-11T18:53:47+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1003416",
+      "title": "第6回近畿学生住宅大賞 畿央大学 人間環境デザイン学科が3年連続「企業賞」受賞",
+      "originalTitle": "第6回近畿学生住宅大賞　畿央大学 人間環境デザイン学科が3年連続「企業賞」受賞",
+      "summary": "TOP > トピックス > 第6回近畿学生住宅大賞 畿央大学 人間環境デザイン学科が3年連続「企業賞」受賞 2026年12月11日 第6回近畿学生住宅大賞 畿央大学 人間環境デザイン学科が3年連続「企業賞」受賞 大学ジャーナルオンライン編集部 受賞 建築 畿央大学 2026年11月14日、「第6回近畿学生住宅大賞」の最終審査及び表彰式が行われ、畿央大学人間環境デザイン学科吉村理ゼミに所属する3回生…",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1003416",
+      "originalUrl": "https://univ-journal.jp/1003416/",
+      "finalUrl": "https://univ-journal.jp/1003416",
+      "publishedAt": "2026-12-11T11:00:04+09:00",
+      "collectedAt": "2026-12-11T18:53:57+09:00",
+      "scrapedAt": "2026-12-11T18:53:57+09:00",
+      "lastVerifiedAt": "2026-12-11T18:53:57+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "fccd94ff28efe157733e3cf2aee17abfb65c6f4c0285a2eeb8917e6b1da45ef4",
+      "trendScore": 10.53,
+      "createdAt": "2026-12-11T18:53:57+09:00",
+      "updatedAt": "2026-12-11T18:53:57+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1003755",
+      "title": "原子力災害で屋内にとどまる人を建物は守れるか 千葉大学などが御前崎市役所で圧力差を実地検証",
+      "originalTitle": "原子力災害で屋内にとどまる人を建物は守れるか　千葉大学などが御前崎市役所で圧力差を実地検証",
+      "summary": "TOP > 研究成果 > 産学連携 > 原子力災害で屋内にとどまる人を建物は守れるか 千葉大学などが御前崎市役所で圧力差を実地検証 2026年12月11日 原子力災害で屋内にとどまる人を建物は守れるか 千葉大学などが御前崎市役所で圧力差を実地検証 大学ジャーナルオンライン編集部 原子力災害 防災 福島県立医科大学 千葉大学 千葉大学、福島県立医科大学、新日本空調株式会社の共同研究チームは、静岡県の…",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1003755",
+      "originalUrl": "https://univ-journal.jp/1003755/",
+      "finalUrl": "https://univ-journal.jp/1003755",
+      "publishedAt": "2026-12-11T07:00:48+09:00",
+      "collectedAt": "2026-12-11T18:53:59+09:00",
+      "scrapedAt": "2026-12-11T18:53:59+09:00",
+      "lastVerifiedAt": "2026-12-11T18:53:59+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "3c3cb4f5b865ac285ea9aca31e4722075147f95cb1c798aabfbe05ebd2a8e33a",
+      "trendScore": 10.29,
+      "createdAt": "2026-12-11T18:53:59+09:00",
+      "updatedAt": "2026-12-11T18:53:59+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1003244",
+      "title": "関西学院大学法科大学院 司法試験23名合格 短答式試験と在学中受験の合格率は全国1位",
+      "originalTitle": "関西学院大学法科大学院　司法試験23名合格　短答式試験と在学中受験の合格率は全国1位",
+      "summary": "TOP > 大学院 > 関西学院大学法科大学院 司法試験23名合格 短答式試験と在学中受験の合格率は全国1位 2026年12月10日 関西学院大学法科大学院 司法試験23名合格 短答式試験と在学中受験の合格率は全国1位 大学ジャーナルオンライン編集部 司法試験 法科大学院 関西学院大学 2026年司法試験において関西学院大学は大学職員を含めた23人が合格し、短答式試験と在学中受験、法学未修者の合格率の3つで全国トップに輝いた。",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1003244",
+      "originalUrl": "https://univ-journal.jp/1003244/",
+      "finalUrl": "https://univ-journal.jp/1003244",
+      "publishedAt": "2026-12-10T17:00:36+09:00",
+      "collectedAt": "2026-12-11T18:53:59+09:00",
+      "scrapedAt": "2026-12-11T18:53:59+09:00",
+      "lastVerifiedAt": "2026-12-11T18:53:59+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "04e2a0ae48bff534f5e910bf933e83448e6e85929e9761e27efa1e36662b093e",
+      "trendScore": 9.46,
+      "createdAt": "2026-12-11T18:53:59+09:00",
+      "updatedAt": "2026-12-11T18:53:59+09:00"
+    },
+    {
+      "id": "https://toyokeizai.net/articles/-/965412",
+      "title": "藤井聡太が｢広告業界｣に起こした《異例の事態》客層も協賛ビジネスも激変､食べたおやつは売り切れに…驚異の影響力",
+      "originalTitle": "藤井聡太が｢広告業界｣に起こした《異例の事態》客層も協賛ビジネスも激変､食べたおやつは売り切れに…驚異の影響力 | ライフ | 東洋経済オンライン",
+      "summary": "藤井聡太が｢広告業界｣に起こした《異例の事態》客層も協賛ビジネスも激変､食べたおやつは売り切れに…驚異の影響力 6分で読める 公開日時：2026/12/11 12:00 小林 元喜 ノンフィクション作家 フォロー 将棋界に旋風を巻き起こす藤井聡太。",
+      "summarySource": "extractive",
+      "source": "東洋経済オンライン",
+      "sourceId": "src-toyokeizai",
+      "url": "https://toyokeizai.net/articles/-/965412",
+      "originalUrl": "https://toyokeizai.net/articles/-/965412?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "finalUrl": "https://toyokeizai.net/articles/-/965412",
+      "publishedAt": "2026-12-11T12:00:00+09:00",
+      "collectedAt": "2026-12-11T18:54:04+09:00",
+      "scrapedAt": "2026-12-11T18:54:04+09:00",
+      "lastVerifiedAt": "2026-12-11T18:54:04+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "26d9e357a3fd798bff1bbc9929f60bf98b7be66756230f222acd6987d000f67e",
+      "trendScore": 10.59,
+      "createdAt": "2026-12-11T18:54:04+09:00",
+      "updatedAt": "2026-12-11T18:54:04+09:00"
     }
   ],
   "sources": [
@@ -75056,8 +75570,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-10T17:37:01+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:01+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:24+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:25+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75069,8 +75583,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-10T17:37:14+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:14+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:37+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:38+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75082,8 +75596,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.85,
-      "lastFetchedAt": "2026-12-10T17:37:14+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:15+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:38+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:38+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75108,8 +75622,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.6,
-      "lastFetchedAt": "2026-12-10T17:37:15+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:15+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:38+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:40+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75121,8 +75635,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-10T17:37:15+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:15+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:40+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:40+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75134,8 +75648,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-10T17:37:15+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:16+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:42+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:42+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75147,8 +75661,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-10T17:37:16+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:16+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:42+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:43+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75160,8 +75674,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-10T17:37:17+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:18+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:44+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:45+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75264,8 +75778,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.6,
-      "lastFetchedAt": "2026-12-10T17:37:18+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:18+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:47+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:47+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75303,8 +75817,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.85,
-      "lastFetchedAt": "2026-12-10T17:37:19+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:19+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:47+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:48+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75316,8 +75830,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-10T17:37:19+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:20+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:48+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:48+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75329,8 +75843,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-10T17:37:20+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:21+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:48+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:50+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75342,8 +75856,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-10T17:37:21+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:21+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:50+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:50+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75355,8 +75869,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-10T17:37:21+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:21+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:50+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:51+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75368,8 +75882,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-10T17:37:21+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:22+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:51+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:51+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75394,8 +75908,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-10T17:37:22+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:22+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:51+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:52+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75459,8 +75973,8 @@
       "category": "学術",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-10T17:37:24+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:25+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:53+09:00",
+      "lastSuccessAt": "2026-12-11T18:53:55+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75472,8 +75986,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-10T17:37:27+09:00",
-      "lastSuccessAt": "2026-12-10T17:37:27+09:00",
+      "lastFetchedAt": "2026-12-11T18:53:59+09:00",
+      "lastSuccessAt": "2026-12-11T18:54:00+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -75686,6 +76200,25 @@
     }
   ],
   "logs": [
+    {
+      "jobId": "collection-20261211-1853",
+      "scheduledAt": "2026-12-11T18:53:24+09:00",
+      "startedAt": "2026-12-11T18:53:24+09:00",
+      "finishedAt": "2026-12-11T18:54:04+09:00",
+      "status": "success",
+      "sourcesAttempted": 29,
+      "sourcesSucceeded": 18,
+      "sourcesFailed": 0,
+      "candidatesFound": 59,
+      "duplicatesRemoved": 4,
+      "invalidUrlsRemoved": 3,
+      "articlesPublished": 15,
+      "errors": [
+        {
+          "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
+        }
+      ]
+    },
     {
       "jobId": "collection-20261210-1737",
       "scheduledAt": "2026-12-10T17:37:01+09:00",
@@ -77662,31 +78195,12 @@
           "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
         }
       ]
-    },
-    {
-      "jobId": "collection-20260901-0827",
-      "scheduledAt": "2026-09-01T08:27:13+09:00",
-      "startedAt": "2026-09-01T08:27:13+09:00",
-      "finishedAt": "2026-09-01T08:27:51+09:00",
-      "status": "success",
-      "sourcesAttempted": 30,
-      "sourcesSucceeded": 23,
-      "sourcesFailed": 0,
-      "candidatesFound": 57,
-      "duplicatesRemoved": 1,
-      "invalidUrlsRemoved": 2,
-      "articlesPublished": 15,
-      "errors": [
-        {
-          "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
-        }
-      ]
     }
   ],
   "meta": {
-    "lastCollectionAt": "2026-12-10T17:37:29+09:00",
-    "lastSuccessAt": "2026-12-10T17:37:29+09:00",
-    "nextScheduledAt": "2026-12-11T05:00:00+09:00",
+    "lastCollectionAt": "2026-12-11T18:54:04+09:00",
+    "lastSuccessAt": "2026-12-11T18:54:04+09:00",
+    "nextScheduledAt": "2026-12-12T05:00:00+09:00",
     "lastJobStatus": "success"
   },
   "preferences": {
