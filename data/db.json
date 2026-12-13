@@ -76074,6 +76074,419 @@
       "trendScore": 10.5,
       "createdAt": "2026-12-12T19:20:17+09:00",
       "updatedAt": "2026-12-12T19:20:17+09:00"
+    },
+    {
+      "id": "https://qiita.com/zeropfac/items/31a47edf0d8d3caf3d48",
+      "title": "MCP検証ツール：spikeから卒業してCLIにした - Qiita",
+      "originalTitle": "MCP検証ツール：spikeから卒業してCLIにした",
+      "summary": "Day 12 個人開発・OSS・運用のリアル Advent Calendar 2026 @ zeropfac ( Pekokana ) Joining Advent Calendar MCP検証ツール：spikeから卒業してCLIにした MCP Python Security 個人開発 AI 0 Posted at 2026-12-13 MCPサーバーを本番に入れる前の受入検査と、入れた後の証跡検証をするツールを作っています。",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/zeropfac/items/31a47edf0d8d3caf3d48",
+      "originalUrl": "https://qiita.com/zeropfac/items/31a47edf0d8d3caf3d48",
+      "finalUrl": "https://qiita.com/zeropfac/items/31a47edf0d8d3caf3d48",
+      "publishedAt": "2026-12-13T17:09:54+09:00",
+      "collectedAt": "2026-12-13T17:14:28+09:00",
+      "scrapedAt": "2026-12-13T17:14:28+09:00",
+      "lastVerifiedAt": "2026-12-13T17:14:28+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "2ec8183bc9c25a4ab1859adfa849db5337869b786d8b16424767037a177c9f43",
+      "trendScore": 11,
+      "createdAt": "2026-12-13T17:14:28+09:00",
+      "updatedAt": "2026-12-13T17:14:28+09:00"
+    },
+    {
+      "id": "https://qiita.com/sawachan/items/2609a6c7d92001183411",
+      "title": "判断を設計するって何？ - Qiita",
+      "originalTitle": "判断を設計するって何？",
+      "summary": "Day 13 リンクアンドモチベーション Advent Calendar 2026 @ sawachan ( 渡辺 奈月 ) Joining Advent Calendar in 株式会社リンクアンドモチベーション 判断を設計するって何？",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/sawachan/items/2609a6c7d92001183411",
+      "originalUrl": "https://qiita.com/sawachan/items/2609a6c7d92001183411",
+      "finalUrl": "https://qiita.com/sawachan/items/2609a6c7d92001183411",
+      "publishedAt": "2026-12-13T16:55:13+09:00",
+      "collectedAt": "2026-12-13T17:14:34+09:00",
+      "scrapedAt": "2026-12-13T17:14:34+09:00",
+      "lastVerifiedAt": "2026-12-13T17:14:34+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "DX",
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "8b97616b8c400378138e67f5c5b22cebbef50030dd6253ef679d8cabcbff706e",
+      "trendScore": 10.98,
+      "createdAt": "2026-12-13T17:14:34+09:00",
+      "updatedAt": "2026-12-13T17:14:34+09:00"
+    },
+    {
+      "id": "https://qiita.com/folkbench/items/72a8d73b5d4f585d801b",
+      "title": "GPT-6.3 Astra の推論強度はどう選ぶ？ Low から Max まで Claude と Gemini と比較 - Qiita",
+      "originalTitle": "GPT-6.3 Astra の推論強度はどう選ぶ？ Low から Max まで Claude と Gemini と比較",
+      "summary": "@ folkbench GPT-6.3 Astra の推論強度はどう選ぶ？Low から Max まで Claude と Gemini と比較 AI LLM gpt ベンチマーク OpenAI 0 Posted at 2026-12-13 本記事は Folkbench 公式ブログの日本語版全文転載です。",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/folkbench/items/72a8d73b5d4f585d801b",
+      "originalUrl": "https://qiita.com/folkbench/items/72a8d73b5d4f585d801b",
+      "finalUrl": "https://qiita.com/folkbench/items/72a8d73b5d4f585d801b",
+      "publishedAt": "2026-12-13T16:51:23+09:00",
+      "collectedAt": "2026-12-13T17:14:40+09:00",
+      "scrapedAt": "2026-12-13T17:14:40+09:00",
+      "lastVerifiedAt": "2026-12-13T17:14:40+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "LLM",
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "8b928c2d7b3de3251a0003aac010b697535174dbb143fe57160c1079e68b3e1d",
+      "trendScore": 10.98,
+      "createdAt": "2026-12-13T17:14:40+09:00",
+      "updatedAt": "2026-12-13T17:14:40+09:00"
+    },
+    {
+      "id": "https://qiita.com/aokikenichi/items/775785fe52996f828437",
+      "title": "僕は世界を知ろうと思うーAIと脳科学の数式20ー第8話「複雑な世界を一本の軸にする『PCA・固有値』」 - Qiita",
+      "originalTitle": "僕は世界を知ろうと思うーAIと脳科学の数式20ー第8話「複雑な世界を一本の軸にする『PCA・固有値』」",
+      "summary": "@ aokikenichi ( 青木 健一 ) 僕は世界を知ろうと思うーAIと脳科学の数式20ー第8話「複雑な世界を一本の軸にする『PCA・固有値』」 数学 AI 脳科学 機械学習 データ分析 0 Posted at 2026-12-13 PCA・固有値 \\Sigma \\boldsymbol{\\omega}=\\lambda\\boldsymbol{\\omega} 小さな謎 僕は古着屋で働いている。",
+      "summarySource": "extractive",
+      "source": "Qiita (機械学習 タグ)",
+      "sourceId": "src-qiita-ml",
+      "url": "https://qiita.com/aokikenichi/items/775785fe52996f828437",
+      "originalUrl": "https://qiita.com/aokikenichi/items/775785fe52996f828437",
+      "finalUrl": "https://qiita.com/aokikenichi/items/775785fe52996f828437",
+      "publishedAt": "2026-12-13T15:24:28+09:00",
+      "collectedAt": "2026-12-13T17:14:40+09:00",
+      "scrapedAt": "2026-12-13T17:14:40+09:00",
+      "lastVerifiedAt": "2026-12-13T17:14:40+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "ChatGPT",
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "2df5f7ba8327921b725b6c728ab73100ad85624bcd5efc68f55db27a94db87b9",
+      "trendScore": 10.89,
+      "createdAt": "2026-12-13T17:14:40+09:00",
+      "updatedAt": "2026-12-13T17:14:40+09:00"
+    },
+    {
+      "id": "https://prtimes.jp/main/html/rd/p/000000275.000016218.html",
+      "title": "発売前に「最初のお客様」と「実績」をつくるクラウドファンディング活用術。公開相談会付き勉強会を1月7日(木)新宿で開催",
+      "originalTitle": "発売前に「最初のお客様」と「実績」をつくるクラウドファンディング活用術。公開相談会付き勉強会を1月7日(木)新宿で開催",
+      "summary": "発売前に「最初のお客様」と「実績」をつくるクラウドファンディング活用術。公開相\u0000\u0000談会付き勉強会を1月7日(木)新宿で開催 Makuakeを中心にクラウドファンディング支援を手がける株式会社Start Up Marketing代表の林晃慶氏が登壇。",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000000275.000016218.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000275.000016218.html",
+      "finalUrl": "https://prtimes.jp/main/html/rd/p/000000275.000016218.html",
+      "publishedAt": "2026-12-13T16:40:43+09:00",
+      "collectedAt": "2026-12-13T17:14:45+09:00",
+      "scrapedAt": "2026-12-13T17:14:45+09:00",
+      "lastVerifiedAt": "2026-12-13T17:14:45+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "c0f0f47e956ad3e3f6e8566c01c664c2e68cf899e897a86d274328dd0f15e71a",
+      "trendScore": 10.97,
+      "createdAt": "2026-12-13T17:14:45+09:00",
+      "updatedAt": "2026-12-13T17:14:45+09:00"
+    },
+    {
+      "id": "https://prtimes.jp/main/html/rd/p/000005103.000013546.html",
+      "title": "＝LOVE NHK総合「Venue101 紅白スペシャル」に生出演し、『ラストノートしか知らない』を生歌唱！！",
+      "originalTitle": "＝LOVE NHK総合「Venue101 紅白スペシャル」に生出演し、『ラストノートしか知らない』を生歌唱！！",
+      "summary": "＝LOVE NHK総合「Venue101 紅白スペシャル」に生出演し、『ラストノ\u0000ートしか知らない』を生歌唱！株式会社ソニー・ミュージックレーベルズ 2026年12月12日 23時30分 いいね！数を読み込み中です 昨年2月にリリースした楽曲『とくべチュ、して』 が、ストリーミング累計2.",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000005103.000013546.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000005103.000013546.html",
+      "finalUrl": "https://prtimes.jp/main/html/rd/p/000005103.000013546.html",
+      "publishedAt": "2026-12-13T16:40:02+09:00",
+      "collectedAt": "2026-12-13T17:14:45+09:00",
+      "scrapedAt": "2026-12-13T17:14:45+09:00",
+      "lastVerifiedAt": "2026-12-13T17:14:45+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "f5e9f4a7e22521591470a75a5589301771b4fb31d9c5ba12cd7a533f0dccc080",
+      "trendScore": 10.97,
+      "createdAt": "2026-12-13T17:14:45+09:00",
+      "updatedAt": "2026-12-13T17:14:45+09:00"
+    },
+    {
+      "id": "https://prtimes.jp/main/html/rd/p/000004425.000064643.html",
+      "title": "「ABEMA」で独占配信中『RAPSTAR 2026』FINALS進出をかけた敗者復活の視聴者投票を、12月20日（日）午前0時頃からSpotifyで実施決定",
+      "originalTitle": "「ABEMA」で独占配信中『RAPSTAR 2026』FINALS進出をかけた敗者復活の視聴者投票を、12月20日（日）午前0時頃からSpotifyで実施決定",
+      "summary": "「ABEMA」で独占配信中『RAPSTAR 2026』FINALS進出をかけた敗者復活の視聴者投票を、12月20日（日\u0000\u0000）午前0時頃からSpotifyで実施決定 ～「RAPSTAR CAMP」で敗退した4名のうち、視聴者投票で選ばれた1名がFINALSへ～ ABEMA 2026年12月12日 23時00分 いいね！",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.jp/main/html/rd/p/000004425.000064643.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000004425.000064643.html",
+      "finalUrl": "https://prtimes.jp/main/html/rd/p/000004425.000064643.html",
+      "publishedAt": "2026-12-13T16:40:02+09:00",
+      "collectedAt": "2026-12-13T17:14:45+09:00",
+      "scrapedAt": "2026-12-13T17:14:45+09:00",
+      "lastVerifiedAt": "2026-12-13T17:14:45+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "30e365802f787dab0a19fcba33b16501db6f4a376419cd8846215d9a80a48135",
+      "trendScore": 10.97,
+      "createdAt": "2026-12-13T17:14:45+09:00",
+      "updatedAt": "2026-12-13T17:14:45+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1003620",
+      "title": "広島大学が学部留学生の授業料15％値上げ 2028年度から",
+      "originalTitle": "広島大学が学部留学生の授業料15％値上げ　2028年度から",
+      "summary": "TOP > トピックス > 広島大学が学部留学生の授業料15％値上げ 2028年度から 2026年12月13日 広島大学が学部留学生の授業料15％値上げ 2028年度から 大学ジャーナルオンライン編集部 外国人留学生 授業料値上げ 広島大学 広島大学は2028年度、学士課程に入学する外国人留学生の授業料を15％値上げする。",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1003620",
+      "originalUrl": "https://univ-journal.jp/1003620/",
+      "finalUrl": "https://univ-journal.jp/1003620",
+      "publishedAt": "2026-12-13T11:00:23+09:00",
+      "collectedAt": "2026-12-13T17:14:52+09:00",
+      "scrapedAt": "2026-12-13T17:14:52+09:00",
+      "lastVerifiedAt": "2026-12-13T17:14:52+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "DX",
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "2b1434f15908b1da0c0edc3e48b94e5dc142458640f95ee0dfd12eff72db9161",
+      "trendScore": 10.63,
+      "createdAt": "2026-12-13T17:14:52+09:00",
+      "updatedAt": "2026-12-13T17:14:52+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1003785",
+      "title": "2部（夜間部）で学びながら正職員で働く 北海学園大学と札幌中央信用組合が新制度",
+      "originalTitle": "2部（夜間部）で学びながら正職員で働く　北海学園大学と札幌中央信用組合が新制度",
+      "summary": "TOP > トピックス > 2部（夜間部）で学びながら正職員で働く 北海学園大学と札幌中央信用組合が新制度 2026年12月13日 2部（夜間部）で学びながら正職員で働く 北海学園大学と札幌中央信用組合が新制度 大学ジャーナルオンライン編集部 夜間部 北海学園大学 北海学園大学（札幌市豊平区）と札幌中央信用組合は2027年度より、北海学園大学2部（夜間部）で学びながら札幌中央信用組合で4年間働く新…",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1003785",
+      "originalUrl": "https://univ-journal.jp/1003785/",
+      "finalUrl": "https://univ-journal.jp/1003785",
+      "publishedAt": "2026-12-13T07:00:54+09:00",
+      "collectedAt": "2026-12-13T17:14:53+09:00",
+      "scrapedAt": "2026-12-13T17:14:53+09:00",
+      "lastVerifiedAt": "2026-12-13T17:14:53+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "03a774b13f17eae7e672b29fc8d484bb531e9f37cc6b45357a896f25e80ea496",
+      "trendScore": 10.39,
+      "createdAt": "2026-12-13T17:14:53+09:00",
+      "updatedAt": "2026-12-13T17:14:53+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1003782",
+      "title": "東京大学が培養骨格筋の収縮力を約16倍に向上 次世代ロボットの動力源として期待",
+      "originalTitle": "東京大学が培養骨格筋の収縮力を約16倍に向上　次世代ロボットの動力源として期待",
+      "summary": "TOP > 研究成果 > 東京大学が培養骨格筋の収縮力を約16倍に向上 次世代ロボットの動力源として期待 2026年12月12日 東京大学が培養骨格筋の収縮力を約16倍に向上 次世代ロボットの動力源として期待 大学ジャーナルオンライン編集部 ロボット 骨格筋 東京大学 東京大学大学院情報理工学系研究科の野田笙太大学院生、竹内昌治教授らの研究グループは、培養骨格筋組織の成熟を促す新しい培地添加剤を開…",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1003782",
+      "originalUrl": "https://univ-journal.jp/1003782/",
+      "finalUrl": "https://univ-journal.jp/1003782",
+      "publishedAt": "2026-12-12T17:00:55+09:00",
+      "collectedAt": "2026-12-13T17:14:55+09:00",
+      "scrapedAt": "2026-12-13T17:14:55+09:00",
+      "lastVerifiedAt": "2026-12-13T17:14:55+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "ロボット",
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "4903be2d1236ffd90925ddf7f6f32dae0ccba4a18e45f991ab779aea4f679f06",
+      "trendScore": 9.56,
+      "createdAt": "2026-12-13T17:14:55+09:00",
+      "updatedAt": "2026-12-13T17:14:55+09:00"
+    },
+    {
+      "id": "https://toyokeizai.net/articles/-/967211?display=b",
+      "title": "発表！ヤバい会社大賞2026､銅メダルはタイムズカー､銀メダルはあのメガバンク､圧巻の金メダルは…？",
+      "originalTitle": "発表！ヤバい会社大賞2026､銅メダルはタイムズカー､銀メダルはあのメガバンク､圧巻の金メダルは…？ | ビジネス | 東洋経済オンライン",
+      "summary": "ビジネス #ヤバい会社烈伝 発表！ヤバい会社大賞2026､銅メダルはタイムズカー､銀メダルはあのメガバンク､圧巻の金メダルは…？6分で読める 公開日時：2026/12/13 16:00 有料会員限定 （イラスト：北沢夕芸） 金田 信一郎 作家・ジャーナリスト フォロー 1 /2 PAGES INDEX 銀行も狙われる 税金を費消 甘い汁を吸い続ける 【情報提供をお願いします】東洋経済ではあなたの周…",
+      "summarySource": "extractive",
+      "source": "東洋経済オンライン",
+      "sourceId": "src-toyokeizai",
+      "url": "https://toyokeizai.net/articles/-/967211?display=b",
+      "originalUrl": "https://toyokeizai.net/articles/-/967211?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "finalUrl": "https://toyokeizai.net/articles/-/967211?display=b",
+      "publishedAt": "2026-12-13T16:00:00+09:00",
+      "collectedAt": "2026-12-13T17:14:58+09:00",
+      "scrapedAt": "2026-12-13T17:14:58+09:00",
+      "lastVerifiedAt": "2026-12-13T17:14:58+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "3b031fb4cd16a96b2eaa0bfefce74c8a9f61d5db02d74abcea2ae25bfecb533e",
+      "trendScore": 10.93,
+      "createdAt": "2026-12-13T17:14:58+09:00",
+      "updatedAt": "2026-12-13T17:14:58+09:00"
+    },
+    {
+      "id": "https://www.kyoto-u.ac.jp/ja/research-news/2026-12-11-1",
+      "title": "日光浴をするトカゲが種子を日向へ運ぶ―発信機を呑ませて調べたトカゲの種子散布―",
+      "originalTitle": "日光浴をするトカゲが種子を日向へ運ぶ―発信機を呑ませて調べたトカゲの種子散布―",
+      "summary": "In other languages English ターゲット 企業・研究者の方 公開日 2026年12月11日 研究者情報 研究者名 福山 亮部 Researchmap 概要 トカゲには昆虫以外に果実も食べる雑食性の種がおり、それらは種子散布者として植物の分散や更新に寄与します。",
+      "summarySource": "extractive",
+      "source": "京都大学 最新情報",
+      "sourceId": "bk-kyoto-u",
+      "url": "https://www.kyoto-u.ac.jp/ja/research-news/2026-12-11-1",
+      "originalUrl": "https://www.kyoto-u.ac.jp/ja/research-news/2026-12-11-1",
+      "finalUrl": "https://www.kyoto-u.ac.jp/ja/research-news/2026-12-11-1",
+      "publishedAt": "2026-12-11T21:00:00+09:00",
+      "collectedAt": "2026-12-13T17:15:01+09:00",
+      "scrapedAt": "2026-12-13T17:15:01+09:00",
+      "lastVerifiedAt": "2026-12-13T17:15:01+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.9,
+      "contentHash": "3975ca05f5cc5eeff48c10b08d5fccf8ae3847df68418d9c2c070ea4fe1c538d",
+      "trendScore": 8.37,
+      "createdAt": "2026-12-13T17:15:01+09:00",
+      "updatedAt": "2026-12-13T17:15:01+09:00"
     }
   ],
   "sources": [
@@ -76086,8 +76499,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-12T19:19:41+09:00",
-      "lastSuccessAt": "2026-12-12T19:19:42+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:27+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:27+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76099,8 +76512,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-12T19:19:54+09:00",
-      "lastSuccessAt": "2026-12-12T19:19:55+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:40+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:40+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76112,8 +76525,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.85,
-      "lastFetchedAt": "2026-12-12T19:19:56+09:00",
-      "lastSuccessAt": "2026-12-12T19:19:56+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:40+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:40+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76138,8 +76551,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.6,
-      "lastFetchedAt": "2026-12-12T19:19:56+09:00",
-      "lastSuccessAt": "2026-12-12T19:19:57+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:40+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:40+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76151,8 +76564,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-12T19:19:57+09:00",
-      "lastSuccessAt": "2026-12-12T19:19:57+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:40+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:40+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76164,8 +76577,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-12T19:19:57+09:00",
-      "lastSuccessAt": "2026-12-12T19:19:58+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:40+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:40+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76177,8 +76590,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-12T19:19:58+09:00",
-      "lastSuccessAt": "2026-12-12T19:19:59+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:40+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:41+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76190,8 +76603,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-12T19:20:01+09:00",
-      "lastSuccessAt": "2026-12-12T19:20:01+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:43+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:43+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76294,8 +76707,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.6,
-      "lastFetchedAt": "2026-12-12T19:20:03+09:00",
-      "lastSuccessAt": "2026-12-12T19:20:04+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:45+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:45+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76333,8 +76746,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.85,
-      "lastFetchedAt": "2026-12-12T19:20:04+09:00",
-      "lastSuccessAt": "2026-12-12T19:20:04+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:45+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:46+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76346,8 +76759,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-12T19:20:04+09:00",
-      "lastSuccessAt": "2026-12-12T19:20:05+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:46+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:46+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76359,8 +76772,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-12T19:20:05+09:00",
-      "lastSuccessAt": "2026-12-12T19:20:06+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:46+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:47+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76372,8 +76785,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-12T19:20:06+09:00",
-      "lastSuccessAt": "2026-12-12T19:20:06+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:47+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:47+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76385,8 +76798,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-12T19:20:06+09:00",
-      "lastSuccessAt": "2026-12-12T19:20:07+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:47+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:48+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76398,8 +76811,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-12T19:20:07+09:00",
-      "lastSuccessAt": "2026-12-12T19:20:07+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:48+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:48+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76424,8 +76837,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-12T19:20:07+09:00",
-      "lastSuccessAt": "2026-12-12T19:20:07+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:48+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:49+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76489,8 +76902,8 @@
       "category": "学術",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-12T19:20:09+09:00",
-      "lastSuccessAt": "2026-12-12T19:20:11+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:50+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:51+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76502,8 +76915,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-12T19:20:12+09:00",
-      "lastSuccessAt": "2026-12-12T19:20:13+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:55+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:56+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76515,8 +76928,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-09T13:22:35+09:00",
-      "lastSuccessAt": "2026-12-09T13:22:35+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:58+09:00",
+      "lastSuccessAt": "2026-12-13T17:14:59+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76528,8 +76941,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-09T13:22:35+09:00",
-      "lastSuccessAt": "2026-12-09T13:22:36+09:00",
+      "lastFetchedAt": "2026-12-13T17:14:59+09:00",
+      "lastSuccessAt": "2026-12-13T17:15:00+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76554,8 +76967,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-09T13:22:36+09:00",
-      "lastSuccessAt": "2026-12-09T13:22:36+09:00",
+      "lastFetchedAt": "2026-12-13T17:15:00+09:00",
+      "lastSuccessAt": "2026-12-13T17:15:00+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76567,8 +76980,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-09T13:22:36+09:00",
-      "lastSuccessAt": "2026-12-09T13:22:36+09:00",
+      "lastFetchedAt": "2026-12-13T17:15:00+09:00",
+      "lastSuccessAt": "2026-12-13T17:15:01+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76580,8 +76993,8 @@
       "category": "学術",
       "enabled": true,
       "reliabilityScore": 0.9,
-      "lastFetchedAt": "2026-12-09T13:22:36+09:00",
-      "lastSuccessAt": "2026-12-09T13:22:38+09:00",
+      "lastFetchedAt": "2026-12-13T17:15:01+09:00",
+      "lastSuccessAt": "2026-12-13T17:15:01+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76593,8 +77006,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-07T10:30:56+09:00",
-      "lastSuccessAt": "2026-12-07T10:30:56+09:00",
+      "lastFetchedAt": "2026-12-13T17:15:01+09:00",
+      "lastSuccessAt": "2026-12-13T17:15:02+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76606,8 +77019,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-07T10:30:56+09:00",
-      "lastSuccessAt": "2026-12-07T10:30:57+09:00",
+      "lastFetchedAt": "2026-12-13T17:15:02+09:00",
+      "lastSuccessAt": "2026-12-13T17:15:03+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76619,8 +77032,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-07T10:30:57+09:00",
-      "lastSuccessAt": "2026-12-07T10:30:57+09:00",
+      "lastFetchedAt": "2026-12-13T17:15:03+09:00",
+      "lastSuccessAt": "2026-12-13T17:15:03+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76671,8 +77084,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-07T10:30:57+09:00",
-      "lastSuccessAt": "2026-12-07T10:30:58+09:00",
+      "lastFetchedAt": "2026-12-13T17:15:03+09:00",
+      "lastSuccessAt": "2026-12-13T17:15:03+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76684,8 +77097,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-07T10:30:58+09:00",
-      "lastSuccessAt": "2026-12-07T10:30:59+09:00",
+      "lastFetchedAt": "2026-12-13T17:15:03+09:00",
+      "lastSuccessAt": "2026-12-13T17:15:04+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76697,8 +77110,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.65,
-      "lastFetchedAt": "2026-12-07T10:30:59+09:00",
-      "lastSuccessAt": "2026-12-07T10:30:59+09:00",
+      "lastFetchedAt": "2026-12-13T17:15:04+09:00",
+      "lastSuccessAt": "2026-12-13T17:15:04+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -76716,6 +77129,25 @@
     }
   ],
   "logs": [
+    {
+      "jobId": "collection-20261213-1714",
+      "scheduledAt": "2026-12-13T17:14:27+09:00",
+      "startedAt": "2026-12-13T17:14:27+09:00",
+      "finishedAt": "2026-12-13T17:15:04+09:00",
+      "status": "success",
+      "sourcesAttempted": 29,
+      "sourcesSucceeded": 29,
+      "sourcesFailed": 0,
+      "candidatesFound": 59,
+      "duplicatesRemoved": 10,
+      "invalidUrlsRemoved": 1,
+      "articlesPublished": 12,
+      "errors": [
+        {
+          "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
+        }
+      ]
+    },
     {
       "jobId": "collection-20261212-1919",
       "scheduledAt": "2026-12-12T19:19:41+09:00",
@@ -78692,31 +79124,12 @@
           "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
         }
       ]
-    },
-    {
-      "jobId": "collection-20260903-0702",
-      "scheduledAt": "2026-09-03T07:02:57+09:00",
-      "startedAt": "2026-09-03T07:02:57+09:00",
-      "finishedAt": "2026-09-03T07:03:32+09:00",
-      "status": "success",
-      "sourcesAttempted": 30,
-      "sourcesSucceeded": 18,
-      "sourcesFailed": 0,
-      "candidatesFound": 54,
-      "duplicatesRemoved": 1,
-      "invalidUrlsRemoved": 1,
-      "articlesPublished": 15,
-      "errors": [
-        {
-          "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
-        }
-      ]
     }
   ],
   "meta": {
-    "lastCollectionAt": "2026-12-12T19:20:17+09:00",
-    "lastSuccessAt": "2026-12-12T19:20:17+09:00",
-    "nextScheduledAt": "2026-12-13T05:00:00+09:00",
+    "lastCollectionAt": "2026-12-13T17:15:04+09:00",
+    "lastSuccessAt": "2026-12-13T17:15:04+09:00",
+    "nextScheduledAt": "2026-12-14T05:00:00+09:00",
     "lastJobStatus": "success"
   },
   "preferences": {
