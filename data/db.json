@@ -83393,12 +83393,12 @@
         "制度"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 1,
       "contentHash": "3aead5a22fdd9ad57b67d9057c6e36d371a38740b72cff79c362af826807490c",
       "trendScore": 7.95,
       "createdAt": "2026-12-27T08:09:44+09:00",
-      "updatedAt": "2026-12-27T08:09:44+09:00"
+      "updatedAt": "2026-12-27T23:20:56.725Z"
     },
     {
       "id": "https://www.mlit.go.jp/report/press/joho03_hh_000242.html",
@@ -83427,12 +83427,12 @@
         "制度"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 1,
       "contentHash": "99780e05b60342ed0b9b50b5d3041d6988b1fb616db1266934ee6ab86863e8b0",
       "trendScore": 7.95,
       "createdAt": "2026-12-27T08:09:44+09:00",
-      "updatedAt": "2026-12-27T08:09:44+09:00"
+      "updatedAt": "2026-12-27T23:20:56.725Z"
     },
     {
       "id": "https://www.mlit.go.jp/report/press/joho04_hh_001410.html",
@@ -83461,12 +83461,12 @@
         "制度"
       ],
       "thumbnailUrl": null,
-      "published": true,
+      "published": false,
       "reliabilityScore": 1,
       "contentHash": "37573898ebecaac7ac5a1cc64a5a0d4fbeeeeb35ebe1d28ba8255576e07ba9e0",
       "trendScore": 7.95,
       "createdAt": "2026-12-27T08:09:45+09:00",
-      "updatedAt": "2026-12-27T08:09:45+09:00"
+      "updatedAt": "2026-12-27T23:20:56.725Z"
     },
     {
       "id": "https://prtimes.com/main/html/rd/p/000000818.000051586.html",
@@ -83741,6 +83741,521 @@
       "trendScore": 10.98,
       "createdAt": "2026-12-27T08:09:59+09:00",
       "updatedAt": "2026-12-27T08:09:59+09:00"
+    },
+    {
+      "id": "https://qiita.com/ai-nexus/items/16e1ea4b38d2377d9667",
+      "title": "【Python】Gemini Decisions API (gemini-decision-2) × FastAPI で出力トークン0のメール判定APIを作る - Qiita",
+      "originalTitle": "【Python】Gemini Decisions API (gemini-decision-2) × FastAPI で出力トークン0のメール判定APIを作る",
+      "summary": "@ ai-nexus ( Hiroshi Nishito ) Joining Advent Calendar 【Python】Gemini Decisions API (gemini-decision-2) × FastAPI で出力トークン0のメール判定APIを作る Python Gemini FastAPI AI 自動化 0 Posted at 2026-12-27 はじめに Gmail 標準…",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/ai-nexus/items/16e1ea4b38d2377d9667",
+      "originalUrl": "https://qiita.com/ai-nexus/items/16e1ea4b38d2377d9667",
+      "finalUrl": "https://qiita.com/ai-nexus/items/16e1ea4b38d2377d9667",
+      "publishedAt": "2026-12-28T08:19:02+09:00",
+      "collectedAt": "2026-12-28T08:20:32+09:00",
+      "scrapedAt": "2026-12-28T08:20:32+09:00",
+      "lastVerifiedAt": "2026-12-28T08:20:32+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "LLM",
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "60cd56fa06849e18b3e85764cfbba7ca292171f9afecb5a495d00bf628d666ff",
+      "trendScore": 11,
+      "createdAt": "2026-12-28T08:20:32+09:00",
+      "updatedAt": "2026-12-28T08:20:32+09:00"
+    },
+    {
+      "id": "https://qiita.com/shotayagami/items/a60072854619bad42da1",
+      "title": "AI に Issue を任せて 2 か月弱、agent-dispatch で変えたこと - Qiita",
+      "originalTitle": "AI に Issue を任せて 2 か月弱、agent-dispatch で変えたこと",
+      "summary": "@ shotayagami ( 八神 翔大 ) Joining Advent Calendar AI に Issue を任せて 2 か月弱、agent-dispatch で変えたこと AI ClaudeCode codex Bash 個人開発 0 Last updated at 2026-12-27 Posted at 2026-12-27 GitHub と Gitea の Issue にラベルを…",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/shotayagami/items/a60072854619bad42da1",
+      "originalUrl": "https://qiita.com/shotayagami/items/a60072854619bad42da1",
+      "finalUrl": "https://qiita.com/shotayagami/items/a60072854619bad42da1",
+      "publishedAt": "2026-12-28T08:16:09+09:00",
+      "collectedAt": "2026-12-28T08:20:38+09:00",
+      "scrapedAt": "2026-12-28T08:20:38+09:00",
+      "lastVerifiedAt": "2026-12-28T08:20:38+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "bc60b77476300a11a5452310980c64143bb50a3db750a5bc41c580ad41ecf96a",
+      "trendScore": 11,
+      "createdAt": "2026-12-28T08:20:38+09:00",
+      "updatedAt": "2026-12-28T08:20:38+09:00"
+    },
+    {
+      "id": "https://qiita.com/shotayagami/items/7dc1513f96a8d5bc77e8",
+      "title": "自宅の資料 1,300 件を AI に Wiki へまとめさせて、3 週間動かして分かったこと - Qiita",
+      "originalTitle": "自宅の資料 1,300 件を AI に Wiki へまとめさせて、3 週間動かして分かったこと",
+      "summary": "@ shotayagami ( 八神 翔大 ) Joining Advent Calendar 自宅の資料 1,300 件を AI に Wiki へまとめさせて、3 週間動かして分かったこと Obsidian ClaudeCode AI ナレッジマネジメント 自宅サーバー 0 Last updated at 2026-12-27 Posted at 2026-12-27 自宅のサーバと仕事と開発の…",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/shotayagami/items/7dc1513f96a8d5bc77e8",
+      "originalUrl": "https://qiita.com/shotayagami/items/7dc1513f96a8d5bc77e8",
+      "finalUrl": "https://qiita.com/shotayagami/items/7dc1513f96a8d5bc77e8",
+      "publishedAt": "2026-12-28T08:07:07+09:00",
+      "collectedAt": "2026-12-28T08:20:44+09:00",
+      "scrapedAt": "2026-12-28T08:20:44+09:00",
+      "lastVerifiedAt": "2026-12-28T08:20:44+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "LLM",
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "68727bde0d0dc9b8ca2087657b0f66dce7cd4380652c3e16460eb3050431a7e4",
+      "trendScore": 10.99,
+      "createdAt": "2026-12-28T08:20:44+09:00",
+      "updatedAt": "2026-12-28T08:20:44+09:00"
+    },
+    {
+      "id": "https://qiita.com/savor-speedup-dotage/items/fa94a2d5744910832779",
+      "title": "オンチェーン不正検知手法の比較評価：GNN・従来ML・ルールベースのトレードオフと「時系列リーク」の回避策 - Qiita",
+      "originalTitle": "オンチェーン不正検知手法の比較評価：GNN・従来ML・ルールベースのトレードオフと「時系列リーク」の回避策",
+      "summary": "@ savor-speedup-dotage ( 匿 名 ) オンチェーン不正検知手法の比較評価：GNN・従来ML・ルールベースのトレードオフと「時系列リーク」の回避策 ブロックチェーン Web3 機械学習 Security Python 1 Posted at 2026-12-27 概要 暗号資産取引や分散型金融（DeFi）の拡大に伴い、オンチェーンデータ（トランザクション履歴やアドレス接続グラ…",
+      "summarySource": "extractive",
+      "source": "Qiita (機械学習 タグ)",
+      "sourceId": "src-qiita-ml",
+      "url": "https://qiita.com/savor-speedup-dotage/items/fa94a2d5744910832779",
+      "originalUrl": "https://qiita.com/savor-speedup-dotage/items/fa94a2d5744910832779",
+      "finalUrl": "https://qiita.com/savor-speedup-dotage/items/fa94a2d5744910832779",
+      "publishedAt": "2026-12-27T22:07:55+09:00",
+      "collectedAt": "2026-12-28T08:20:44+09:00",
+      "scrapedAt": "2026-12-28T08:20:44+09:00",
+      "lastVerifiedAt": "2026-12-28T08:20:44+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "生成AI",
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "1ec5285453640710a0e318af5baf624bfefbc8abb238f33df3739cdc13a4e626",
+      "trendScore": 10.39,
+      "createdAt": "2026-12-28T08:20:44+09:00",
+      "updatedAt": "2026-12-28T08:20:44+09:00"
+    },
+    {
+      "id": "https://prtimes.com/main/html/rd/p/000000630.000158730.html",
+      "title": "少数株ドットコム、創業者・山中裕 読書会「森・濱田松本法律事務所 編『ミニ株主総会化する取締役会』を読む」を1月15日に開催",
+      "originalTitle": "少数株ドットコム、創業者・山中裕　読書会「森・濱田松本法律事務所 編『ミニ株主総会化する取締役会』を読む」を1月15日に開催",
+      "summary": "少数株ドットコム、創業者・山中裕 読書会「森・濱田松本法律事務所 編『ミニ株主総会化する取締役会』を読む」を1月15日に開催 ～社外取締役が過半数となる時代、取締役会は株主の意向を映す「ミニ株主総会」になるのか。",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.com/main/html/rd/p/000000630.000158730.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000630.000158730.html",
+      "finalUrl": "https://prtimes.com/main/html/rd/p/000000630.000158730.html",
+      "publishedAt": "2026-12-28T08:10:02+09:00",
+      "collectedAt": "2026-12-28T08:20:47+09:00",
+      "scrapedAt": "2026-12-28T08:20:47+09:00",
+      "lastVerifiedAt": "2026-12-28T08:20:47+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "M&A",
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "44e82360d463514b2f438cb3013d89f3fefcf551fad051bb58e430354cb984b2",
+      "trendScore": 10.99,
+      "createdAt": "2026-12-28T08:20:47+09:00",
+      "updatedAt": "2026-12-28T08:20:47+09:00"
+    },
+    {
+      "id": "https://prtimes.com/main/html/rd/p/000000071.000183816.html",
+      "title": "『世界史の中の明治維新 なぜ日本は「帝国」を目指したのか』加藤聖文 著 読書会開催のお知らせ",
+      "originalTitle": "『世界史の中の明治維新 なぜ日本は「帝国」を目指したのか』加藤聖文 著 読書会開催のお知らせ",
+      "summary": "『世界史の中の明治維新 なぜ日本は「帝国」を目指したのか』加藤聖文 著 読書会開催のお知らせ 黒船、国民国家、日清・日露戦争、韓国併合から、明治維新と「大日本帝国」の形成を世界史で考える AIマネー大学株式会社 2026年12月25日 14時00分 いいね！",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.com/main/html/rd/p/000000071.000183816.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000071.000183816.html",
+      "finalUrl": "https://prtimes.com/main/html/rd/p/000000071.000183816.html",
+      "publishedAt": "2026-12-28T08:10:02+09:00",
+      "collectedAt": "2026-12-28T08:20:47+09:00",
+      "scrapedAt": "2026-12-28T08:20:47+09:00",
+      "lastVerifiedAt": "2026-12-28T08:20:47+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "daef90055a74b1f9f9ebf6ac5865e0bb82769b6762e227c4d59db19eeaafabf9",
+      "trendScore": 10.99,
+      "createdAt": "2026-12-28T08:20:47+09:00",
+      "updatedAt": "2026-12-28T08:20:47+09:00"
+    },
+    {
+      "id": "https://prtimes.com/main/html/rd/p/000000634.000158730.html",
+      "title": "少数株ドットコム、創業者・山中裕 読書会「円谷昭一『政策保有株式の実証分析』を読む」を1月27日に開催",
+      "originalTitle": "少数株ドットコム、創業者・山中裕　読書会「円谷昭一『政策保有株式の実証分析』を読む」を1月27日に開催",
+      "summary": "少数株ドットコム、創業者・山中裕 読書会「円谷昭一『政策保有株式の実証分析』を読む」を1月27日に開催 ～多く持つほど利益率が低く、取引関係の維持・強化にはつながらない。全上場企業の有価証券報告書のデータから、政策保有株式（株式持合い）の実態と経済的効果を読み解く～ 少数株ドットコム株式会社 2026年12月27日 13時00分 いいね！",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.com/main/html/rd/p/000000634.000158730.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000634.000158730.html",
+      "finalUrl": "https://prtimes.com/main/html/rd/p/000000634.000158730.html",
+      "publishedAt": "2026-12-28T07:10:03+09:00",
+      "collectedAt": "2026-12-28T08:20:47+09:00",
+      "scrapedAt": "2026-12-28T08:20:47+09:00",
+      "lastVerifiedAt": "2026-12-28T08:20:47+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "8bb305f829280fa2efbee1ddeca3fb9d5504071576365bee0625fcd55318e4b0",
+      "trendScore": 10.93,
+      "createdAt": "2026-12-28T08:20:47+09:00",
+      "updatedAt": "2026-12-28T08:20:47+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1004111",
+      "title": "景観の好みに「緑の多さ」が強く影響 千葉大学大学院と東京大学が国際調査",
+      "originalTitle": "景観の好みに「緑の多さ」が強く影響　千葉大学大学院と東京大学が国際調査",
+      "summary": "TOP > 研究成果 > 景観の好みに「緑の多さ」が強く影響 千葉大学大学院と東京大学が国際調査 2026年12月27日 景観の好みに「緑の多さ」が強く影響 千葉大学大学院と東京大学が国際調査 大学ジャーナルオンライン編集部 環境保護 生態系 東京大学 千葉大学 人々の景観に対する好みに緑の多さが強く影響していることが、千葉大学大学院園芸学研究院の深野祐也准教授と東京大学の国際調査で分かった。",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1004111",
+      "originalUrl": "https://univ-journal.jp/1004111/",
+      "finalUrl": "https://univ-journal.jp/1004111",
+      "publishedAt": "2026-12-27T17:00:23+09:00",
+      "collectedAt": "2026-12-28T08:20:52+09:00",
+      "scrapedAt": "2026-12-28T08:20:52+09:00",
+      "lastVerifiedAt": "2026-12-28T08:20:52+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "faf0d419561be2b560a6262fea45b935c1ab8089127b73253254fd8507d4376e",
+      "trendScore": 10.09,
+      "createdAt": "2026-12-28T08:20:52+09:00",
+      "updatedAt": "2026-12-28T08:20:52+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1004031",
+      "title": "神戸常盤大学と神戸市 15カ国の外国人住民と地域住民約300名による「KOBEこくさいだいうんどうかい」を共催",
+      "originalTitle": "神戸常盤大学と神戸市　15カ国の外国人住民と地域住民約300名による「KOBEこくさいだいうんどうかい」を共催",
+      "summary": "TOP > 地方創生 > 地域活性 > 神戸常盤大学と神戸市 15カ国の外国人住民と地域住民約300名による「KOBEこくさいだいうんどうかい」を共催 2026年12月27日 神戸常盤大学と神戸市 15カ国の外国人住民と地域住民約300名による「KOBEこくさいだいうんどうかい」を共催 大学ジャーナルオンライン編集部 イベント 地域防災 多文化共生 神戸常盤大学 2026年12月6日、神戸常盤大学…",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1004031",
+      "originalUrl": "https://univ-journal.jp/1004031/",
+      "finalUrl": "https://univ-journal.jp/1004031",
+      "publishedAt": "2026-12-27T11:00:27+09:00",
+      "collectedAt": "2026-12-28T08:20:53+09:00",
+      "scrapedAt": "2026-12-28T08:20:53+09:00",
+      "lastVerifiedAt": "2026-12-28T08:20:53+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "00a6cd5e031e32859d584a1ace1d2c21a6286797a38430500a0584b9edf5499a",
+      "trendScore": 9.73,
+      "createdAt": "2026-12-28T08:20:53+09:00",
+      "updatedAt": "2026-12-28T08:20:53+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1004040",
+      "title": "『トビタテ！留学JAPAN』が「海外留学に関する意識調査2026」結果を公表",
+      "originalTitle": "『トビタテ！留学JAPAN』が「海外留学に関する意識調査2026」結果を公表",
+      "summary": "TOP > トピックス > 調査結果 > 『トビタテ！留学JAPAN』が「海外留学に関する意識調査2026」結果を公表 2026年12月27日 『トビタテ！留学JAPAN』が「海外留学に関する意識調査2026」結果を公表 大学ジャーナルオンライン編集部 日本学生支援機構 留学 文部科学省および独立行政法人日本学生支援機構による官民協働留学促進キャンペーン「トビタテ！",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1004040",
+      "originalUrl": "https://univ-journal.jp/1004040/",
+      "finalUrl": "https://univ-journal.jp/1004040",
+      "publishedAt": "2026-12-27T07:00:16+09:00",
+      "collectedAt": "2026-12-28T08:20:53+09:00",
+      "scrapedAt": "2026-12-28T08:20:53+09:00",
+      "lastVerifiedAt": "2026-12-28T08:20:53+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "生成AI",
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "01064dc8b56321b99270273459dc8552f7c0168bb27b5de06d973d45bcb3d20a",
+      "trendScore": 9.49,
+      "createdAt": "2026-12-28T08:20:53+09:00",
+      "updatedAt": "2026-12-28T08:20:53+09:00"
+    },
+    {
+      "id": "https://toyokeizai.net/articles/-/967965",
+      "title": "年末年始は\"正しい眠り\"を取り戻すチャンス！柳沢正史･筑波大学教授が教える ｢本来必要な睡眠時間｣を4日間で知る方法",
+      "originalTitle": "年末年始は\"正しい眠り\"を取り戻すチャンス！柳沢正史･筑波大学教授が教える ｢本来必要な睡眠時間｣を4日間で知る方法 | ライフ | 東洋経済オンライン",
+      "summary": "年末年始は\"正しい眠り\"を取り戻すチャンス！柳沢正史･筑波大学教授が教える ｢本来必要な睡眠時間｣を4日間で知る方法 7分で読める 公開日時：2026/12/28 08:00 真山 仁 作家 フォロー 眠りに悩んでいない人でも､実は深刻な睡眠不足かもしれません。",
+      "summarySource": "extractive",
+      "source": "東洋経済オンライン",
+      "sourceId": "src-toyokeizai",
+      "url": "https://toyokeizai.net/articles/-/967965",
+      "originalUrl": "https://toyokeizai.net/articles/-/967965?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "finalUrl": "https://toyokeizai.net/articles/-/967965",
+      "publishedAt": "2026-12-28T08:00:00+09:00",
+      "collectedAt": "2026-12-28T08:20:54+09:00",
+      "scrapedAt": "2026-12-28T08:20:54+09:00",
+      "lastVerifiedAt": "2026-12-28T08:20:54+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "265d085a1a5709d61e05ad87b279809d79c793623d3cb8a73431192f5274112b",
+      "trendScore": 10.98,
+      "createdAt": "2026-12-28T08:20:54+09:00",
+      "updatedAt": "2026-12-28T08:20:54+09:00"
+    },
+    {
+      "id": "https://toyokeizai.net/articles/-/967713",
+      "title": "｢材料を入れるだけでスープ完成｣｢2品同時に作れちゃう｣調理家電ベストバイ2選と27年トレンド予測",
+      "originalTitle": "｢材料を入れるだけでスープ完成｣｢2品同時に作れちゃう｣調理家電ベストバイ2選と27年トレンド予測 | ライフ | 東洋経済オンライン",
+      "summary": "｢材料を入れるだけでスープ完成｣｢2品同時に作れちゃう｣調理家電ベストバイ2選と27年トレンド予測 6分で読める 公開日時：2026/12/28 07:30 コヤマ タカヒロ デジタル＆家電ライター フォロー デジタル&家電ライターのコヤマタカヒロさんが､2026年の調理家電ベストバイと､来年のトレンド予測を解説します。",
+      "summarySource": "extractive",
+      "source": "東洋経済オンライン",
+      "sourceId": "src-toyokeizai",
+      "url": "https://toyokeizai.net/articles/-/967713",
+      "originalUrl": "https://toyokeizai.net/articles/-/967713?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "finalUrl": "https://toyokeizai.net/articles/-/967713",
+      "publishedAt": "2026-12-28T07:30:00+09:00",
+      "collectedAt": "2026-12-28T08:20:55+09:00",
+      "scrapedAt": "2026-12-28T08:20:55+09:00",
+      "lastVerifiedAt": "2026-12-28T08:20:55+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "8c0b6e95fce60662b789f884b60b86f48ca689b39d974937b42306473eff4a3f",
+      "trendScore": 10.95,
+      "createdAt": "2026-12-28T08:20:55+09:00",
+      "updatedAt": "2026-12-28T08:20:55+09:00"
+    },
+    {
+      "id": "https://toyokeizai.net/articles/-/967127",
+      "title": "｢おすすめのラーメンを教えて｣ラーメン通を悩ます\"難問\"への対処法をSUSURU氏ら《界隈の識者4人》に聞いた結果",
+      "originalTitle": "｢おすすめのラーメンを教えて｣ラーメン通を悩ます\"難問\"への対処法をSUSURU氏ら《界隈の識者4人》に聞いた結果 | ライフ | 東洋経済オンライン",
+      "summary": "｢おすすめのラーメンを教えて｣ラーメン通を悩ます\"難問\"への対処法をSUSURU氏ら《界隈の識者4人》に聞いた結果 10分で読める 公開日時：2026/12/28 07:15 井手隊長 ラーメンライター／ミュージシャン フォロー ｢おすすめのラーメンは？",
+      "summarySource": "extractive",
+      "source": "東洋経済オンライン",
+      "sourceId": "src-toyokeizai",
+      "url": "https://toyokeizai.net/articles/-/967127",
+      "originalUrl": "https://toyokeizai.net/articles/-/967127?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "finalUrl": "https://toyokeizai.net/articles/-/967127",
+      "publishedAt": "2026-12-28T07:15:00+09:00",
+      "collectedAt": "2026-12-28T08:20:55+09:00",
+      "scrapedAt": "2026-12-28T08:20:55+09:00",
+      "lastVerifiedAt": "2026-12-28T08:20:55+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "48dc272094ae3b27cee47281f2d64dbb73b015d21b847565ccf68b975ffe9b8e",
+      "trendScore": 10.93,
+      "createdAt": "2026-12-28T08:20:55+09:00",
+      "updatedAt": "2026-12-28T08:20:55+09:00"
+    },
+    {
+      "id": "https://diamond.jp/articles/-/406838",
+      "title": "年をとってから「遠回りの人生でよかった」と心から思える人が、過去の失敗から学んだこと",
+      "originalTitle": "年をとってから「遠回りの人生でよかった」と心から思える人が、過去の失敗から学んだこと - 君が一番売らなければいけないものは。",
+      "summary": "若い頃は、できるだけ失敗せず、順調に人生を歩みたいと思うものだ。ところが、年齢を重ねてから「遠回りの人生でよかった」と笑う人がいる。思いどおりにならなかった時間にも、それなりの価値があったというのだ。",
+      "summarySource": "extractive",
+      "source": "ダイヤモンド・オンライン",
+      "sourceId": "src-diamond",
+      "url": "https://diamond.jp/articles/-/406838",
+      "originalUrl": "https://diamond.jp/articles/-/406838",
+      "finalUrl": "https://diamond.jp/articles/-/406838",
+      "publishedAt": "2026-12-28T08:10:00+09:00",
+      "collectedAt": "2026-12-28T08:20:56+09:00",
+      "scrapedAt": "2026-12-28T08:20:56+09:00",
+      "lastVerifiedAt": "2026-12-28T08:20:56+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "a4d05357e53c90e2382ad6bfabacb0910d6f60a8ec38687528a9674e11f1ec11",
+      "trendScore": 10.99,
+      "createdAt": "2026-12-28T08:20:56+09:00",
+      "updatedAt": "2026-12-28T08:20:56+09:00"
+    },
+    {
+      "id": "https://diamond.jp/articles/-/406826",
+      "title": "みんなが楽しそうにしているのに、自分だけ楽しめない人に知っておいてほしいこと",
+      "originalTitle": "みんなが楽しそうにしているのに、自分だけ楽しめない人に知っておいてほしいこと - SOLO型　「一人でいたい人」に秘められたすごい力",
+      "summary": "飲み会や同窓会で、みんなが楽しそうに盛り上がっているのに、自分だけがその場から取り残されたように感じる。決して人付き合いが苦手なわけではないのに、なぜか一体感を味わえない。そんな感覚を抱いたことはないだろうか。",
+      "summarySource": "extractive",
+      "source": "ダイヤモンド・オンライン",
+      "sourceId": "src-diamond",
+      "url": "https://diamond.jp/articles/-/406826",
+      "originalUrl": "https://diamond.jp/articles/-/406826",
+      "finalUrl": "https://diamond.jp/articles/-/406826",
+      "publishedAt": "2026-12-28T08:05:00+09:00",
+      "collectedAt": "2026-12-28T08:20:56+09:00",
+      "scrapedAt": "2026-12-28T08:20:56+09:00",
+      "lastVerifiedAt": "2026-12-28T08:20:56+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "bb3be619aece77f11049fd6e2e2b2a438e645d807aaf982fb7f1646f5e541bcb",
+      "trendScore": 10.98,
+      "createdAt": "2026-12-28T08:20:56+09:00",
+      "updatedAt": "2026-12-28T08:20:56+09:00"
     }
   ],
   "sources": [
@@ -83753,8 +84268,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-27T08:09:26+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:26+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:31+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:31+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -83766,8 +84281,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-27T08:09:39+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:39+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:44+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:44+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -83779,8 +84294,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.85,
-      "lastFetchedAt": "2026-12-27T08:09:40+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:40+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:44+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:44+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -83805,8 +84320,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.6,
-      "lastFetchedAt": "2026-12-27T08:09:40+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:40+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:44+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:44+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -83818,8 +84333,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-27T08:09:40+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:41+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:44+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:45+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -83831,8 +84346,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-27T08:09:41+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:41+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:45+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:45+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -83844,8 +84359,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-27T08:09:41+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:42+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:45+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:46+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -83857,8 +84372,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-27T08:09:43+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:43+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:46+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:46+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -83961,8 +84476,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.6,
-      "lastFetchedAt": "2026-12-27T08:09:45+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:45+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:46+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:47+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -84000,8 +84515,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.85,
-      "lastFetchedAt": "2026-12-27T08:09:46+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:46+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:47+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:48+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -84013,8 +84528,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-27T08:09:46+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:47+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:48+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:48+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -84026,8 +84541,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-27T08:09:47+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:48+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:48+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:49+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -84039,8 +84554,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-27T08:09:48+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:48+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:49+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:49+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -84052,8 +84567,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-27T08:09:48+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:49+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:49+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:49+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -84065,8 +84580,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-27T08:09:49+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:50+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:49+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:50+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -84091,8 +84606,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-27T08:09:50+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:50+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:50+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:50+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -84156,8 +84671,8 @@
       "category": "学術",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-27T08:09:53+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:54+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:51+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:52+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -84169,8 +84684,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-27T08:09:56+09:00",
-      "lastSuccessAt": "2026-12-27T08:09:56+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:53+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:54+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -84182,8 +84697,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-21T07:55:25+09:00",
-      "lastSuccessAt": "2026-12-21T07:55:26+09:00",
+      "lastFetchedAt": "2026-12-28T08:20:55+09:00",
+      "lastSuccessAt": "2026-12-28T08:20:55+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -84383,6 +84898,25 @@
     }
   ],
   "logs": [
+    {
+      "jobId": "collection-20261228-0820",
+      "scheduledAt": "2026-12-28T08:20:30+09:00",
+      "startedAt": "2026-12-28T08:20:31+09:00",
+      "finishedAt": "2026-12-28T08:20:56+09:00",
+      "status": "success",
+      "sourcesAttempted": 29,
+      "sourcesSucceeded": 19,
+      "sourcesFailed": 0,
+      "candidatesFound": 122,
+      "duplicatesRemoved": 4,
+      "invalidUrlsRemoved": 1,
+      "articlesPublished": 15,
+      "errors": [
+        {
+          "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
+        }
+      ]
+    },
     {
       "jobId": "collection-20261227-0809",
       "scheduledAt": "2026-12-27T08:09:26+09:00",
@@ -86315,31 +86849,12 @@
           "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
         }
       ]
-    },
-    {
-      "jobId": "collection-20260918-0728",
-      "scheduledAt": "2026-09-18T07:28:16+09:00",
-      "startedAt": "2026-09-18T07:28:16+09:00",
-      "finishedAt": "2026-09-18T07:28:48+09:00",
-      "status": "success",
-      "sourcesAttempted": 30,
-      "sourcesSucceeded": 18,
-      "sourcesFailed": 0,
-      "candidatesFound": 57,
-      "duplicatesRemoved": 4,
-      "invalidUrlsRemoved": 1,
-      "articlesPublished": 15,
-      "errors": [
-        {
-          "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
-        }
-      ]
     }
   ],
   "meta": {
-    "lastCollectionAt": "2026-12-27T08:09:59+09:00",
-    "lastSuccessAt": "2026-12-27T08:09:59+09:00",
-    "nextScheduledAt": "2026-12-28T05:00:00+09:00",
+    "lastCollectionAt": "2026-12-28T08:20:56+09:00",
+    "lastSuccessAt": "2026-12-28T08:20:56+09:00",
+    "nextScheduledAt": "2026-12-29T05:00:00+09:00",
     "lastJobStatus": "success"
   },
   "preferences": {
