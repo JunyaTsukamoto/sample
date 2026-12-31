@@ -85151,6 +85151,449 @@
       "trendScore": 10.97,
       "createdAt": "2026-12-30T09:59:29+09:00",
       "updatedAt": "2026-12-30T09:59:29+09:00"
+    },
+    {
+      "id": "https://qiita.com/naoyukiyamax/items/17cd7da5c913e2b66b7a",
+      "title": "第1話｜常時表示のタブレット、充電しっぱなしが怖かった - Qiita",
+      "originalTitle": "第1話｜常時表示のタブレット、充電しっぱなしが怖かった",
+      "summary": "@ naoyukiyamax Joining Advent Calendar 第1話｜常時表示のタブレット、充電しっぱなしが怖かった Python スマートプラグ タブレット AI ホームサーバー 0 Posted at 2026-12-30 捨てられなかった古いAndroidタブレットを、家の情報パネルとして復活させました。",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/naoyukiyamax/items/17cd7da5c913e2b66b7a",
+      "originalUrl": "https://qiita.com/naoyukiyamax/items/17cd7da5c913e2b66b7a",
+      "finalUrl": "https://qiita.com/naoyukiyamax/items/17cd7da5c913e2b66b7a",
+      "publishedAt": "2026-12-31T08:59:39+09:00",
+      "collectedAt": "2026-12-31T09:41:42+09:00",
+      "scrapedAt": "2026-12-31T09:41:42+09:00",
+      "lastVerifiedAt": "2026-12-31T09:41:42+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "cbb92916d10d2c25428c481699530146042694fd804b157f296420c8221f8edf",
+      "trendScore": 10.96,
+      "createdAt": "2026-12-31T09:41:42+09:00",
+      "updatedAt": "2026-12-31T09:41:42+09:00"
+    },
+    {
+      "id": "https://qiita.com/NekoByte/items/8aa12be5a4ca4f977b20",
+      "title": "CLAUDE.md に書いておいて良かったこと 10 選 - Qiita",
+      "originalTitle": "CLAUDE.md に書いておいて良かったこと 10 選",
+      "summary": "@ NekoByte ( NekoByte ) CLAUDE.md に書いておいて良かったこと 10 選 Claude AI 開発効率 ドキュメント 初心者 1 Posted at 2026-12-30 同じエラーで何度も詰まったり、起動コマンドを毎回調べ直したりする日々がありました。",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/NekoByte/items/8aa12be5a4ca4f977b20",
+      "originalUrl": "https://qiita.com/NekoByte/items/8aa12be5a4ca4f977b20",
+      "finalUrl": "https://qiita.com/NekoByte/items/8aa12be5a4ca4f977b20",
+      "publishedAt": "2026-12-31T08:47:07+09:00",
+      "collectedAt": "2026-12-31T09:41:47+09:00",
+      "scrapedAt": "2026-12-31T09:41:47+09:00",
+      "lastVerifiedAt": "2026-12-31T09:41:47+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "25b72c120c4268f3b3cc008afca99cda6a35ddec369f97b8d66e607a9a7daae1",
+      "trendScore": 10.95,
+      "createdAt": "2026-12-31T09:41:47+09:00",
+      "updatedAt": "2026-12-31T09:41:47+09:00"
+    },
+    {
+      "id": "https://qiita.com/keiji_ai_japan/items/4ae697350048f109c133",
+      "title": "臨床試験文書の作成AIをつくる：RAG、ファインチューニング、エージェント型ワークフロー - Qiita",
+      "originalTitle": "臨床試験文書の作成AIをつくる：RAG、ファインチューニング、エージェント型ワークフロー",
+      "summary": "@ keiji_ai_japan ( KEIJI AI Japan ) 臨床試験文書の作成AIをつくる：RAG、ファインチューニング、エージェント型ワークフロー LLM rag Healthcare AI 0 Posted at 2026-12-30 臨床試験文書の作成を支えるAIについて、その背景にある研究を紹介します。",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/keiji_ai_japan/items/4ae697350048f109c133",
+      "originalUrl": "https://qiita.com/keiji_ai_japan/items/4ae697350048f109c133",
+      "finalUrl": "https://qiita.com/keiji_ai_japan/items/4ae697350048f109c133",
+      "publishedAt": "2026-12-31T08:31:22+09:00",
+      "collectedAt": "2026-12-31T09:41:54+09:00",
+      "scrapedAt": "2026-12-31T09:41:54+09:00",
+      "lastVerifiedAt": "2026-12-31T09:41:54+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "LLM",
+        "規制"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "c71f82e3da1241bdcebeb28b6be8bf0fbd4d61b6b771d3ac7942d1b64e34f9d2",
+      "trendScore": 10.93,
+      "createdAt": "2026-12-31T09:41:54+09:00",
+      "updatedAt": "2026-12-31T09:41:54+09:00"
+    },
+    {
+      "id": "https://qiita.com/charge0315/items/1795a86cfbcb157885b0",
+      "title": "検証ログ96本と「0件の朝」が変えた、理由を残す仕組み｜ALPHA FORGE 年末総決算 2026 - Qiita",
+      "originalTitle": "検証ログ96本と「0件の朝」が変えた、理由を残す仕組み｜ALPHA FORGE 年末総決算 2026",
+      "summary": "@ charge0315 ( 八咫烏（やたがらす）｜やたラボ ) Joining Advent Calendar 検証ログ96本と「0件の朝」が変えた、理由を残す仕組み｜ALPHA FORGE 年末総決算 2026 個人開発 ClaudeCode Python 機械学習 AIエージェント 1 Posted at 2026-12-31 本記事は note に公開した年末総決算記事（ 元記事はこちら ）を技術ブログ向けに整理したものです。",
+      "summarySource": "extractive",
+      "source": "Qiita (機械学習 タグ)",
+      "sourceId": "src-qiita-ml",
+      "url": "https://qiita.com/charge0315/items/1795a86cfbcb157885b0",
+      "originalUrl": "https://qiita.com/charge0315/items/1795a86cfbcb157885b0",
+      "finalUrl": "https://qiita.com/charge0315/items/1795a86cfbcb157885b0",
+      "publishedAt": "2026-12-31T09:25:02+09:00",
+      "collectedAt": "2026-12-31T09:41:55+09:00",
+      "scrapedAt": "2026-12-31T09:41:55+09:00",
+      "lastVerifiedAt": "2026-12-31T09:41:55+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "03d0a4c05b8bd1bb1f5e6b4bb8ba28a11024e775ea2a12e2ad63de51fadf2194",
+      "trendScore": 10.98,
+      "createdAt": "2026-12-31T09:41:55+09:00",
+      "updatedAt": "2026-12-31T09:41:55+09:00"
+    },
+    {
+      "id": "https://prtimes.com/main/html/rd/p/000000005.000161258.html",
+      "title": "須黒清華・石井希和がスポーツ界の「伝える力」を強化！男子プロゴルファーのメディア対応研修とJSPOの広報・PRを支援",
+      "originalTitle": "須黒清華・石井希和がスポーツ界の「伝える力」を強化！男子プロゴルファーのメディア対応研修とJSPOの広報・PRを支援",
+      "summary": "須黒清華・石井希和がスポーツ界の「伝える力」を強化！男子プロゴルファーのメディア対応研修とJSPOの広報・PRを支援 株式会社スピーチアの元テレビ東京アナウンサー・須黒清華と元テレビ朝日アナウンサー・石井希和が、アナウンサーの経験と知見を生かし、プロゴルファーの発信力向上からスポーツ団体の広報・PRまで幅広くサポート 株式会社スピーチア 2026年12月30日 15時05分 いいね！",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.com/main/html/rd/p/000000005.000161258.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000005.000161258.html",
+      "finalUrl": "https://prtimes.com/main/html/rd/p/000000005.000161258.html",
+      "publishedAt": "2026-12-31T09:10:02+09:00",
+      "collectedAt": "2026-12-31T09:41:58+09:00",
+      "scrapedAt": "2026-12-31T09:41:58+09:00",
+      "lastVerifiedAt": "2026-12-31T09:41:58+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "8bdac78bf383fe7a2780acc738d1fa9e0f148e4c88c11dcd7a1ad2b3714cb183",
+      "trendScore": 10.97,
+      "createdAt": "2026-12-31T09:41:58+09:00",
+      "updatedAt": "2026-12-31T09:41:58+09:00"
+    },
+    {
+      "id": "https://prtimes.com/main/html/rd/p/000000651.000158730.html",
+      "title": "少数株ドットコム、創業者・山中裕 読書会「野口真人『資本コスト経営のすすめ』を読む」を3月12日に開催",
+      "originalTitle": "少数株ドットコム、創業者・山中裕　読書会「野口真人『資本コスト経営のすすめ』を読む」を3月12日に開催",
+      "summary": "少数株ドットコム、創業者・山中裕 読書会「野口真人『資本コスト経営のすすめ』を読む」を3月12日に開催 ～株価が解散価値を下回る企業が多くを占める現実。東証の要請から1年、資本コストとは何か、PBR改善計画の立て方、開示の方法まで、企業価値評価の専門家の解説を読み解く～ 少数株ドットコム株式会社 2026年12月30日 15時00分 いいね！",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.com/main/html/rd/p/000000651.000158730.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000651.000158730.html",
+      "finalUrl": "https://prtimes.com/main/html/rd/p/000000651.000158730.html",
+      "publishedAt": "2026-12-31T09:10:02+09:00",
+      "collectedAt": "2026-12-31T09:41:59+09:00",
+      "scrapedAt": "2026-12-31T09:41:59+09:00",
+      "lastVerifiedAt": "2026-12-31T09:41:59+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "e28b01e41932b319792d506399cb0e3ea62e2398556315a9b8b6308982209c8e",
+      "trendScore": 10.97,
+      "createdAt": "2026-12-31T09:41:59+09:00",
+      "updatedAt": "2026-12-31T09:41:59+09:00"
+    },
+    {
+      "id": "https://prtimes.com/main/html/rd/p/000000142.000183816.html",
+      "title": "『中国近現代史 清朝末期から21世紀の強国化まで』中村元哉 著 読書会開催のお知らせ",
+      "originalTitle": "『中国近現代史 清朝末期から21世紀の強国化まで』中村元哉 著 読書会開催のお知らせ",
+      "summary": "『中国近現代史 清朝末期から21世紀の強国化まで』中村元哉 著 読書会開催のお知らせ ―中国の約200年を世界史の中でどう読むか。清朝末期、冷戦、改革開放から、対外関係と国内の変化を考える― AIマネー大学株式会社 2026年12月29日 15時00分 いいね！",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.com/main/html/rd/p/000000142.000183816.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000142.000183816.html",
+      "finalUrl": "https://prtimes.com/main/html/rd/p/000000142.000183816.html",
+      "publishedAt": "2026-12-31T09:10:02+09:00",
+      "collectedAt": "2026-12-31T09:41:59+09:00",
+      "scrapedAt": "2026-12-31T09:41:59+09:00",
+      "lastVerifiedAt": "2026-12-31T09:41:59+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "e632fc78e6a53b22641d3f25975e9226bd6780ddaa70f694f115315b5200239a",
+      "trendScore": 10.97,
+      "createdAt": "2026-12-31T09:41:59+09:00",
+      "updatedAt": "2026-12-31T09:41:59+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1004065",
+      "title": "食生活の変化と腸内細菌がパーキンソン病に関連か 日・台・韓の比較研究",
+      "originalTitle": "食生活の変化と腸内細菌がパーキンソン病に関連か　日・台・韓の比較研究",
+      "summary": "TOP > 研究成果 > 食生活の変化と腸内細菌がパーキンソン病に関連か 日・台・韓の比較研究 2026年12月30日 食生活の変化と腸内細菌がパーキンソン病に関連か 日・台・韓の比較研究 大学ジャーナルオンライン編集部 パーキンソン病 名古屋学芸大学 岩手医科大学 順天堂大学 名古屋大学 中部大学 中部大学、岩手医科大学、岡山脳神経内科クリニック、順天堂大学、名古屋大学、名古屋学芸大学らの研究グ…",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1004065",
+      "originalUrl": "https://univ-journal.jp/1004065/",
+      "finalUrl": "https://univ-journal.jp/1004065",
+      "publishedAt": "2026-12-30T17:00:29+09:00",
+      "collectedAt": "2026-12-31T09:42:07+09:00",
+      "scrapedAt": "2026-12-31T09:42:07+09:00",
+      "lastVerifiedAt": "2026-12-31T09:42:07+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "78b30e41ab4364f5f2b826540c735fd7e4d767e50751d29b8959dd779056406a",
+      "trendScore": 10.01,
+      "createdAt": "2026-12-31T09:42:07+09:00",
+      "updatedAt": "2026-12-31T09:42:07+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1004140",
+      "title": "素早いかかと上げの継続 足関節機能と歩行能力が向上 大阪公立大学",
+      "originalTitle": "素早いかかと上げの継続　足関節機能と歩行能力が向上　大阪公立大学",
+      "summary": "TOP > 研究成果 > 産学連携 > 素早いかかと上げの継続 足関節機能と歩行能力が向上 大阪公立大学 2026年12月30日 素早いかかと上げの継続 足関節機能と歩行能力が向上 大阪公立大学 大学ジャーナルオンライン編集部 大阪公立大学 大阪公立大学大学院リハビリテーション学研究科の金山篤樹特任助教と岩田晃教授、スポーツ用品大手・ミズノによる共同研究グループは、素早いかかと上げ運動の継続が足関…",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1004140",
+      "originalUrl": "https://univ-journal.jp/1004140/",
+      "finalUrl": "https://univ-journal.jp/1004140",
+      "publishedAt": "2026-12-30T11:00:39+09:00",
+      "collectedAt": "2026-12-31T09:42:08+09:00",
+      "scrapedAt": "2026-12-31T09:42:08+09:00",
+      "lastVerifiedAt": "2026-12-31T09:42:08+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "227fad6d7aade5edf139e4175b13ff2c872f19fd24e011874735de3ff775b8ba",
+      "trendScore": 9.65,
+      "createdAt": "2026-12-31T09:42:08+09:00",
+      "updatedAt": "2026-12-31T09:42:08+09:00"
+    },
+    {
+      "id": "https://toyokeizai.net/articles/-/965621",
+      "title": "父を信じてきた息子に突きつけられた､あまりにも残酷な事実〜辻堂ゆめ『今日未明』第1話全公開（8）",
+      "originalTitle": "父を信じてきた息子に突きつけられた､あまりにも残酷な事実〜辻堂ゆめ『今日未明』第1話全公開（8） | ライフ | 東洋経済オンライン",
+      "summary": "父を信じてきた息子に突きつけられた､あまりにも残酷な事実〜辻堂ゆめ『今日未明』第1話全公開（8） 8分で読める 公開日時：2026/12/31 09:30 辻堂 ゆめ 作家 フォロー 新聞の片隅にしか載らない小さな事件。",
+      "summarySource": "extractive",
+      "source": "東洋経済オンライン",
+      "sourceId": "src-toyokeizai",
+      "url": "https://toyokeizai.net/articles/-/965621",
+      "originalUrl": "https://toyokeizai.net/articles/-/965621?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "finalUrl": "https://toyokeizai.net/articles/-/965621",
+      "publishedAt": "2026-12-31T09:30:00+09:00",
+      "collectedAt": "2026-12-31T09:42:09+09:00",
+      "scrapedAt": "2026-12-31T09:42:09+09:00",
+      "lastVerifiedAt": "2026-12-31T09:42:09+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "ebe0ba9353c69fbbe112f816e7788ff1913df563f82e31381df946fd13faf2e9",
+      "trendScore": 10.99,
+      "createdAt": "2026-12-31T09:42:09+09:00",
+      "updatedAt": "2026-12-31T09:42:09+09:00"
+    },
+    {
+      "id": "https://toyokeizai.net/articles/-/965620",
+      "title": "父を驚かせたい一心で後をつけた息子､たどり着いた先で目にした驚きの光景〜辻堂ゆめ『今日未明』第1話全公開（7）",
+      "originalTitle": "父を驚かせたい一心で後をつけた息子､たどり着いた先で目にした驚きの光景〜辻堂ゆめ『今日未明』第1話全公開（7） | ライフ | 東洋経済オンライン",
+      "summary": "父を驚かせたい一心で後をつけた息子､たどり着いた先で目にした驚きの光景〜辻堂ゆめ『今日未明』第1話全公開（7） 10分で読める 公開日時：2026/12/31 09:30 辻堂 ゆめ 作家 フォロー 家族の嘘､隠された真実――正之が父へのサプライズを仕掛けようとたどった先で目にしたのは､両親が今もかつての家で暮らしているという思いがけない現実だった。",
+      "summarySource": "extractive",
+      "source": "東洋経済オンライン",
+      "sourceId": "src-toyokeizai",
+      "url": "https://toyokeizai.net/articles/-/965620",
+      "originalUrl": "https://toyokeizai.net/articles/-/965620?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "finalUrl": "https://toyokeizai.net/articles/-/965620",
+      "publishedAt": "2026-12-31T09:30:00+09:00",
+      "collectedAt": "2026-12-31T09:42:09+09:00",
+      "scrapedAt": "2026-12-31T09:42:09+09:00",
+      "lastVerifiedAt": "2026-12-31T09:42:09+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "a77f3ded1c903180155ff037cbdb3aec69ec2f8bc40475bfc8d03a4cd1f733f8",
+      "trendScore": 10.99,
+      "createdAt": "2026-12-31T09:42:09+09:00",
+      "updatedAt": "2026-12-31T09:42:09+09:00"
+    },
+    {
+      "id": "https://toyokeizai.net/articles/-/968550",
+      "title": "年末に眺めたい｢気になるデータ｣ボーナスの多い会社や人口減少自治体 2026年よく読まれた記事《ランキング編》TOP10",
+      "originalTitle": "年末に眺めたい｢気になるデータ｣ボーナスの多い会社や人口減少自治体　2026年よく読まれた記事《ランキング編》TOP10 | ライフ | 東洋経済オンライン",
+      "summary": "年末に眺めたい｢気になるデータ｣ボーナスの多い会社や人口減少自治体 2026年よく読まれた記事《ランキング編》TOP10 4分で読める 公開日時：2026/12/31 09:00 東洋経済 マネー・ライフ編集部 経済や働き方､街の変化――2026年に注目されたテーマを､東洋経済オンラインの人気ランキングから一挙紹介。",
+      "summarySource": "extractive",
+      "source": "東洋経済オンライン",
+      "sourceId": "src-toyokeizai",
+      "url": "https://toyokeizai.net/articles/-/968550",
+      "originalUrl": "https://toyokeizai.net/articles/-/968550?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "finalUrl": "https://toyokeizai.net/articles/-/968550",
+      "publishedAt": "2026-12-31T09:00:00+09:00",
+      "collectedAt": "2026-12-31T09:42:09+09:00",
+      "scrapedAt": "2026-12-31T09:42:09+09:00",
+      "lastVerifiedAt": "2026-12-31T09:42:09+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "社会×データ",
+      "categories": [
+        "社会×データ"
+      ],
+      "tags": [
+        "社会×データ"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "01a547169e0e645003d8433f9536004bc6baabcdbb6f22031fdab521cab1668b",
+      "trendScore": 10.96,
+      "createdAt": "2026-12-31T09:42:09+09:00",
+      "updatedAt": "2026-12-31T09:42:09+09:00"
+    },
+    {
+      "id": "https://diamond.jp/articles/-/406309",
+      "title": "「ウマすぎてもはや怖い」「あと30回くらい食べたい」モスバーガーの“豪快すぎるメニュー”禁断すぎる中毒性でした！「本当にうますぎる」「食べたことない人は人生損してる」《2026年に食べてよかったメニュー》",
+      "originalTitle": "「ウマすぎてもはや怖い」「あと30回くらい食べたい」モスバーガーの“豪快すぎるメニュー”禁断すぎる中毒性でした！「本当にうますぎる」「食べたことない人は人生損してる」《2026年に食べてよかったメニュー》 - 今日のリーマンめし!!",
+      "summary": "（c）Diamond / イラスト：チハラ アケミ 2026年にモスバーガーで食べてよかった「豪快メニュー」をご紹介します。スパイシーダブルモスチーズバーガーやロースカツバーガーなど、実際に食べてわかったおすすめポイントをまとめました。",
+      "summarySource": "extractive",
+      "source": "ダイヤモンド・オンライン",
+      "sourceId": "src-diamond",
+      "url": "https://diamond.jp/articles/-/406309",
+      "originalUrl": "https://diamond.jp/articles/-/406309",
+      "finalUrl": "https://diamond.jp/articles/-/406309",
+      "publishedAt": "2026-12-31T09:00:00+09:00",
+      "collectedAt": "2026-12-31T09:42:11+09:00",
+      "scrapedAt": "2026-12-31T09:42:11+09:00",
+      "lastVerifiedAt": "2026-12-31T09:42:11+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "de60cf882a3495327ed518d8a78fd3ae4aad63c72a8dae70c254c28c26addfb2",
+      "trendScore": 10.96,
+      "createdAt": "2026-12-31T09:42:11+09:00",
+      "updatedAt": "2026-12-31T09:42:11+09:00"
     }
   ],
   "sources": [
@@ -85163,8 +85606,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-30T09:58:59+09:00",
-      "lastSuccessAt": "2026-12-30T09:58:59+09:00",
+      "lastFetchedAt": "2026-12-31T09:41:40+09:00",
+      "lastSuccessAt": "2026-12-31T09:41:41+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85176,8 +85619,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-30T09:59:12+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:12+09:00",
+      "lastFetchedAt": "2026-12-31T09:41:54+09:00",
+      "lastSuccessAt": "2026-12-31T09:41:54+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85189,8 +85632,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.85,
-      "lastFetchedAt": "2026-12-30T09:59:12+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:13+09:00",
+      "lastFetchedAt": "2026-12-31T09:41:55+09:00",
+      "lastSuccessAt": "2026-12-31T09:41:55+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85215,8 +85658,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.6,
-      "lastFetchedAt": "2026-12-30T09:59:13+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:13+09:00",
+      "lastFetchedAt": "2026-12-31T09:41:55+09:00",
+      "lastSuccessAt": "2026-12-31T09:41:56+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85228,8 +85671,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-30T09:59:13+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:13+09:00",
+      "lastFetchedAt": "2026-12-31T09:41:56+09:00",
+      "lastSuccessAt": "2026-12-31T09:41:56+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85241,8 +85684,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-30T09:59:13+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:13+09:00",
+      "lastFetchedAt": "2026-12-31T09:41:56+09:00",
+      "lastSuccessAt": "2026-12-31T09:41:56+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85254,8 +85697,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-30T09:59:13+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:14+09:00",
+      "lastFetchedAt": "2026-12-31T09:41:56+09:00",
+      "lastSuccessAt": "2026-12-31T09:41:57+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85267,8 +85710,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-30T09:59:15+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:15+09:00",
+      "lastFetchedAt": "2026-12-31T09:41:57+09:00",
+      "lastSuccessAt": "2026-12-31T09:41:58+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85371,8 +85814,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.6,
-      "lastFetchedAt": "2026-12-30T09:59:16+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:16+09:00",
+      "lastFetchedAt": "2026-12-31T09:41:58+09:00",
+      "lastSuccessAt": "2026-12-31T09:41:58+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85410,8 +85853,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.85,
-      "lastFetchedAt": "2026-12-30T09:59:16+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:17+09:00",
+      "lastFetchedAt": "2026-12-31T09:41:59+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:00+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85423,8 +85866,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-30T09:59:17+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:17+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:00+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:00+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85436,8 +85879,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-30T09:59:17+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:18+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:00+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:02+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85449,8 +85892,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-30T09:59:18+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:18+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:02+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:02+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85462,8 +85905,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-30T09:59:18+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:19+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:02+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:02+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85475,8 +85918,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-30T09:59:19+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:20+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:02+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:03+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85501,8 +85944,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-30T09:59:20+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:20+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:03+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:03+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85566,8 +86009,8 @@
       "category": "学術",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-30T09:59:21+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:22+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:05+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:07+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85579,8 +86022,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-30T09:59:27+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:28+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:08+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:08+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85592,8 +86035,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-30T09:59:29+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:30+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:09+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:10+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85605,8 +86048,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-30T09:59:30+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:31+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:11+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:12+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85631,8 +86074,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-30T09:59:31+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:31+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:12+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:12+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85644,8 +86087,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-30T09:59:31+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:31+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:12+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:12+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85657,8 +86100,8 @@
       "category": "学術",
       "enabled": true,
       "reliabilityScore": 0.9,
-      "lastFetchedAt": "2026-12-30T09:59:31+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:32+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:12+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:13+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85670,8 +86113,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-30T09:59:32+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:33+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:13+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:13+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85683,8 +86126,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-30T09:59:33+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:34+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:13+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:14+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85696,8 +86139,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-30T09:59:34+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:34+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:14+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:14+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85748,8 +86191,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-30T09:59:34+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:34+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:14+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:15+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85761,8 +86204,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-30T09:59:34+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:35+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:15+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:15+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85774,8 +86217,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.65,
-      "lastFetchedAt": "2026-12-30T09:59:35+09:00",
-      "lastSuccessAt": "2026-12-30T09:59:35+09:00",
+      "lastFetchedAt": "2026-12-31T09:42:15+09:00",
+      "lastSuccessAt": "2026-12-31T09:42:16+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85793,6 +86236,25 @@
     }
   ],
   "logs": [
+    {
+      "jobId": "collection-20261231-0941",
+      "scheduledAt": "2026-12-31T09:41:40+09:00",
+      "startedAt": "2026-12-31T09:41:40+09:00",
+      "finishedAt": "2026-12-31T09:42:16+09:00",
+      "status": "success",
+      "sourcesAttempted": 29,
+      "sourcesSucceeded": 29,
+      "sourcesFailed": 0,
+      "candidatesFound": 102,
+      "duplicatesRemoved": 5,
+      "invalidUrlsRemoved": 2,
+      "articlesPublished": 13,
+      "errors": [
+        {
+          "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
+        }
+      ]
+    },
     {
       "jobId": "collection-20261230-0958",
       "scheduledAt": "2026-12-30T09:58:59+09:00",
@@ -87725,31 +88187,12 @@
           "message": "フィード取得失敗: Invalid character in entity name\nLine: 1\nColumn: 20016\nChar:  "
         }
       ]
-    },
-    {
-      "jobId": "collection-20260921-0656",
-      "scheduledAt": "2026-09-21T06:56:37+09:00",
-      "startedAt": "2026-09-21T06:56:37+09:00",
-      "finishedAt": "2026-09-21T06:57:08+09:00",
-      "status": "success",
-      "sourcesAttempted": 30,
-      "sourcesSucceeded": 19,
-      "sourcesFailed": 0,
-      "candidatesFound": 122,
-      "duplicatesRemoved": 7,
-      "invalidUrlsRemoved": 1,
-      "articlesPublished": 15,
-      "errors": [
-        {
-          "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
-        }
-      ]
     }
   ],
   "meta": {
-    "lastCollectionAt": "2026-12-30T09:59:35+09:00",
-    "lastSuccessAt": "2026-12-30T09:59:35+09:00",
-    "nextScheduledAt": "2026-12-31T05:00:00+09:00",
+    "lastCollectionAt": "2026-12-31T09:42:16+09:00",
+    "lastSuccessAt": "2026-12-31T09:42:16+09:00",
+    "nextScheduledAt": "2027-01-01T05:00:00+09:00",
     "lastJobStatus": "success"
   },
   "preferences": {
