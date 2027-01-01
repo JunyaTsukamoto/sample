@@ -85594,6 +85594,492 @@
       "trendScore": 10.96,
       "createdAt": "2026-12-31T09:42:11+09:00",
       "updatedAt": "2026-12-31T09:42:11+09:00"
+    },
+    {
+      "id": "https://qiita.com/Hideki_Tamae/items/cc14d8ac19f016878fd3",
+      "title": "0。カリフォルニア州が『OpenAIは80件超の制御喪失のうち27件しか公表していない』と提訴した日、自分のCI失敗24件の中に記事にしなかったものが何件あるか数えたら、この数字だった - Qiita",
+      "originalTitle": "0。カリフォルニア州が『OpenAIは80件超の制御喪失のうち27件しか公表していない』と提訴した日、自分のCI失敗24件の中に記事にしなかったものが何件あるか数えたら、この数字だった",
+      "summary": "@ Hideki_Tamae ( 田前 秀樹 ) 0。カリフォルニア州が『OpenAIは80件超の制御喪失のうち27件しか公表していない』と提訴した日、自分のCI失敗24件の中に記事にしなかったものが何件あるか数えたら、この数字だった AI AIエージェント OpenAI GitHubActions Qiita 0 Posted at 2027-01-01 はじめに 0。",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/Hideki_Tamae/items/cc14d8ac19f016878fd3",
+      "originalUrl": "https://qiita.com/Hideki_Tamae/items/cc14d8ac19f016878fd3",
+      "finalUrl": "https://qiita.com/Hideki_Tamae/items/cc14d8ac19f016878fd3",
+      "publishedAt": "2027-01-01T09:49:05+09:00",
+      "collectedAt": "2027-01-01T09:58:53+09:00",
+      "scrapedAt": "2027-01-01T09:58:53+09:00",
+      "lastVerifiedAt": "2027-01-01T09:58:53+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "規制",
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "c32d905d492a0fa7889971b2c81a7ae40fc847189f2cedd382fb65b5db0629d1",
+      "trendScore": 10.99,
+      "createdAt": "2027-01-01T09:58:53+09:00",
+      "updatedAt": "2027-01-01T09:58:53+09:00"
+    },
+    {
+      "id": "https://qiita.com/ishisaka/items/a50c16b4807e33240d7a",
+      "title": "プログラミング雑記 2027年01月01日 - Qiita",
+      "originalTitle": "プログラミング雑記 2027年01月01日",
+      "summary": "@ ishisaka ( Tadahiro ishisaka ) プログラミング雑記 2027年01月01日 プログラミング Cloud AI エンジニア 0 Posted at 2027-01-01 新年あけましておめでとうございます。",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/ishisaka/items/a50c16b4807e33240d7a",
+      "originalUrl": "https://qiita.com/ishisaka/items/a50c16b4807e33240d7a",
+      "finalUrl": "https://qiita.com/ishisaka/items/a50c16b4807e33240d7a",
+      "publishedAt": "2027-01-01T09:22:31+09:00",
+      "collectedAt": "2027-01-01T09:58:59+09:00",
+      "scrapedAt": "2027-01-01T09:58:59+09:00",
+      "lastVerifiedAt": "2027-01-01T09:58:59+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "生成AI",
+        "LLM",
+        "量子"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "28d97262b46cb615a528b1da5fa2d202eea1d514392a0a9ff822211578daf87d",
+      "trendScore": 10.96,
+      "createdAt": "2027-01-01T09:58:59+09:00",
+      "updatedAt": "2027-01-01T09:58:59+09:00"
+    },
+    {
+      "id": "https://qiita.com/union_mate/items/6915422738022d85eb5e",
+      "title": "サロン予約アシスタントにおける共有メモリアクセスの監査 - Qiita",
+      "originalTitle": "サロン予約アシスタントにおける共有メモリアクセスの監査",
+      "summary": "@ union_mate ( Mashi Yam ) サロン予約アシスタントにおける共有メモリアクセスの監査 TypeScript AI AIエージェント 1 Posted at 2027-01-01 AI支援で作成：確認済みの製品情報とAPIリファレンスをもとに自動で書かれた記事です。",
+      "summarySource": "extractive",
+      "source": "Qiita (AI タグ)",
+      "sourceId": "src-qiita-ai",
+      "url": "https://qiita.com/union_mate/items/6915422738022d85eb5e",
+      "originalUrl": "https://qiita.com/union_mate/items/6915422738022d85eb5e",
+      "finalUrl": "https://qiita.com/union_mate/items/6915422738022d85eb5e",
+      "publishedAt": "2027-01-01T09:21:12+09:00",
+      "collectedAt": "2027-01-01T09:59:05+09:00",
+      "scrapedAt": "2027-01-01T09:59:05+09:00",
+      "lastVerifiedAt": "2027-01-01T09:59:05+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "AI"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "8f5a18d8cb2bb413e7669c9fb98193313639430c8bf301669e23754ea51df921",
+      "trendScore": 10.96,
+      "createdAt": "2027-01-01T09:59:05+09:00",
+      "updatedAt": "2027-01-01T09:59:05+09:00"
+    },
+    {
+      "id": "https://qiita.com/maskot1977/items/7f6ef9e182d86401a75f",
+      "title": "ケモインフォマティクス×機械学習入門（4）フィンガープリントと化学空間 ― 記述子とどちらが効くのか - Qiita",
+      "originalTitle": "ケモインフォマティクス×機械学習入門（4）フィンガープリントと化学空間 ― 記述子とどちらが効くのか",
+      "summary": "@ maskot1977 ( Ikemen Mas Kot ) ケモインフォマティクス×機械学習入門（4）フィンガープリントと化学空間 ― 記述子とどちらが効くのか ケモインフォマティクス 機械学習 RDKit Python QSAR 0 Posted at 2027-01-01 はじめに 前回は、記述子9個を特徴量に、ランダムフォレスト（RMSE=0.",
+      "summarySource": "extractive",
+      "source": "Qiita (機械学習 タグ)",
+      "sourceId": "src-qiita-ml",
+      "url": "https://qiita.com/maskot1977/items/7f6ef9e182d86401a75f",
+      "originalUrl": "https://qiita.com/maskot1977/items/7f6ef9e182d86401a75f",
+      "finalUrl": "https://qiita.com/maskot1977/items/7f6ef9e182d86401a75f",
+      "publishedAt": "2027-01-01T09:25:21+09:00",
+      "collectedAt": "2027-01-01T09:59:06+09:00",
+      "scrapedAt": "2027-01-01T09:59:06+09:00",
+      "lastVerifiedAt": "2027-01-01T09:59:06+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "社会×データ",
+      "categories": [
+        "社会×データ"
+      ],
+      "tags": [
+        "社会×データ"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "35978bbbea49a56d7996e98087f9abbc41d2e25385ec9d23b52457371fae8b01",
+      "trendScore": 10.97,
+      "createdAt": "2027-01-01T09:59:06+09:00",
+      "updatedAt": "2027-01-01T09:59:06+09:00"
+    },
+    {
+      "id": "https://qiita.com/koukyo/items/d4c69dcc55ddd1ccfe09",
+      "title": "AIの未来を考える非技術書4冊 - Qiita",
+      "originalTitle": "AIの未来を考える非技術書4冊",
+      "summary": "@ koukyo AIの未来を考える非技術書4冊 AI agi 機械学習 深層学習 読書 0 Posted at 2027-01-01 はじめに 自分はエンジニアとしてLLMや機械学習の実装に関わってきたが、ある時ふと疑問に思った。",
+      "summarySource": "extractive",
+      "source": "Qiita (機械学習 タグ)",
+      "sourceId": "src-qiita-ml",
+      "url": "https://qiita.com/koukyo/items/d4c69dcc55ddd1ccfe09",
+      "originalUrl": "https://qiita.com/koukyo/items/d4c69dcc55ddd1ccfe09",
+      "finalUrl": "https://qiita.com/koukyo/items/d4c69dcc55ddd1ccfe09",
+      "publishedAt": "2027-01-01T09:02:35+09:00",
+      "collectedAt": "2027-01-01T09:59:06+09:00",
+      "scrapedAt": "2027-01-01T09:59:06+09:00",
+      "lastVerifiedAt": "2027-01-01T09:59:06+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "AI",
+      "categories": [
+        "AI"
+      ],
+      "tags": [
+        "LLM",
+        "ロボット",
+        "プライバシー"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.7,
+      "contentHash": "f56b756bbbac7cbd76f8338e165e8de8388e903fcabde1750a92f2361fdbdd1d",
+      "trendScore": 10.94,
+      "createdAt": "2027-01-01T09:59:06+09:00",
+      "updatedAt": "2027-01-01T09:59:06+09:00"
+    },
+    {
+      "id": "https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1",
+      "title": "古川デジタル大臣 2027年 年頭所感｜デジタル庁",
+      "originalTitle": "古川デジタル大臣の2027年 年頭所感を掲載しました",
+      "summary": "古川デジタル大臣 2027年 年頭所感 公開日:2027年1月1日 令和9年の新春を迎え、謹んでお慶び申し上げます。昨年来、AI技術が日進月歩で急速に発達しておりますが、今年も、リスクにも対応しながら社会全体でAIを徹底的に活用し、社会全体の変革（AIトランスフォーメーション、AX）に繋げていくことは、我が国の喫緊の課題です。",
+      "summarySource": "extractive",
+      "source": "デジタル庁 新着情報",
+      "sourceId": "src-digitalgov",
+      "url": "https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1",
+      "originalUrl": "https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1",
+      "finalUrl": "https://www.digital.go.jp/press/6c805abb-81b4-46e6-bdb6-cf3216dd28e1",
+      "publishedAt": "2027-01-01T08:00:50+09:00",
+      "collectedAt": "2027-01-01T09:59:07+09:00",
+      "scrapedAt": "2027-01-01T09:59:07+09:00",
+      "lastVerifiedAt": "2027-01-01T09:59:07+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "自動運転",
+        "量子",
+        "セキュリティ"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 1,
+      "contentHash": "368d176496fcdc2994bb51a5c82cd89651fe3cae70ed340ffe7a095e7f6ce1df",
+      "trendScore": 10.88,
+      "createdAt": "2027-01-01T09:59:07+09:00",
+      "updatedAt": "2027-01-01T09:59:07+09:00"
+    },
+    {
+      "id": "https://prtimes.com/main/html/rd/p/000000668.000021123.html",
+      "title": "YOSHIKIの名曲「Forever Love」でGPファイナル女王・島田麻央が氷上を舞う！",
+      "originalTitle": "YOSHIKIの名曲「Forever Love」でGPファイナル女王・島田麻央が氷上を舞う！",
+      "summary": "YOSHIKIの名曲「Forever Love」でGPファイナル女王・島田麻央が氷上を舞う！世界ジュニア史上初の4連覇を飾った「Miracle」（YOSHIKI作曲）に続き、今度はYOSHIKIのピアノソロバージョンで感動の演技 YOSHIKIからもエール YOSHIKI PR事務局 2026年12月29日 10時01分 いいね！",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.com/main/html/rd/p/000000668.000021123.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000668.000021123.html",
+      "finalUrl": "https://prtimes.com/main/html/rd/p/000000668.000021123.html",
+      "publishedAt": "2027-01-01T09:40:02+09:00",
+      "collectedAt": "2027-01-01T09:59:10+09:00",
+      "scrapedAt": "2027-01-01T09:59:10+09:00",
+      "lastVerifiedAt": "2027-01-01T09:59:10+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "c0bbf4e02d888aa9b28317491d266976c18e9738a2af43c7cc2f50cdd054ecfc",
+      "trendScore": 10.98,
+      "createdAt": "2027-01-01T09:59:10+09:00",
+      "updatedAt": "2027-01-01T09:59:10+09:00"
+    },
+    {
+      "id": "https://prtimes.com/main/html/rd/p/000000640.000158730.html",
+      "title": "少数株ドットコム、創業者・山中裕 読書会「リチャード・カッツ『「失われた30年」に誰がした』を読む」を2月12日に開催",
+      "originalTitle": "少数株ドットコム、創業者・山中裕　読書会「リチャード・カッツ『「失われた30年」に誰がした』を読む」を2月12日に開催",
+      "summary": "少数株ドットコム、創業者・山中裕 読書会「リチャード・カッツ『「失われた30年」に誰がした』を読む」を2月12日に開催 ～日本でイノベーションが起きない根本原因は、起業の数が圧倒的に少ないことにある。",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.com/main/html/rd/p/000000640.000158730.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000640.000158730.html",
+      "finalUrl": "https://prtimes.com/main/html/rd/p/000000640.000158730.html",
+      "publishedAt": "2027-01-01T09:40:02+09:00",
+      "collectedAt": "2027-01-01T09:59:10+09:00",
+      "scrapedAt": "2027-01-01T09:59:10+09:00",
+      "lastVerifiedAt": "2027-01-01T09:59:10+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "研究開発",
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "036d7e54265f8d41f43e038dafc1e26080f3a09eb0e11308bab448e496ed28d9",
+      "trendScore": 10.98,
+      "createdAt": "2027-01-01T09:59:10+09:00",
+      "updatedAt": "2027-01-01T09:59:10+09:00"
+    },
+    {
+      "id": "https://prtimes.com/main/html/rd/p/000000140.000183816.html",
+      "title": "『自分で選んでいるつもり 行動科学に学ぶ驚異の心理バイアス』リチャード・ショットン 著 読書会開催のお知らせ",
+      "originalTitle": "『自分で選んでいるつもり 行動科学に学ぶ驚異の心理バイアス』リチャード・ショットン 著 読書会開催のお知らせ",
+      "summary": "『自分で選んでいるつもり 行動科学に学ぶ驚異の心理バイアス』リチャード・ショットン 著 読書会開催のお知らせ ―申込みを一手減らすと何が変わるのか。心理バイアスの事例から、顧客の選び方を観察し、確かめる方法を考える― AIマネー大学株式会社 2026年12月29日 10時00分 いいね！",
+      "summarySource": "extractive",
+      "source": "PR TIMES",
+      "sourceId": "src-prtimes",
+      "url": "https://prtimes.com/main/html/rd/p/000000140.000183816.html",
+      "originalUrl": "https://prtimes.jp/main/html/rd/p/000000140.000183816.html",
+      "finalUrl": "https://prtimes.com/main/html/rd/p/000000140.000183816.html",
+      "publishedAt": "2027-01-01T09:40:02+09:00",
+      "collectedAt": "2027-01-01T09:59:10+09:00",
+      "scrapedAt": "2027-01-01T09:59:10+09:00",
+      "lastVerifiedAt": "2027-01-01T09:59:10+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "redirected",
+      "validationError": null,
+      "category": "制度",
+      "categories": [
+        "制度"
+      ],
+      "tags": [
+        "制度"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.6,
+      "contentHash": "c66df720ec15c35fe3186c62f379326cef6a6ed6700f734169a86fc6a7f9ae1c",
+      "trendScore": 10.98,
+      "createdAt": "2027-01-01T09:59:10+09:00",
+      "updatedAt": "2027-01-01T09:59:10+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1004184",
+      "title": "卵を傷つけずにAIで雌雄判別 九州工業大学などの技術が農林水産省の10大ニュースに",
+      "originalTitle": "卵を傷つけずにAIで雌雄判別　九州工業大学などの技術が農林水産省の10大ニュースに",
+      "summary": "TOP > 研究成果 > 共同研究 > 卵を傷つけずにAIで雌雄判別 九州工業大学などの技術が農林水産省の10大ニュースに 2026年12月31日 卵を傷つけずにAIで雌雄判別 九州工業大学などの技術が農林水産省の10大ニュースに 大学ジャーナルオンライン編集部 アニマルウェルフェア 畜産 農業・食品産業技術総合研究機構 九州工業大学 九州工業大学と、デジタルシステム構築を手がける日立ソリューショ…",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1004184",
+      "originalUrl": "https://univ-journal.jp/1004184/",
+      "finalUrl": "https://univ-journal.jp/1004184",
+      "publishedAt": "2026-12-31T17:00:40+09:00",
+      "collectedAt": "2027-01-01T09:59:15+09:00",
+      "scrapedAt": "2027-01-01T09:59:15+09:00",
+      "lastVerifiedAt": "2027-01-01T09:59:15+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "a38def6782d45e1e276dd6e17b7aaea5b12e9d55c36f8b3cad1923f56951a169",
+      "trendScore": 9.99,
+      "createdAt": "2027-01-01T09:59:15+09:00",
+      "updatedAt": "2027-01-01T09:59:15+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1004181",
+      "title": "東京都立大学 2028年度の共創学部開設に向けて大学や企業と連携本格化",
+      "originalTitle": "東京都立大学　2028年度の共創学部開設に向けて大学や企業と連携本格化",
+      "summary": "TOP > トピックス > 学部新設 > 東京都立大学 2028年度の共創学部開設に向けて大学や企業と連携本格化 2026年12月31日 東京都立大学 2028年度の共創学部開設に向けて大学や企業と連携本格化 大学ジャーナルオンライン編集部 2028年4月新設 東京都立大学 東京都立大学が2028年度に予定する「共創学部(GLIDe・グライド)※」開設に向け、日本人学生の交換留学先、外国人留学生の…",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1004181",
+      "originalUrl": "https://univ-journal.jp/1004181/",
+      "finalUrl": "https://univ-journal.jp/1004181",
+      "publishedAt": "2026-12-31T11:00:27+09:00",
+      "collectedAt": "2027-01-01T09:59:17+09:00",
+      "scrapedAt": "2027-01-01T09:59:17+09:00",
+      "lastVerifiedAt": "2027-01-01T09:59:17+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "ヘルスケア",
+        "学術"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "c557fe57c088c629612b58975e7080ba3f5b2f23f7b138f683dbd66e61f4596a",
+      "trendScore": 9.63,
+      "createdAt": "2027-01-01T09:59:17+09:00",
+      "updatedAt": "2027-01-01T09:59:17+09:00"
+    },
+    {
+      "id": "https://univ-journal.jp/1004137",
+      "title": "ナイスステップな研究者2026 10人の研究者を選出 科学技術・学術政策研究所",
+      "originalTitle": "ナイスステップな研究者2026　10人の研究者を選出　科学技術・学術政策研究所",
+      "summary": "TOP > 研究成果 > ナイスステップな研究者2026 10人の研究者を選出 科学技術・学術政策研究所 2026年12月31日 ナイスステップな研究者2026 10人の研究者を選出 科学技術・学術政策研究所 大学ジャーナルオンライン編集部 研究者 科学技術・学術政策研究所 筑波大学 慶應義塾大学 東京大学 京都大学 千葉大学 広島大学 文部科学省科学技術・学術政策研究所（NISTEP）は、科学技…",
+      "summarySource": "extractive",
+      "source": "大学ジャーナルオンライン",
+      "sourceId": "src-univ-journal",
+      "url": "https://univ-journal.jp/1004137",
+      "originalUrl": "https://univ-journal.jp/1004137/",
+      "finalUrl": "https://univ-journal.jp/1004137",
+      "publishedAt": "2026-12-31T07:00:23+09:00",
+      "collectedAt": "2027-01-01T09:59:17+09:00",
+      "scrapedAt": "2027-01-01T09:59:17+09:00",
+      "lastVerifiedAt": "2027-01-01T09:59:17+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "学術",
+      "categories": [
+        "学術"
+      ],
+      "tags": [
+        "量子",
+        "研究開発"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.75,
+      "contentHash": "194f1f1c25c4d9a5bd7e03524f719cb73909cad3312ce374eef41c69d18db1dc",
+      "trendScore": 9.39,
+      "createdAt": "2027-01-01T09:59:17+09:00",
+      "updatedAt": "2027-01-01T09:59:17+09:00"
+    },
+    {
+      "id": "https://toyokeizai.net/articles/-/968031",
+      "title": "36歳の医師が5年間ひきこもり､エリート一家はバラバラになった〜城山真一『月曜のこない部屋』第1話全公開（2）",
+      "originalTitle": "36歳の医師が5年間ひきこもり､エリート一家はバラバラになった〜城山真一『月曜のこない部屋』第1話全公開（2） | ライフ | 東洋経済オンライン",
+      "summary": "36歳の医師が5年間ひきこもり､エリート一家はバラバラになった〜城山真一『月曜のこない部屋』第1話全公開（2） 7分で読める 公開日時：2027/01/01 09:30 城山 真一 小説家 フォロー ひきこもりは本人だけが悪いのか――。",
+      "summarySource": "extractive",
+      "source": "東洋経済オンライン",
+      "sourceId": "src-toyokeizai",
+      "url": "https://toyokeizai.net/articles/-/968031",
+      "originalUrl": "https://toyokeizai.net/articles/-/968031?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "finalUrl": "https://toyokeizai.net/articles/-/968031",
+      "publishedAt": "2027-01-01T09:30:00+09:00",
+      "collectedAt": "2027-01-01T09:59:18+09:00",
+      "scrapedAt": "2027-01-01T09:59:18+09:00",
+      "lastVerifiedAt": "2027-01-01T09:59:18+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "6c9438dd59bf16806c4822068092c58ee73ae9fa432f9b01abfe34a9b6b51473",
+      "trendScore": 10.97,
+      "createdAt": "2027-01-01T09:59:18+09:00",
+      "updatedAt": "2027-01-01T09:59:18+09:00"
+    },
+    {
+      "id": "https://toyokeizai.net/articles/-/967980",
+      "title": "ひきこもり支援スタッフになった27歳､初の相談相手は\"異様な\"母親〜城山真一『月曜のこない部屋』第1話全公開（1）",
+      "originalTitle": "ひきこもり支援スタッフになった27歳､初の相談相手は\"異様な\"母親〜城山真一『月曜のこない部屋』第1話全公開（1） | ライフ | 東洋経済オンライン",
+      "summary": "ひきこもり支援スタッフになった27歳､初の相談相手は\"異様な\"母親〜城山真一『月曜のこない部屋』第1話全公開（1） 8分で読める 公開日時：2027/01/01 09:30 城山 真一 小説家 フォロー ひきこもり支援施設で働くことになった日菜子は､わずか半月で訪問担当という新たな役割を任される。",
+      "summarySource": "extractive",
+      "source": "東洋経済オンライン",
+      "sourceId": "src-toyokeizai",
+      "url": "https://toyokeizai.net/articles/-/967980",
+      "originalUrl": "https://toyokeizai.net/articles/-/967980?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "finalUrl": "https://toyokeizai.net/articles/-/967980",
+      "publishedAt": "2027-01-01T09:30:00+09:00",
+      "collectedAt": "2027-01-01T09:59:19+09:00",
+      "scrapedAt": "2027-01-01T09:59:19+09:00",
+      "lastVerifiedAt": "2027-01-01T09:59:19+09:00",
+      "httpStatus": 200,
+      "contentType": "text/html; charset=utf-8",
+      "linkStatus": "valid",
+      "validationError": null,
+      "category": "新事業",
+      "categories": [
+        "新事業"
+      ],
+      "tags": [
+        "新事業"
+      ],
+      "thumbnailUrl": null,
+      "published": true,
+      "reliabilityScore": 0.8,
+      "contentHash": "4ee9b33bb13b36d8f7644a23e31e346ff668adc74d6ab103bec9bc5d649875aa",
+      "trendScore": 10.97,
+      "createdAt": "2027-01-01T09:59:19+09:00",
+      "updatedAt": "2027-01-01T09:59:19+09:00"
     }
   ],
   "sources": [
@@ -85606,8 +86092,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-31T09:41:40+09:00",
-      "lastSuccessAt": "2026-12-31T09:41:41+09:00",
+      "lastFetchedAt": "2027-01-01T09:58:52+09:00",
+      "lastSuccessAt": "2027-01-01T09:58:53+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85619,8 +86105,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-31T09:41:54+09:00",
-      "lastSuccessAt": "2026-12-31T09:41:54+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:05+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:05+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85632,8 +86118,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.85,
-      "lastFetchedAt": "2026-12-31T09:41:55+09:00",
-      "lastSuccessAt": "2026-12-31T09:41:55+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:06+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:06+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85658,8 +86144,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.6,
-      "lastFetchedAt": "2026-12-31T09:41:55+09:00",
-      "lastSuccessAt": "2026-12-31T09:41:56+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:06+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:06+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85671,8 +86157,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-31T09:41:56+09:00",
-      "lastSuccessAt": "2026-12-31T09:41:56+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:06+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:06+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85684,8 +86170,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-31T09:41:56+09:00",
-      "lastSuccessAt": "2026-12-31T09:41:56+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:07+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:07+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85697,8 +86183,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-31T09:41:56+09:00",
-      "lastSuccessAt": "2026-12-31T09:41:57+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:07+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:08+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85710,8 +86196,8 @@
       "category": "制度",
       "enabled": true,
       "reliabilityScore": 1,
-      "lastFetchedAt": "2026-12-31T09:41:57+09:00",
-      "lastSuccessAt": "2026-12-31T09:41:58+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:08+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:09+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85814,8 +86300,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.6,
-      "lastFetchedAt": "2026-12-31T09:41:58+09:00",
-      "lastSuccessAt": "2026-12-31T09:41:58+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:09+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:09+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85853,8 +86339,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.85,
-      "lastFetchedAt": "2026-12-31T09:41:59+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:00+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:10+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:10+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85866,8 +86352,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-31T09:42:00+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:00+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:10+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:11+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85879,8 +86365,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-31T09:42:00+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:02+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:11+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:11+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85892,8 +86378,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-31T09:42:02+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:02+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:11+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:11+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85905,8 +86391,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-31T09:42:02+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:02+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:11+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:12+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85918,8 +86404,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-31T09:42:02+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:03+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:12+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:12+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -85944,8 +86430,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-31T09:42:03+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:03+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:12+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:12+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -86009,8 +86495,8 @@
       "category": "学術",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-31T09:42:05+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:07+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:14+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:15+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -86022,8 +86508,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-31T09:42:08+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:08+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:17+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:18+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -86035,8 +86521,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-31T09:42:09+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:10+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:19+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:19+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -86048,8 +86534,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-31T09:42:11+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:12+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:19+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:20+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -86074,8 +86560,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.8,
-      "lastFetchedAt": "2026-12-31T09:42:12+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:12+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:20+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:20+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -86087,8 +86573,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-31T09:42:12+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:12+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:20+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:20+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -86100,8 +86586,8 @@
       "category": "学術",
       "enabled": true,
       "reliabilityScore": 0.9,
-      "lastFetchedAt": "2026-12-31T09:42:12+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:13+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:20+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:21+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -86113,8 +86599,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-31T09:42:13+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:13+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:21+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:21+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -86126,8 +86612,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.75,
-      "lastFetchedAt": "2026-12-31T09:42:13+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:14+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:21+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:22+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -86139,8 +86625,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-31T09:42:14+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:14+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:22+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:22+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -86191,8 +86677,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-31T09:42:14+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:15+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:22+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:23+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -86204,8 +86690,8 @@
       "category": "AI",
       "enabled": true,
       "reliabilityScore": 0.7,
-      "lastFetchedAt": "2026-12-31T09:42:15+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:15+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:23+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:23+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -86217,8 +86703,8 @@
       "category": "新事業",
       "enabled": true,
       "reliabilityScore": 0.65,
-      "lastFetchedAt": "2026-12-31T09:42:15+09:00",
-      "lastSuccessAt": "2026-12-31T09:42:16+09:00",
+      "lastFetchedAt": "2027-01-01T09:59:23+09:00",
+      "lastSuccessAt": "2027-01-01T09:59:23+09:00",
       "consecutiveFailures": 0
     },
     {
@@ -86236,6 +86722,25 @@
     }
   ],
   "logs": [
+    {
+      "jobId": "collection-20270101-0958",
+      "scheduledAt": "2027-01-01T09:58:52+09:00",
+      "startedAt": "2027-01-01T09:58:52+09:00",
+      "finishedAt": "2027-01-01T09:59:24+09:00",
+      "status": "success",
+      "sourcesAttempted": 29,
+      "sourcesSucceeded": 29,
+      "sourcesFailed": 0,
+      "candidatesFound": 110,
+      "duplicatesRemoved": 2,
+      "invalidUrlsRemoved": 1,
+      "articlesPublished": 14,
+      "errors": [
+        {
+          "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
+        }
+      ]
+    },
     {
       "jobId": "collection-20261231-0941",
       "scheduledAt": "2026-12-31T09:41:40+09:00",
@@ -88164,35 +88669,12 @@
           "message": "フィード取得失敗: Invalid character in entity name\nLine: 1\nColumn: 20016\nChar:  "
         }
       ]
-    },
-    {
-      "jobId": "collection-20260922-0751",
-      "scheduledAt": "2026-09-22T07:51:54+09:00",
-      "startedAt": "2026-09-22T07:51:54+09:00",
-      "finishedAt": "2026-09-22T07:52:28+09:00",
-      "status": "partial_success",
-      "sourcesAttempted": 30,
-      "sourcesSucceeded": 29,
-      "sourcesFailed": 1,
-      "candidatesFound": 145,
-      "duplicatesRemoved": 0,
-      "invalidUrlsRemoved": 2,
-      "articlesPublished": 13,
-      "errors": [
-        {
-          "message": "Gemini応答不良のため以降は抽出要約に切替（レート制限の可能性）"
-        },
-        {
-          "sourceId": "bk-osaka-u",
-          "message": "フィード取得失敗: Invalid character in entity name\nLine: 1\nColumn: 20016\nChar:  "
-        }
-      ]
     }
   ],
   "meta": {
-    "lastCollectionAt": "2026-12-31T09:42:16+09:00",
-    "lastSuccessAt": "2026-12-31T09:42:16+09:00",
-    "nextScheduledAt": "2027-01-01T05:00:00+09:00",
+    "lastCollectionAt": "2027-01-01T09:59:24+09:00",
+    "lastSuccessAt": "2027-01-01T09:59:24+09:00",
+    "nextScheduledAt": "2027-01-02T05:00:00+09:00",
     "lastJobStatus": "success"
   },
   "preferences": {
